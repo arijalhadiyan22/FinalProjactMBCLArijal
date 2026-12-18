@@ -37,6 +37,8 @@ Page tujuan harus sudah di-share ke integration Anda. Skrip mencetak `NOTION_*_D
 | Feedback | `Item ID` (title), `Nama item` (text), `Nilai` (select: suka, tidak), `Tanggal` (date) |
 
 ## Deploy gratis (Streamlit Community Cloud)
+Panduan langkah demi langkah: [docs/DEPLOY.md](docs/DEPLOY.md).
+
 Hubungkan repositori ini, set `app.py` sebagai entrypoint, lalu isi Settings > Secrets sesuai `.streamlit/secrets.toml.example`.
 Penyimpanan berkas di Cloud tidak permanen; karena itu feedback ditulis ke Notion.
 
