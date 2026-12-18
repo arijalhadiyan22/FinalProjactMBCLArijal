@@ -1,0 +1,78 @@
+from datetime import date
+
+from fitlokal import catalog, notion_store as ns
+from fitlokal.claude_rec import parse_outfits
+from fitlokal.models import Item, Profile
+from fitlokal.recommender import recommend
+
+P = Profile()  # XL
+
+
+def mk(id, cat, sizes=None, price=None, **kw):
+    return Item(id=id, name=id, brand="B", category=cat, sizes=sizes or [], price=price,
+                colors=kw.pop("colors", ["hitam"]), occasions=kw.pop("occasions", ["harian"]),
+                styles=kw.pop("styles", ["casual"]), **kw)
+
+
+def test_size_xl_and_up():
+    assert catalog.size_ok(mk("a", "atasan", ["XL", "XXL"]), P)
+    assert not catalog.size_ok(mk("b", "atasan", ["S", "M", "L"]), P)
+    assert catalog.size_ok(mk("c", "atasan"), P)  # tidak diketahui -> lolos
+
+
+def test_budget_and_unknown_price():
+    assert catalog.budget_ok(mk("a", "atasan", price=200_000), 150_000, 350_000)
+    assert not catalog.budget_ok(mk("a", "atasan", price=500_000), 150_000, 350_000)
+    assert catalog.budget_ok(mk("a", "atasan"), 150_000, 350_000)
+
+
+def test_price_label_staleness():
+    it = mk("a", "atasan", price=199000, last_checked="2026-12-01")
+    assert "Rp199.000" in catalog.price_label(it, date(2026, 12, 10))
+    assert "mungkin berubah" in catalog.price_label(it, date(2027, 2, 1))
+    assert "belum dicatat" in catalog.price_label(mk("x", "atasan"))
+
+
+def test_seed_recommendation_for_every_occasion_and_style():
+    from fitlokal.recommender import OCCASIONS, STYLES
+    seed = catalog.load_seed()
+    assert len(recommend(seed, P, "Harian / kerja", "Casual / streetwear")) >= 1
+    for o in OCCASIONS:
+        for s in STYLES:
+            for out in recommend(seed, P, o, s):
+                assert {i.category for i in out.items} >= {"atasan", "bawahan", "alas kaki"}
+                assert out.alasan
+
+
+def test_disliked_item_never_recommended():
+    seed = catalog.load_seed()
+    first = recommend(seed, P, "Harian / kerja", "Casual / streetwear")[0]
+    bad = first.items[0].id
+    for out in recommend(seed, P, "Harian / kerja", "Casual / streetwear", {bad: "tidak"}):
+        assert bad not in [i.id for i in out.items]
+
+
+def test_claude_output_rejects_unknown_ids_and_incomplete_outfits():
+    cands = [mk("t", "atasan"), mk("b", "bawahan"), mk("s", "alas kaki")]
+    good = '{"outfits":[{"item_ids":["t","b","s"],"alasan":["ok"]}]}'
+    assert len(parse_outfits("teks " + good, cands, 3)) == 1
+    assert parse_outfits('{"outfits":[{"item_ids":["t","b","hantu"],"alasan":[]}]}', cands, 3) == []
+    assert parse_outfits('{"outfits":[{"item_ids":["t","b"],"alasan":[]}]}', cands, 3) == []
+    assert parse_outfits("bukan json", cands, 3) == []
+
+
+def test_notion_page_mapping():
+    page = {"id": "abc", "properties": {
+        "Nama": {"type": "title", "title": [{"plain_text": "Kaos"}]},
+        "Brand": {"type": "rich_text", "rich_text": [{"plain_text": "Erigo"}]},
+        "Kategori": {"type": "select", "select": {"name": "Atasan"}},
+        "Gaya": {"type": "multi_select", "multi_select": [{"name": "Casual"}]},
+        "Harga": {"type": "number", "number": 189000},
+        "Size": {"type": "multi_select", "multi_select": [{"name": "XL"}]},
+        "Link": {"type": "url", "url": "https://x.id/p"},
+        "Terakhir dicek": {"type": "date", "date": {"start": "2026-12-10"}},
+    }}
+    it = ns.page_to_item(page)
+    assert (it.id, it.category, it.price, it.sizes, it.styles) == ("abc", "atasan", 189000, ["XL"], ["casual"])
+    assert it.link == "https://x.id/p"
+    assert ns.page_to_item({"id": "z", "properties": {}}) is None

@@ -1,27 +1,535 @@
 {
-  "note": "Katalog kurasi: brand lokal + tipe item. Tidak berisi harga/stok; cek size chart dan ketersediaan di marketplace lewat tombol cari.",
-  "items": [
-    {"id":"erigo-flannel","brand":"Erigo","name":"Kemeja flannel kotak halus lengan panjang","category":"atasan","styles":["casual","street"],"occasions":["harian","hangout"],"colors":["navy","hitam","abu"],"fit":"Pakai terbuka sebagai overshirt di atas kaos polos; garis vertikal memanjangkan tubuh.","query":"Erigo kemeja flannel pria lengan panjang"},
-    {"id":"erigo-tee","brand":"Erigo","name":"Kaos polos regular fit bahan tebal","category":"atasan","styles":["casual","minimalis"],"occasions":["harian","hangout","olahraga"],"colors":["hitam","putih","navy","olive"],"fit":"Pilih regular (bukan slim), bahan tebal agar jatuh rapi dan tidak menempel di perut.","query":"Erigo kaos polos pria regular fit"},
-    {"id":"cottonink-linen","brand":"Cottonink","name":"Kemeja linen lengan panjang warna solid","category":"atasan","styles":["smart casual","minimalis"],"occasions":["kerja","hangout","harian"],"colors":["putih","krem","navy","olive"],"fit":"Linen jatuh longgar dan adem; tidak dimasukkan, panjang sampai pangkal paha.","query":"Cottonink kemeja linen pria"},
-    {"id":"cottonink-oxford","brand":"Cottonink","name":"Kemeja oxford polos","category":"atasan","styles":["smart casual","formal"],"occasions":["kerja","harian"],"colors":["biru muda","putih","navy"],"fit":"Pilih potongan regular/relaxed, cek lebar dada dan perut di size chart.","query":"Cottonink kemeja oxford pria"},
-    {"id":"thanksinsomnia-coach","brand":"Thanksinsomnia","name":"Coach jacket polos","category":"outer","styles":["street","casual"],"occasions":["harian","hangout"],"colors":["hitam","navy","olive"],"fit":"Dipakai terbuka membentuk garis vertikal; pilih satu ukuran sesuai lingkar dada/perut terbesar.","query":"Thanksinsomnia coach jacket pria"},
-    {"id":"thanksinsomnia-pants","brand":"Thanksinsomnia","name":"Celana chino/cargo straight","category":"bawahan","styles":["street","casual"],"occasions":["harian","hangout"],"colors":["hitam","khaki","olive"],"fit":"Straight leg pinggang karet/adjustable, hindari slim dan skinny.","query":"Thanksinsomnia celana chino pria straight"},
-    {"id":"3second-chino","brand":"3Second","name":"Celana chino straight pinggang elastis","category":"bawahan","styles":["casual","smart casual"],"occasions":["harian","kerja","hangout"],"colors":["khaki","navy","hitam","abu"],"fit":"Ukuran pinggang besar tersedia di beberapa lini; pilih mid-rise supaya tidak menekan perut.","query":"3Second celana chino pria big size"},
-    {"id":"3second-polo","brand":"3Second","name":"Polo shirt bahan piqué","category":"atasan","styles":["casual","smart casual"],"occasions":["harian","kerja"],"colors":["navy","hitam","maroon","hijau tua"],"fit":"Kerah tegak membingkai wajah; panjang cukup menutup ikat pinggang.","query":"3Second polo shirt pria"},
-    {"id":"executive-slacks","brand":"Executive","name":"Celana bahan (slacks) regular","category":"bawahan","styles":["formal","smart casual"],"occasions":["kerja","kondangan"],"colors":["hitam","abu tua","navy"],"fit":"Pilih pinggang tinggi sedang (di atas pinggul), potongan lurus, bahan jatuh.","query":"Executive celana bahan pria regular fit"},
-    {"id":"executive-shirt","brand":"Executive","name":"Kemeja formal lengan panjang","category":"atasan","styles":["formal"],"occasions":["kerja","kondangan"],"colors":["putih","biru muda","abu"],"fit":"Pilih regular/comfort fit; hindari slim fit. Dimasukkan atau dikeluarkan sesuai dress code.","query":"Executive kemeja formal pria lengan panjang"},
-    {"id":"cardinal-blazer","brand":"Cardinal","name":"Blazer unstructured / casual","category":"outer","styles":["formal","smart casual"],"occasions":["kerja","kondangan"],"colors":["navy","abu tua","hitam"],"fit":"Pilih panjang menutup pinggul dan satu kancing; bahu pas adalah kunci.","query":"Cardinal blazer pria casual"},
-    {"id":"batikkeris-batik","brand":"Batik Keris","name":"Kemeja batik motif kecil warna gelap","category":"atasan","styles":["batik","formal"],"occasions":["kondangan","kerja"],"colors":["coklat","navy","hitam"],"fit":"Motif kecil-sedang rapat, warna gelap; hindari motif besar kontras di area perut.","query":"Batik Keris kemeja batik pria lengan panjang"},
-    {"id":"danarhadi-batik","brand":"Danar Hadi","name":"Kemeja batik lengan panjang","category":"atasan","styles":["batik","formal"],"occasions":["kondangan","kerja"],"colors":["coklat","navy","hijau tua"],"fit":"Pilih ukuran XXL/3XL jika perlu agar kancing tidak tertarik di perut.","query":"Danar Hadi kemeja batik pria"},
-    {"id":"eiger-tee","brand":"Eiger","name":"Kaos quick-dry / outdoor","category":"atasan","styles":["sporty","outdoor"],"occasions":["olahraga","harian"],"colors":["hitam","abu","navy"],"fit":"Bahan menyerap keringat, potongan relaxed; ukuran besar tersedia luas.","query":"Eiger kaos quick dry pria"},
-    {"id":"eiger-pants","brand":"Eiger","name":"Celana outdoor stretch","category":"bawahan","styles":["sporty","outdoor","casual"],"occasions":["olahraga","harian","hangout"],"colors":["hitam","khaki","abu"],"fit":"Bahan stretch dan pinggang adjustable nyaman untuk perut besar.","query":"Eiger celana outdoor stretch pria"},
-    {"id":"eiger-jacket","brand":"Eiger","name":"Jaket windbreaker ringan","category":"outer","styles":["sporty","outdoor"],"occasions":["olahraga","harian"],"colors":["hitam","navy","olive"],"fit":"Pakai terbuka; warna gelap solid menyamarkan siluet.","query":"Eiger jaket windbreaker pria"},
-    {"id":"ventela-sneaker","brand":"Ventela","name":"Sneakers low-top polos","category":"alas kaki","styles":["casual","street"],"occasions":["harian","hangout"],"colors":["hitam","putih"],"fit":"Sol agak tebal membantu proporsi tinggi badan.","query":"Ventela sneakers low pria hitam"},
-    {"id":"compass-sneaker","brand":"Compass","name":"Sneakers low-top klasik","category":"alas kaki","styles":["casual","street"],"occasions":["harian","hangout"],"colors":["hitam","putih"],"fit":"Warna senada celana menyambung garis kaki sehingga terlihat lebih tinggi.","query":"Compass sneakers pria low"},
-    {"id":"brodo-derby","brand":"Brodo","name":"Sepatu kulit derby / loafer","category":"alas kaki","styles":["formal","smart casual"],"occasions":["kerja","kondangan"],"colors":["hitam","coklat tua"],"fit":"Hitam atau coklat tua senada ikat pinggang; ujung agak ramping, bukan bulat besar.","query":"Brodo sepatu kulit pria derby"},
-    {"id":"aerostreet-sneaker","brand":"Aerostreet","name":"Sneakers kasual ringan","category":"alas kaki","styles":["casual","sporty"],"occasions":["harian","olahraga","hangout"],"colors":["hitam","putih","abu"],"fit":"Ringan dan empuk untuk aktivitas lama.","query":"Aerostreet sepatu sneakers pria"},
-    {"id":"hijack-belt","brand":"Hijack Sandals","name":"Ikat pinggang kulit/kanvas polos","category":"aksesori","styles":["casual","smart casual"],"occasions":["harian","kerja"],"colors":["hitam","coklat"],"fit":"Pilih lebar sedang dan warna senada celana agar perut tidak jadi titik fokus.","query":"ikat pinggang pria kulit polos big size"},
-    {"id":"mortar-sling","brand":"Eiger","name":"Tas selempang kecil","category":"aksesori","styles":["casual","street","outdoor"],"occasions":["harian","hangout"],"colors":["hitam","olive"],"fit":"Posisi tali serong menciptakan garis diagonal; jangan terlalu besar.","query":"Eiger tas selempang pria"}
-  ]
+ "note": "Katalog contoh (seed) saat Notion belum disambungkan. Tanpa harga/stok: isi harga, size, link, dan tanggal cek di database Notion Anda.",
+ "items": [
+  {
+   "id": "erigo-flannel",
+   "brand": "Erigo",
+   "name": "Kemeja flannel kotak halus lengan panjang",
+   "category": "atasan",
+   "styles": [
+    "casual",
+    "street"
+   ],
+   "occasions": [
+    "harian",
+    "hangout"
+   ],
+   "colors": [
+    "navy",
+    "hitam",
+    "abu"
+   ],
+   "fit": "Pakai terbuka sebagai overshirt di atas kaos polos; garis vertikal memanjangkan tubuh.",
+   "query": "Erigo kemeja flannel pria lengan panjang"
+  },
+  {
+   "id": "erigo-tee",
+   "brand": "Erigo",
+   "name": "Kaos polos regular fit bahan tebal",
+   "category": "atasan",
+   "styles": [
+    "casual",
+    "minimalis"
+   ],
+   "occasions": [
+    "harian",
+    "hangout",
+    "olahraga"
+   ],
+   "colors": [
+    "hitam",
+    "putih",
+    "navy",
+    "olive"
+   ],
+   "fit": "Pilih regular (bukan slim), bahan tebal agar jatuh rapi dan tidak menempel di perut.",
+   "query": "Erigo kaos polos pria regular fit"
+  },
+  {
+   "id": "cottonink-linen",
+   "brand": "Cottonink",
+   "name": "Kemeja linen lengan panjang warna solid",
+   "category": "atasan",
+   "styles": [
+    "smart casual",
+    "minimalis"
+   ],
+   "occasions": [
+    "kerja",
+    "hangout",
+    "harian"
+   ],
+   "colors": [
+    "putih",
+    "krem",
+    "navy",
+    "olive"
+   ],
+   "fit": "Linen jatuh longgar dan adem; tidak dimasukkan, panjang sampai pangkal paha.",
+   "query": "Cottonink kemeja linen pria"
+  },
+  {
+   "id": "cottonink-oxford",
+   "brand": "Cottonink",
+   "name": "Kemeja oxford polos",
+   "category": "atasan",
+   "styles": [
+    "smart casual",
+    "formal"
+   ],
+   "occasions": [
+    "kerja",
+    "harian"
+   ],
+   "colors": [
+    "biru muda",
+    "putih",
+    "navy"
+   ],
+   "fit": "Pilih potongan regular/relaxed, cek lebar dada dan perut di size chart.",
+   "query": "Cottonink kemeja oxford pria"
+  },
+  {
+   "id": "thanksinsomnia-coach",
+   "brand": "Thanksinsomnia",
+   "name": "Coach jacket polos",
+   "category": "outer",
+   "styles": [
+    "street",
+    "casual"
+   ],
+   "occasions": [
+    "harian",
+    "hangout"
+   ],
+   "colors": [
+    "hitam",
+    "navy",
+    "olive"
+   ],
+   "fit": "Dipakai terbuka membentuk garis vertikal; pilih satu ukuran sesuai lingkar dada/perut terbesar.",
+   "query": "Thanksinsomnia coach jacket pria"
+  },
+  {
+   "id": "thanksinsomnia-pants",
+   "brand": "Thanksinsomnia",
+   "name": "Celana chino/cargo straight",
+   "category": "bawahan",
+   "styles": [
+    "street",
+    "casual"
+   ],
+   "occasions": [
+    "harian",
+    "hangout"
+   ],
+   "colors": [
+    "hitam",
+    "khaki",
+    "olive"
+   ],
+   "fit": "Straight leg pinggang karet/adjustable, hindari slim dan skinny.",
+   "query": "Thanksinsomnia celana chino pria straight"
+  },
+  {
+   "id": "3second-chino",
+   "brand": "3Second",
+   "name": "Celana chino straight pinggang elastis",
+   "category": "bawahan",
+   "styles": [
+    "casual",
+    "smart casual"
+   ],
+   "occasions": [
+    "harian",
+    "kerja",
+    "hangout"
+   ],
+   "colors": [
+    "khaki",
+    "navy",
+    "hitam",
+    "abu"
+   ],
+   "fit": "Ukuran pinggang besar tersedia di beberapa lini; pilih mid-rise supaya tidak menekan perut.",
+   "query": "3Second celana chino pria big size"
+  },
+  {
+   "id": "3second-polo",
+   "brand": "3Second",
+   "name": "Polo shirt bahan piqué",
+   "category": "atasan",
+   "styles": [
+    "casual",
+    "smart casual"
+   ],
+   "occasions": [
+    "harian",
+    "kerja"
+   ],
+   "colors": [
+    "navy",
+    "hitam",
+    "maroon",
+    "hijau tua"
+   ],
+   "fit": "Kerah tegak membingkai wajah; panjang cukup menutup ikat pinggang.",
+   "query": "3Second polo shirt pria"
+  },
+  {
+   "id": "executive-slacks",
+   "brand": "Executive",
+   "name": "Celana bahan (slacks) regular",
+   "category": "bawahan",
+   "styles": [
+    "formal",
+    "smart casual"
+   ],
+   "occasions": [
+    "kerja",
+    "kondangan"
+   ],
+   "colors": [
+    "hitam",
+    "abu tua",
+    "navy"
+   ],
+   "fit": "Pilih pinggang tinggi sedang (di atas pinggul), potongan lurus, bahan jatuh.",
+   "query": "Executive celana bahan pria regular fit"
+  },
+  {
+   "id": "executive-shirt",
+   "brand": "Executive",
+   "name": "Kemeja formal lengan panjang",
+   "category": "atasan",
+   "styles": [
+    "formal"
+   ],
+   "occasions": [
+    "kerja",
+    "kondangan"
+   ],
+   "colors": [
+    "putih",
+    "biru muda",
+    "abu"
+   ],
+   "fit": "Pilih regular/comfort fit; hindari slim fit. Dimasukkan atau dikeluarkan sesuai dress code.",
+   "query": "Executive kemeja formal pria lengan panjang"
+  },
+  {
+   "id": "cardinal-blazer",
+   "brand": "Cardinal",
+   "name": "Blazer unstructured / casual",
+   "category": "outer",
+   "styles": [
+    "formal",
+    "smart casual"
+   ],
+   "occasions": [
+    "kerja",
+    "kondangan"
+   ],
+   "colors": [
+    "navy",
+    "abu tua",
+    "hitam"
+   ],
+   "fit": "Pilih panjang menutup pinggul dan satu kancing; bahu pas adalah kunci.",
+   "query": "Cardinal blazer pria casual"
+  },
+  {
+   "id": "batikkeris-batik",
+   "brand": "Batik Keris",
+   "name": "Kemeja batik motif kecil warna gelap",
+   "category": "atasan",
+   "styles": [
+    "batik",
+    "formal"
+   ],
+   "occasions": [
+    "kondangan",
+    "kerja"
+   ],
+   "colors": [
+    "coklat",
+    "navy",
+    "hitam"
+   ],
+   "fit": "Motif kecil-sedang rapat, warna gelap; hindari motif besar kontras di area perut.",
+   "query": "Batik Keris kemeja batik pria lengan panjang"
+  },
+  {
+   "id": "danarhadi-batik",
+   "brand": "Danar Hadi",
+   "name": "Kemeja batik lengan panjang",
+   "category": "atasan",
+   "styles": [
+    "batik",
+    "formal"
+   ],
+   "occasions": [
+    "kondangan",
+    "kerja"
+   ],
+   "colors": [
+    "coklat",
+    "navy",
+    "hijau tua"
+   ],
+   "fit": "Pilih ukuran XXL/3XL jika perlu agar kancing tidak tertarik di perut.",
+   "query": "Danar Hadi kemeja batik pria"
+  },
+  {
+   "id": "eiger-tee",
+   "brand": "Eiger",
+   "name": "Kaos quick-dry / outdoor",
+   "category": "atasan",
+   "styles": [
+    "sporty",
+    "outdoor"
+   ],
+   "occasions": [
+    "olahraga",
+    "harian"
+   ],
+   "colors": [
+    "hitam",
+    "abu",
+    "navy"
+   ],
+   "fit": "Bahan menyerap keringat, potongan relaxed; ukuran besar tersedia luas.",
+   "query": "Eiger kaos quick dry pria"
+  },
+  {
+   "id": "eiger-pants",
+   "brand": "Eiger",
+   "name": "Celana outdoor stretch",
+   "category": "bawahan",
+   "styles": [
+    "sporty",
+    "outdoor",
+    "casual"
+   ],
+   "occasions": [
+    "olahraga",
+    "harian",
+    "hangout"
+   ],
+   "colors": [
+    "hitam",
+    "khaki",
+    "abu"
+   ],
+   "fit": "Bahan stretch dan pinggang adjustable nyaman untuk perut besar.",
+   "query": "Eiger celana outdoor stretch pria"
+  },
+  {
+   "id": "eiger-jacket",
+   "brand": "Eiger",
+   "name": "Jaket windbreaker ringan",
+   "category": "outer",
+   "styles": [
+    "sporty",
+    "outdoor"
+   ],
+   "occasions": [
+    "olahraga",
+    "harian"
+   ],
+   "colors": [
+    "hitam",
+    "navy",
+    "olive"
+   ],
+   "fit": "Pakai terbuka; warna gelap solid menyamarkan siluet.",
+   "query": "Eiger jaket windbreaker pria"
+  },
+  {
+   "id": "ventela-sneaker",
+   "brand": "Ventela",
+   "name": "Sneakers low-top polos",
+   "category": "alas kaki",
+   "styles": [
+    "casual",
+    "street"
+   ],
+   "occasions": [
+    "harian",
+    "hangout"
+   ],
+   "colors": [
+    "hitam",
+    "putih"
+   ],
+   "fit": "Sol agak tebal membantu proporsi tinggi badan.",
+   "query": "Ventela sneakers low pria hitam"
+  },
+  {
+   "id": "compass-sneaker",
+   "brand": "Compass",
+   "name": "Sneakers low-top klasik",
+   "category": "alas kaki",
+   "styles": [
+    "casual",
+    "street"
+   ],
+   "occasions": [
+    "harian",
+    "hangout"
+   ],
+   "colors": [
+    "hitam",
+    "putih"
+   ],
+   "fit": "Warna senada celana menyambung garis kaki sehingga terlihat lebih tinggi.",
+   "query": "Compass sneakers pria low"
+  },
+  {
+   "id": "brodo-derby",
+   "brand": "Brodo",
+   "name": "Sepatu kulit derby / loafer",
+   "category": "alas kaki",
+   "styles": [
+    "formal",
+    "smart casual"
+   ],
+   "occasions": [
+    "kerja",
+    "kondangan"
+   ],
+   "colors": [
+    "hitam",
+    "coklat tua"
+   ],
+   "fit": "Hitam atau coklat tua senada ikat pinggang; ujung agak ramping, bukan bulat besar.",
+   "query": "Brodo sepatu kulit pria derby"
+  },
+  {
+   "id": "aerostreet-sneaker",
+   "brand": "Aerostreet",
+   "name": "Sneakers kasual ringan",
+   "category": "alas kaki",
+   "styles": [
+    "casual",
+    "sporty"
+   ],
+   "occasions": [
+    "harian",
+    "olahraga",
+    "hangout"
+   ],
+   "colors": [
+    "hitam",
+    "putih",
+    "abu"
+   ],
+   "fit": "Ringan dan empuk untuk aktivitas lama.",
+   "query": "Aerostreet sepatu sneakers pria"
+  },
+  {
+   "id": "hijack-belt",
+   "brand": "Hijack Sandals",
+   "name": "Ikat pinggang kulit/kanvas polos",
+   "category": "aksesori",
+   "styles": [
+    "casual",
+    "smart casual"
+   ],
+   "occasions": [
+    "harian",
+    "kerja"
+   ],
+   "colors": [
+    "hitam",
+    "coklat"
+   ],
+   "fit": "Pilih lebar sedang dan warna senada celana agar perut tidak jadi titik fokus.",
+   "query": "ikat pinggang pria kulit polos big size"
+  },
+  {
+   "id": "mortar-sling",
+   "brand": "Eiger",
+   "name": "Tas selempang kecil",
+   "category": "aksesori",
+   "styles": [
+    "casual",
+    "street",
+    "outdoor"
+   ],
+   "occasions": [
+    "harian",
+    "hangout"
+   ],
+   "colors": [
+    "hitam",
+    "olive"
+   ],
+   "fit": "Posisi tali serong menciptakan garis diagonal; jangan terlalu besar.",
+   "query": "Eiger tas selempang pria"
+  },
+  {
+   "id": "rabbani-koko-polos",
+   "brand": "Rabbani",
+   "name": "Koko modern polos kerah shanghai lengan panjang",
+   "category": "atasan",
+   "styles": [
+    "koko"
+   ],
+   "occasions": [
+    "kondangan",
+    "harian",
+    "kerja"
+   ],
+   "colors": [
+    "putih",
+    "navy",
+    "hitam",
+    "abu"
+   ],
+   "fit": "Kerah tegak tipis dan kancing tengah memberi garis vertikal; pilih panjang sampai pangkal paha dan bahan jatuh.",
+   "query": "Rabbani koko pria modern polos lengan panjang"
+  },
+  {
+   "id": "rabbani-koko-motif-halus",
+   "brand": "Rabbani",
+   "name": "Koko modern motif tenun halus",
+   "category": "atasan",
+   "styles": [
+    "koko"
+   ],
+   "occasions": [
+    "kondangan"
+   ],
+   "colors": [
+    "hitam",
+    "navy",
+    "olive"
+   ],
+   "fit": "Motif halus dan seragam di warna gelap tidak menambah volume; hindari motif besar di area perut.",
+   "query": "Rabbani koko pria motif tenun halus"
+  },
+  {
+   "id": "celana-bahan-gelap",
+   "brand": "Cottonink",
+   "name": "Celana bahan straight pinggang karet",
+   "category": "bawahan",
+   "styles": [
+    "koko",
+    "formal",
+    "smart casual"
+   ],
+   "occasions": [
+    "kondangan",
+    "kerja"
+   ],
+   "colors": [
+    "hitam",
+    "navy",
+    "abu"
+   ],
+   "fit": "Pinggang karet dan potongan lurus nyaman di perut; warna senada dengan sepatu memanjangkan kaki.",
+   "query": "Cottonink celana bahan pria straight pinggang karet"
+  }
+ ]
 }

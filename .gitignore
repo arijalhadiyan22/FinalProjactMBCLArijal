@@ -1,3 +1,5 @@
-node_modules
+__pycache__/
+.venv/
 .env
-data/state.json
+.streamlit/secrets.toml
+data/feedback.json
