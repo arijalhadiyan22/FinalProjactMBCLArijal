@@ -76,3 +76,35 @@ def test_notion_page_mapping():
     assert (it.id, it.category, it.price, it.sizes, it.styles) == ("abc", "atasan", 189000, ["XL"], ["casual"])
     assert it.link == "https://x.id/p"
     assert ns.page_to_item({"id": "z", "properties": {}}) is None
+
+
+def test_setup_notion_creates_schema_and_seed_rows():
+    import sys, importlib.util
+    from pathlib import Path
+    spec = importlib.util.spec_from_file_location("setup_notion", Path(__file__).parent.parent / "scripts" / "setup_notion.py")
+    mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
+
+    class Fake:
+        def __init__(self): self.dbs, self.pages = [], []
+        def create_database(self, parent, title, props):
+            self.dbs.append((title, props)); return {"id": f"db{len(self.dbs)}"}
+        def create_page(self, db, props): self.pages.append((db, props))
+
+    f = Fake()
+    out = mod.setup(f, "parent")
+    assert set(out) == {"NOTION_PROFILE_DB", "NOTION_CATALOG_DB", "NOTION_FEEDBACK_DB"}
+    assert len(f.dbs) == 3 and all(any("title" in v for v in p.values()) for _, p in f.dbs)
+    n_seed = len(catalog.load_seed())
+    assert len([p for p in f.pages if p[0] == out["NOTION_CATALOG_DB"]]) == n_seed
+    assert all("Harga" not in p for _, p in f.pages)  # tidak mengarang harga
+    # properti yang ditulis harus ada di skema
+    cat_schema = dict(f.dbs)["FitLokal Katalog"]
+    for db, props in f.pages:
+        if db == out["NOTION_CATALOG_DB"]:
+            assert set(props) <= set(cat_schema)
+
+
+def test_primary_style_beats_companion_style():
+    from fitlokal.recommender import recommend
+    out = recommend(catalog.load_seed(), P, "Acara formal", "Koko modern", n=1)[0]
+    assert any("koko" in i.styles for i in out.items)

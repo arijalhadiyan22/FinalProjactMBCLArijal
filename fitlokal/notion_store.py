@@ -40,6 +40,13 @@ class NotionClient:
                 return out
             cursor = data["next_cursor"]
 
+    def create_database(self, parent_page_id: str, title: str, properties: dict) -> dict:
+        return self._call("POST", "/databases", json={
+            "parent": {"type": "page_id", "page_id": parent_page_id},
+            "title": [{"type": "text", "text": {"content": title}}],
+            "properties": properties,
+        })
+
     def create_page(self, db_id: str, properties: dict) -> dict:
         return self._call("POST", "/pages", json={"parent": {"database_id": db_id}, "properties": properties})
 

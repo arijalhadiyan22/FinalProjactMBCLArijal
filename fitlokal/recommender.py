@@ -16,6 +16,7 @@ def score(item: Item, occasions: list[str], styles: list[str], votes: dict[str, 
     if votes.get(item.id) == "tidak":
         return -1
     s = 2.0 * any(o in item.occasions for o in occasions) + 2.0 * any(x in item.styles for x in styles)
+    s += 1.5 * (styles[0] in item.styles)  # gaya utama (mis. koko) menang atas gaya pendamping (batik)
     s += 1.0 * bool(set(item.colors) & DARK)  # warna gelap menyamarkan perut
     s += 1.5 * (votes.get(item.id) == "suka")
     return s

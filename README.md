@@ -21,7 +21,14 @@ streamlit run app.py
 Tanpa konfigurasi apa pun, app memakai katalog contoh `data/catalog.json` (tanpa harga/size) dan mesin aturan.
 
 ## Skema Notion
-Buat integration di notion.com/my-integrations, lalu bagikan ketiga database ke integration itu.
+
+**Cara cepat (gratis):** skrip membuat ketiga database dan mengisi 25 item katalog contoh.
+```bash
+NOTION_TOKEN=secret_xxx python scripts/setup_notion.py <PAGE_ID>
+```
+Page tujuan harus sudah di-share ke integration Anda. Skrip mencetak `NOTION_*_DB` untuk ditempel ke secrets. Setelah itu isi `Harga`, `Size`, `Link`, dan `Terakhir dicek` langsung di Notion.
+
+**Cara manual:** buat integration di notion.com/my-integrations, lalu bagikan ketiga database ke integration itu.
 
 | Database | Properti (nama persis) |
 |---|---|
