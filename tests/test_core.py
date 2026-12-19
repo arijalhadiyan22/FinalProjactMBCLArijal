@@ -116,3 +116,29 @@ def test_brand_catalog_loads_and_missing_slots_reported():
     assert b and all(i.price and i.url.startswith("http") and i.last_checked for i in b)
     assert missing_slots([i for i in b if i.category == "atasan"]) == ["bawahan", "alas kaki"]
     assert not any("women" in i.name.lower() for i in b)
+
+
+def test_save_feedback_adapts_to_missing_columns():
+    class Fake:
+        def __init__(self, props): self.props, self.written = props, None
+        def get_database(self, db): return {"properties": self.props}
+        def create_page(self, db, props): self.written = props
+
+    it = Item(id="abc", name="Kaos")
+    full = Fake({"Item ID": {"type": "title"}, "Nama item": {"type": "rich_text"},
+                 "Nilai": {"type": "select"}, "Tanggal": {"type": "date"}})
+    ns.save_feedback(full, "db", it, "suka")
+    assert set(full.written) == {"Item ID", "Nama item", "Nilai", "Tanggal"}
+    minimal = Fake({"Name": {"type": "title"}, "Nilai": {"type": "rich_text"}, "Nama item": {"type": "title"}})
+    ns.save_feedback(minimal, "db", it, "tidak")  # tidak ada 'Item ID'/'Tanggal'; 'Nama item' salah tipe
+    assert set(minimal.written) == {"Name", "Nilai"}
+
+
+def test_load_feedback_uses_any_title_column():
+    class Fake:
+        def query_all(self, db):
+            mk = lambda t, n, c: {"created_time": c, "properties": {
+                "Name": {"type": "title", "title": [{"plain_text": t}]},
+                "Nilai": {"type": "select", "select": {"name": n}}}}
+            return [mk("x", "tidak", "2"), mk("x", "suka", "3"), mk("y", "tidak", "1")]
+    assert ns.load_feedback(Fake(), "db") == {"x": "suka", "y": "tidak"}

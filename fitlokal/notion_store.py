@@ -40,6 +40,9 @@ class NotionClient:
                 return out
             cursor = data["next_cursor"]
 
+    def get_database(self, db_id: str) -> dict:
+        return self._call("GET", f"/databases/{db_id}")
+
     def create_database(self, parent_page_id: str, title: str, properties: dict) -> dict:
         return self._call("POST", "/databases", json={
             "parent": {"type": "page_id", "page_id": parent_page_id},
@@ -123,17 +126,32 @@ def load_feedback(client: NotionClient, db_id: str) -> dict[str, str]:
     rows = sorted(client.query_all(db_id), key=lambda r: r["created_time"])
     out = {}
     for r in rows:
-        item_id = read_prop(r["properties"].get("Item ID"))
-        nilai = read_prop(r["properties"].get("Nilai"))
-        if item_id and nilai:
+        props = r["properties"]
+        title = next((p for p in props.values() if p.get("type") == "title"), None)
+        item_id, nilai = read_prop(title), read_prop(props.get("Nilai"))
+        if item_id and isinstance(nilai, str) and nilai.lower() in ("suka", "tidak"):
             out[item_id] = nilai.lower()
     return out
 
 
 def save_feedback(client: NotionClient, db_id: str, item: Item, nilai: str) -> None:
-    client.create_page(db_id, {
-        "Item ID": {"title": [{"text": {"content": item.id}}]},
-        "Nama item": {"rich_text": [{"text": {"content": item.name[:200]}}]},
-        "Nilai": {"select": {"name": nilai}},
-        "Tanggal": {"date": {"start": date.today().isoformat()}},
-    })
+    """Tulis satu baris feedback. Hanya kolom yang benar-benar ada (dan bertipe cocok) yang diisi,
+    jadi database dengan kolom kurang/berbeda tetap bisa menerima 'Item ID' dan 'Nilai'."""
+    schema = client.get_database(db_id)["properties"]
+
+    def has(name: str, kind: str) -> bool:
+        return schema.get(name, {}).get("type") == kind
+
+    title_prop = next((n for n, p in schema.items() if p["type"] == "title"), None)
+    if title_prop is None:
+        raise NotionError("Database Feedback tidak punya kolom judul (Title).")
+    props: dict = {title_prop: {"title": [{"text": {"content": item.id[:2000]}}]}}
+    if has("Nama item", "rich_text"):
+        props["Nama item"] = {"rich_text": [{"text": {"content": item.name[:200]}}]}
+    if has("Nilai", "select"):
+        props["Nilai"] = {"select": {"name": nilai}}
+    elif has("Nilai", "rich_text"):
+        props["Nilai"] = {"rich_text": [{"text": {"content": nilai}}]}
+    if has("Tanggal", "date"):
+        props["Tanggal"] = {"date": {"start": date.today().isoformat()}}
+    client.create_page(db_id, props)
