@@ -163,7 +163,9 @@ else:
             st.info("Item ada, tapi tidak ada kombinasi yang cocok dengan occasion dan gaya ini. "
                     "Coba occasion atau gaya lain.")
     for oi, o in enumerate(st.session_state.get("outfits", [])):
-        st.subheader(f"{o.title} ({'Claude' if o.source == 'claude' else 'aturan'})")
+        st.subheader(o.title)
+        if o.source == "claude":
+            st.caption("Disempurnakan oleh Claude")
         cols = st.columns(len(o.items))
         for k, it in enumerate(o.items):
             with cols[k]:
