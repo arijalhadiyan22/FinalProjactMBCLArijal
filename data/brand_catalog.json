@@ -15,7 +15,11 @@
   "colors": [],
   "fit": "",
   "price": 229000,
-  "sizes": [],
+  "sizes": [
+   "S/M",
+   "M/L",
+   "L/XL"
+  ],
   "url": "https://www.eigeradventure.com/d/hyperion-sun-cap",
   "last_checked": "2026-12-19"
  },
@@ -35,7 +39,14 @@
   "colors": [],
   "fit": "",
   "price": 399000,
-  "sizes": [],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL",
+   "3XL"
+  ],
   "url": "https://www.eigeradventure.com/d/safar-ripstop-pants",
   "last_checked": "2026-12-19"
  },
@@ -55,8 +66,43 @@
   "colors": [],
   "fit": "",
   "price": 459000,
-  "sizes": [],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL",
+   "3XL",
+   "XXXXL"
+  ],
   "url": "https://www.eigeradventure.com/d/x-tac-ops-ss-shirts",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://www.eigeradventure.com/d/runflow-men-s-ss-t-shirt",
+  "name": "RUNFLOW MEN'S SS T-SHIRT",
+  "brand": "Eiger",
+  "category": "atasan",
+  "styles": [
+   "casual",
+   "street"
+  ],
+  "occasions": [
+   "harian",
+   "hangout"
+  ],
+  "colors": [],
+  "fit": "",
+  "price": 179000,
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://www.eigeradventure.com/d/runflow-men-s-ss-t-shirt",
   "last_checked": "2026-12-19"
  },
  {
@@ -75,7 +121,13 @@
   "colors": [],
   "fit": "",
   "price": 439000,
-  "sizes": [],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
   "url": "https://www.eigeradventure.com/d/all-over-pocket-men-s-shorts",
   "last_checked": "2026-12-19"
  },
@@ -95,7 +147,14 @@
   "colors": [],
   "fit": "",
   "price": 199000,
-  "sizes": [],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
   "url": "https://www.eigeradventure.com/d/runflow-men-s-ls-t-shirt",
   "last_checked": "2026-12-19"
  },
@@ -115,88 +174,11 @@
   "colors": [],
   "fit": "",
   "price": 329000,
-  "sizes": [],
+  "sizes": [
+   "S/M",
+   "L/XL"
+  ],
   "url": "https://www.eigeradventure.com/d/flexion-belt-2-0",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://www.kanky.com/products/780335/sepatu-kanky--__-story-saku",
-  "name": "Sepatu Kanky - Story Saku",
-  "brand": "Kanky",
-  "category": "alas kaki",
-  "styles": [
-   "casual",
-   "street"
-  ],
-  "occasions": [
-   "harian",
-   "hangout"
-  ],
-  "colors": [],
-  "fit": "",
-  "price": 268800,
-  "sizes": [],
-  "url": "https://www.kanky.com/products/780335/sepatu-kanky--__-story-saku",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://www.kanky.com/products/874375/sepatu-kanky-__-story-suiko",
-  "name": "Sepatu Kanky - Story Suiko",
-  "brand": "Kanky",
-  "category": "alas kaki",
-  "styles": [
-   "casual",
-   "street"
-  ],
-  "occasions": [
-   "harian",
-   "hangout"
-  ],
-  "colors": [],
-  "fit": "",
-  "price": 238800,
-  "sizes": [],
-  "url": "https://www.kanky.com/products/874375/sepatu-kanky-__-story-suiko",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://www.kanky.com/products/854861/sepatu-kanky-__-story-honjo-v2",
-  "name": "Sepatu Kanky - Story Honjo V2",
-  "brand": "Kanky",
-  "category": "alas kaki",
-  "styles": [
-   "casual",
-   "street"
-  ],
-  "occasions": [
-   "harian",
-   "hangout"
-  ],
-  "colors": [],
-  "fit": "",
-  "price": 278800,
-  "sizes": [],
-  "url": "https://www.kanky.com/products/854861/sepatu-kanky-__-story-honjo-v2",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://www.kanky.com/products/750184/sepatu-kanky-__-solace",
-  "name": "Sepatu Kanky - Solace",
-  "brand": "Kanky",
-  "category": "alas kaki",
-  "styles": [
-   "casual",
-   "street"
-  ],
-  "occasions": [
-   "harian",
-   "hangout"
-  ],
-  "colors": [],
-  "fit": "",
-  "price": 268800,
-  "sizes": [],
-  "url": "https://www.kanky.com/products/750184/sepatu-kanky-__-solace",
   "last_checked": "2026-12-19"
  },
  {
@@ -220,8 +202,8 @@
   "last_checked": "2026-12-19"
  },
  {
-  "id": "https://www.kanky.com/products/750206/sepatu-kanky-__-story-nobeta",
-  "name": "Sepatu Kanky - Story Nobeta",
+  "id": "https://www.kanky.com/products/915508/sepatu-kanky-__-kouki",
+  "name": "Sepatu Kanky - Kouki",
   "brand": "Kanky",
   "category": "alas kaki",
   "styles": [
@@ -234,54 +216,14 @@
   ],
   "colors": [],
   "fit": "",
-  "price": 268800,
+  "price": 338800,
   "sizes": [],
-  "url": "https://www.kanky.com/products/750206/sepatu-kanky-__-story-nobeta",
+  "url": "https://www.kanky.com/products/915508/sepatu-kanky-__-kouki",
   "last_checked": "2026-12-19"
  },
  {
-  "id": "https://www.kanky.com/products/919207/sepatu-kanky--__-aruna",
-  "name": "Sepatu Kanky - Aruna",
-  "brand": "Kanky",
-  "category": "alas kaki",
-  "styles": [
-   "casual",
-   "street"
-  ],
-  "occasions": [
-   "harian",
-   "hangout"
-  ],
-  "colors": [],
-  "fit": "",
-  "price": 258800,
-  "sizes": [],
-  "url": "https://www.kanky.com/products/919207/sepatu-kanky--__-aruna",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://www.kanky.com/products/750189/sepatu-kanky-__-story-honjo",
-  "name": "Sepatu Kanky - Story Honjo",
-  "brand": "Kanky",
-  "category": "alas kaki",
-  "styles": [
-   "casual",
-   "street"
-  ],
-  "occasions": [
-   "harian",
-   "hangout"
-  ],
-  "colors": [],
-  "fit": "",
-  "price": 268800,
-  "sizes": [],
-  "url": "https://www.kanky.com/products/750189/sepatu-kanky-__-story-honjo",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://www.kanky.com/products/905711/sepatu-kanky-__-muso",
-  "name": "Sepatu Kanky - Muso",
+  "id": "https://www.kanky.com/products/854861/sepatu-kanky-__-story-honjo-v2",
+  "name": "Sepatu Kanky - Story Honjo V2",
   "brand": "Kanky",
   "category": "alas kaki",
   "styles": [
@@ -296,27 +238,7 @@
   "fit": "",
   "price": 278800,
   "sizes": [],
-  "url": "https://www.kanky.com/products/905711/sepatu-kanky-__-muso",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://www.kanky.com/products/750172/sepatu-kanky-__-story-gozen",
-  "name": "Sepatu Kanky - Story Gozen",
-  "brand": "Kanky",
-  "category": "alas kaki",
-  "styles": [
-   "casual",
-   "street"
-  ],
-  "occasions": [
-   "harian",
-   "hangout"
-  ],
-  "colors": [],
-  "fit": "",
-  "price": 228800,
-  "sizes": [],
-  "url": "https://www.kanky.com/products/750172/sepatu-kanky-__-story-gozen",
+  "url": "https://www.kanky.com/products/854861/sepatu-kanky-__-story-honjo-v2",
   "last_checked": "2026-12-19"
  },
  {
@@ -340,6 +262,166 @@
   "last_checked": "2026-12-19"
  },
  {
+  "id": "https://www.kanky.com/products/846136/sepatu-kanky--__--orion",
+  "name": "Sepatu Kanky - Orion",
+  "brand": "Kanky",
+  "category": "alas kaki",
+  "styles": [
+   "casual",
+   "street"
+  ],
+  "occasions": [
+   "harian",
+   "hangout"
+  ],
+  "colors": [],
+  "fit": "",
+  "price": 258800,
+  "sizes": [],
+  "url": "https://www.kanky.com/products/846136/sepatu-kanky--__--orion",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://www.kanky.com/products/846133/sepatu-kanky--__-hera",
+  "name": "Sepatu Kanky - Hera",
+  "brand": "Kanky",
+  "category": "alas kaki",
+  "styles": [
+   "casual",
+   "street"
+  ],
+  "occasions": [
+   "harian",
+   "hangout"
+  ],
+  "colors": [],
+  "fit": "",
+  "price": 238800,
+  "sizes": [],
+  "url": "https://www.kanky.com/products/846133/sepatu-kanky--__-hera",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://www.kanky.com/products/780335/sepatu-kanky--__-story-saku",
+  "name": "Sepatu Kanky - Story Saku",
+  "brand": "Kanky",
+  "category": "alas kaki",
+  "styles": [
+   "casual",
+   "street"
+  ],
+  "occasions": [
+   "harian",
+   "hangout"
+  ],
+  "colors": [],
+  "fit": "",
+  "price": 268800,
+  "sizes": [],
+  "url": "https://www.kanky.com/products/780335/sepatu-kanky--__-story-saku",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://www.kanky.com/products/750189/sepatu-kanky-__-story-honjo",
+  "name": "Sepatu Kanky - Story Honjo",
+  "brand": "Kanky",
+  "category": "alas kaki",
+  "styles": [
+   "casual",
+   "street"
+  ],
+  "occasions": [
+   "harian",
+   "hangout"
+  ],
+  "colors": [],
+  "fit": "",
+  "price": 268800,
+  "sizes": [],
+  "url": "https://www.kanky.com/products/750189/sepatu-kanky-__-story-honjo",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://www.kanky.com/products/750172/sepatu-kanky-__-story-gozen",
+  "name": "Sepatu Kanky - Story Gozen",
+  "brand": "Kanky",
+  "category": "alas kaki",
+  "styles": [
+   "casual",
+   "street"
+  ],
+  "occasions": [
+   "harian",
+   "hangout"
+  ],
+  "colors": [],
+  "fit": "",
+  "price": 228800,
+  "sizes": [],
+  "url": "https://www.kanky.com/products/750172/sepatu-kanky-__-story-gozen",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://www.kanky.com/products/874375/sepatu-kanky-__-story-suiko",
+  "name": "Sepatu Kanky - Story Suiko",
+  "brand": "Kanky",
+  "category": "alas kaki",
+  "styles": [
+   "casual",
+   "street"
+  ],
+  "occasions": [
+   "harian",
+   "hangout"
+  ],
+  "colors": [],
+  "fit": "",
+  "price": 238800,
+  "sizes": [],
+  "url": "https://www.kanky.com/products/874375/sepatu-kanky-__-story-suiko",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://www.kanky.com/products/933604/sepatu-kanky--__-hazel",
+  "name": "Sepatu Kanky - Hazel",
+  "brand": "Kanky",
+  "category": "alas kaki",
+  "styles": [
+   "casual",
+   "street"
+  ],
+  "occasions": [
+   "harian",
+   "hangout"
+  ],
+  "colors": [],
+  "fit": "",
+  "price": 288800,
+  "sizes": [],
+  "url": "https://www.kanky.com/products/933604/sepatu-kanky--__-hazel",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://www.kanky.com/products/846235/sepatu-kanky--__-zetta",
+  "name": "Sepatu Kanky - Zetta",
+  "brand": "Kanky",
+  "category": "alas kaki",
+  "styles": [
+   "casual",
+   "street"
+  ],
+  "occasions": [
+   "harian",
+   "hangout"
+  ],
+  "colors": [],
+  "fit": "",
+  "price": 258800,
+  "sizes": [],
+  "url": "https://www.kanky.com/products/846235/sepatu-kanky--__-zetta",
+  "last_checked": "2026-12-19"
+ },
+ {
   "id": "https://www.kanky.com/products/924191/sepatu-kanky-__-mariposa",
   "name": "Sepatu Kanky - Mariposa",
   "brand": "Kanky",
@@ -357,28 +439,6 @@
   "price": 268800,
   "sizes": [],
   "url": "https://www.kanky.com/products/924191/sepatu-kanky-__-mariposa",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://www.bro.do/products/820793/brodo-__-sepatu-comforto-boots-full-black",
-  "name": "BRODO - Sepatu Comforto Boots Full Black",
-  "brand": "Brodo",
-  "category": "alas kaki",
-  "styles": [
-   "smart casual"
-  ],
-  "occasions": [
-   "kerja",
-   "harian",
-   "hangout"
-  ],
-  "colors": [
-   "hitam"
-  ],
-  "fit": "",
-  "price": 780000,
-  "sizes": [],
-  "url": "https://www.bro.do/products/820793/brodo-__-sepatu-comforto-boots-full-black",
   "last_checked": "2026-12-19"
  },
  {
@@ -427,51 +487,6 @@
   "last_checked": "2026-12-19"
  },
  {
-  "id": "https://www.bro.do/products/827669/brodo-__-sneakers-arez-full-black",
-  "name": "BRODO - Sneakers Arez Full Black",
-  "brand": "Brodo",
-  "category": "alas kaki",
-  "styles": [
-   "casual",
-   "street"
-  ],
-  "occasions": [
-   "harian",
-   "hangout"
-  ],
-  "colors": [
-   "hitam"
-  ],
-  "fit": "",
-  "price": 783870,
-  "sizes": [],
-  "url": "https://www.bro.do/products/827669/brodo-__-sneakers-arez-full-black",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://www.bro.do/products/820475/active-tecnico-polo-shirt-white-__-olive",
-  "name": "Active Tecnico Polo Shirt White - Olive",
-  "brand": "Brodo",
-  "category": "atasan",
-  "styles": [
-   "smart casual"
-  ],
-  "occasions": [
-   "kerja",
-   "harian",
-   "hangout"
-  ],
-  "colors": [
-   "putih",
-   "olive"
-  ],
-  "fit": "",
-  "price": 245000,
-  "sizes": [],
-  "url": "https://www.bro.do/products/820475/active-tecnico-polo-shirt-white-__-olive",
-  "last_checked": "2026-12-19"
- },
- {
   "id": "https://www.bro.do/products/820810/brodo-__-sneakers-calcio-all-white",
   "name": "BRODO - Sneakers Calcio All White",
   "brand": "Brodo",
@@ -494,8 +509,52 @@
   "last_checked": "2026-12-19"
  },
  {
-  "id": "https://www.bro.do/products/820678/borneo-boots-full-black",
-  "name": "Borneo Boots Full Black",
+  "id": "https://www.bro.do/products/922149/faciamo-harrington-jacket-black",
+  "name": "Faciamo Harrington Jacket Black",
+  "brand": "Brodo",
+  "category": "outer",
+  "styles": [
+   "casual",
+   "street"
+  ],
+  "occasions": [
+   "harian",
+   "hangout"
+  ],
+  "colors": [
+   "hitam"
+  ],
+  "fit": "",
+  "price": 649000,
+  "sizes": [],
+  "url": "https://www.bro.do/products/922149/faciamo-harrington-jacket-black",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://www.bro.do/products/938581/brodo-__-broshirt-pulito-longsleeve-black",
+  "name": "BRODO - Broshirt Pulito Longsleeve Black",
+  "brand": "Brodo",
+  "category": "atasan",
+  "styles": [
+   "smart casual"
+  ],
+  "occasions": [
+   "kerja",
+   "harian",
+   "hangout"
+  ],
+  "colors": [
+   "hitam"
+  ],
+  "fit": "",
+  "price": 419000,
+  "sizes": [],
+  "url": "https://www.bro.do/products/938581/brodo-__-broshirt-pulito-longsleeve-black",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://www.bro.do/products/820793/brodo-__-sepatu-comforto-boots-full-black",
+  "name": "BRODO - Sepatu Comforto Boots Full Black",
   "brand": "Brodo",
   "category": "alas kaki",
   "styles": [
@@ -510,14 +569,81 @@
    "hitam"
   ],
   "fit": "",
-  "price": 879200,
+  "price": 780000,
   "sizes": [],
-  "url": "https://www.bro.do/products/820678/borneo-boots-full-black",
+  "url": "https://www.bro.do/products/820793/brodo-__-sepatu-comforto-boots-full-black",
   "last_checked": "2026-12-19"
  },
  {
-  "id": "https://www.bro.do/products/820866/brodo-__-sandal-broslides-bro__do-full-black",
-  "name": "BRODO - Sandal Broslides BRO-DO Full Black",
+  "id": "https://www.bro.do/products/882289/comforto-boots-mahogani-red-bs",
+  "name": "Comforto Boots Mahogani Red BS",
+  "brand": "Brodo",
+  "category": "alas kaki",
+  "styles": [
+   "smart casual"
+  ],
+  "occasions": [
+   "kerja",
+   "harian",
+   "hangout"
+  ],
+  "colors": [
+   "merah"
+  ],
+  "fit": "",
+  "price": 975000,
+  "sizes": [],
+  "url": "https://www.bro.do/products/882289/comforto-boots-mahogani-red-bs",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://www.bro.do/products/820470/brodo-__-sneakers-tondano-beak-white-blue-ows",
+  "name": "BRODO - Sneakers Tondano Beak White Blue OWS",
+  "brand": "Brodo",
+  "category": "alas kaki",
+  "styles": [
+   "casual",
+   "street"
+  ],
+  "occasions": [
+   "harian",
+   "hangout"
+  ],
+  "colors": [
+   "putih",
+   "biru"
+  ],
+  "fit": "",
+  "price": 361250,
+  "sizes": [],
+  "url": "https://www.bro.do/products/820470/brodo-__-sneakers-tondano-beak-white-blue-ows",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://www.bro.do/products/820783/comforto-boots-vintage-brown-bs",
+  "name": "Comforto Boots Vintage Brown BS",
+  "brand": "Brodo",
+  "category": "alas kaki",
+  "styles": [
+   "smart casual"
+  ],
+  "occasions": [
+   "kerja",
+   "harian",
+   "hangout"
+  ],
+  "colors": [
+   "coklat"
+  ],
+  "fit": "",
+  "price": 975000,
+  "sizes": [],
+  "url": "https://www.bro.do/products/820783/comforto-boots-vintage-brown-bs",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://www.bro.do/products/827669/brodo-__-sneakers-arez-full-black",
+  "name": "BRODO - Sneakers Arez Full Black",
   "brand": "Brodo",
   "category": "alas kaki",
   "styles": [
@@ -532,29 +658,53 @@
    "hitam"
   ],
   "fit": "",
-  "price": 130900,
+  "price": 783870,
   "sizes": [],
-  "url": "https://www.bro.do/products/820866/brodo-__-sandal-broslides-bro__do-full-black",
+  "url": "https://www.bro.do/products/827669/brodo-__-sneakers-arez-full-black",
   "last_checked": "2026-12-19"
  },
  {
-  "id": "https://www.bro.do/products/914571/tecnico-tennis-padel-polo-burgundy",
-  "name": "Tecnico Tennis Padel Polo Burgundy",
+  "id": "https://www.bro.do/products/820666/brodo-__-sneakers-active-inizio-arctic-wolf-white",
+  "name": "BRODO - Sneakers Active Inizio Arctic Wolf White",
   "brand": "Brodo",
-  "category": "atasan",
+  "category": "alas kaki",
   "styles": [
-   "smart casual"
+   "sporty",
+   "casual"
   ],
   "occasions": [
-   "kerja",
+   "olahraga",
+   "harian"
+  ],
+  "colors": [
+   "putih"
+  ],
+  "fit": "",
+  "price": 501270,
+  "sizes": [],
+  "url": "https://www.bro.do/products/820666/brodo-__-sneakers-active-inizio-arctic-wolf-white",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://www.bro.do/products/900291/brodo-__-sneakers-ace-nova-anniv-dark-brown",
+  "name": "BRODO - Sneakers Ace Nova Anniv Dark Brown",
+  "brand": "Brodo",
+  "category": "alas kaki",
+  "styles": [
+   "casual",
+   "street"
+  ],
+  "occasions": [
    "harian",
    "hangout"
   ],
-  "colors": [],
+  "colors": [
+   "coklat"
+  ],
   "fit": "",
-  "price": 249000,
+  "price": 634000,
   "sizes": [],
-  "url": "https://www.bro.do/products/914571/tecnico-tennis-padel-polo-burgundy",
+  "url": "https://www.bro.do/products/900291/brodo-__-sneakers-ace-nova-anniv-dark-brown",
   "last_checked": "2026-12-19"
  },
  {
@@ -578,28 +728,6 @@
   "last_checked": "2026-12-19"
  },
  {
-  "id": "https://www.bro.do/products/820599/brodo-__-sneakers-forte-slip-on-full-black",
-  "name": "BRODO - Sneakers Forte Slip On Full Black",
-  "brand": "Brodo",
-  "category": "alas kaki",
-  "styles": [
-   "casual",
-   "street"
-  ],
-  "occasions": [
-   "harian",
-   "hangout"
-  ],
-  "colors": [
-   "hitam"
-  ],
-  "fit": "",
-  "price": 411870,
-  "sizes": [],
-  "url": "https://www.bro.do/products/820599/brodo-__-sneakers-forte-slip-on-full-black",
-  "last_checked": "2026-12-19"
- },
- {
   "id": "https://kasual.id/shop/amber-dark-grey-chino-workpant",
   "name": "Dark Grey Chino Workpant",
   "brand": "KASUAL",
@@ -617,7 +745,13 @@
   ],
   "fit": "",
   "price": 389000,
-  "sizes": [],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
   "url": "https://kasual.id/shop/amber-dark-grey-chino-workpant",
   "last_checked": "2026-12-19"
  },
@@ -639,7 +773,13 @@
   ],
   "fit": "",
   "price": 499000,
-  "sizes": [],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
   "url": "https://kasual.id/shop/army-refine-double-zipper-jacket",
   "last_checked": "2026-12-19"
  },
@@ -661,7 +801,13 @@
   ],
   "fit": "",
   "price": 229000,
-  "sizes": [],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
   "url": "https://kasual.id/shop/basic-oxford-black-shirt",
   "last_checked": "2026-12-19"
  },
@@ -683,7 +829,13 @@
   ],
   "fit": "",
   "price": 229000,
-  "sizes": [],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
   "url": "https://kasual.id/shop/basic-oxford-cream-shirt",
   "last_checked": "2026-12-19"
  },
@@ -705,7 +857,13 @@
   ],
   "fit": "",
   "price": 229000,
-  "sizes": [],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
   "url": "https://kasual.id/shop/basic-oxford-maya-blue-shirt",
   "last_checked": "2026-12-19"
  },
@@ -727,7 +885,13 @@
   ],
   "fit": "",
   "price": 229000,
-  "sizes": [],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
   "url": "https://kasual.id/shop/basic-oxford-navy-shirt",
   "last_checked": "2026-12-19"
  },
@@ -749,7 +913,13 @@
   ],
   "fit": "",
   "price": 229000,
-  "sizes": [],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
   "url": "https://kasual.id/shop/basic-oxford-white-shirt",
   "last_checked": "2026-12-19"
  },
@@ -770,7 +940,13 @@
   ],
   "fit": "",
   "price": 259000,
-  "sizes": [],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
   "url": "https://kasual.id/shop/black-ammar-koko-shirt",
   "last_checked": "2026-12-19"
  },
@@ -792,7 +968,13 @@
   ],
   "fit": "",
   "price": 599000,
-  "sizes": [],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
   "url": "https://kasual.id/shop/black-atelier-denim-jacket",
   "last_checked": "2026-12-19"
  },
@@ -814,7 +996,13 @@
   ],
   "fit": "",
   "price": 389000,
-  "sizes": [],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
   "url": "https://kasual.id/shop/black-chino-workpant",
   "last_checked": "2026-12-19"
  },
@@ -835,7 +1023,13 @@
   ],
   "fit": "",
   "price": 399000,
-  "sizes": [],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
   "url": "https://kasual.id/shop/black-koko-basic",
   "last_checked": "2026-12-19"
  },
@@ -857,7 +1051,13 @@
   ],
   "fit": "",
   "price": 599000,
-  "sizes": [],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
   "url": "https://kasual.id/shop/black-marco-suede-jacket",
   "last_checked": "2026-12-19"
  },
@@ -879,7 +1079,13 @@
   ],
   "fit": "",
   "price": 259000,
-  "sizes": [],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
   "url": "https://kasual.id/shop/black-oasis-oversized-shirt",
   "last_checked": "2026-12-19"
  },
@@ -899,7 +1105,20 @@
   "colors": [],
   "fit": "",
   "price": 499000,
-  "sizes": [],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "3XL",
+   "XXL",
+   "XL",
+   "XS",
+   "29",
+   "30",
+   "32",
+   "34",
+   "36"
+  ],
   "url": "https://www.bodypack.com/id/products/bodypack-orion-relax-fit-ankle-pants",
   "last_checked": "2026-12-19"
  },
@@ -919,7 +1138,20 @@
   "colors": [],
   "fit": "",
   "price": 549000,
-  "sizes": [],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "3XL",
+   "29",
+   "30",
+   "32",
+   "34",
+   "36",
+   "XS",
+   "XXL"
+  ],
   "url": "https://www.bodypack.com/id/products/bodypack-travis-slim-fit-ankle-pants",
   "last_checked": "2026-12-19"
  },
@@ -939,7 +1171,14 @@
   "colors": [],
   "fit": "",
   "price": 249000,
-  "sizes": [],
+  "sizes": [
+   "S",
+   "M",
+   "XL",
+   "XXL",
+   "L",
+   "3XL"
+  ],
   "url": "https://www.bodypack.com/id/products/bodypack-jesper-t-shirt-short-sleeves",
   "last_checked": "2026-12-19"
  },
@@ -959,7 +1198,14 @@
   "colors": [],
   "fit": "",
   "price": 249000,
-  "sizes": [],
+  "sizes": [
+   "S",
+   "L",
+   "XL",
+   "XXL",
+   "3XL",
+   "M"
+  ],
   "url": "https://www.bodypack.com/id/products/bodypack-raya-t-shirt-short-sleeves",
   "last_checked": "2026-12-19"
  },
@@ -999,7 +1245,14 @@
   "colors": [],
   "fit": "",
   "price": 249000,
-  "sizes": [],
+  "sizes": [
+   "S",
+   "L",
+   "XL",
+   "XXL",
+   "3XL",
+   "M"
+  ],
   "url": "https://www.bodypack.com/id/products/bodypack-nowise-t-shirt-short-sleeves",
   "last_checked": "2026-12-19"
  },
@@ -1019,7 +1272,14 @@
   "colors": [],
   "fit": "",
   "price": 249000,
-  "sizes": [],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "3XL",
+   "XXL"
+  ],
   "url": "https://www.bodypack.com/id/products/bodypack-dale-short-sleeves-shirt",
   "last_checked": "2026-12-19"
  },
@@ -1039,7 +1299,19 @@
   "colors": [],
   "fit": "",
   "price": 159000,
-  "sizes": [],
+  "sizes": [
+   "S",
+   "XL",
+   "XXL",
+   "L",
+   "M",
+   "3XL",
+   "29",
+   "30",
+   "32",
+   "34",
+   "36"
+  ],
   "url": "https://www.bodypack.com/id/products/bodypack-pixar-cap-baseball-caps",
   "last_checked": "2026-12-19"
  },
@@ -1370,17 +1642,19 @@
   "last_checked": "2026-12-19"
  },
  {
-  "name": "Junior T-Shirt Basic",
+  "name": "Sweatpant",
   "brand": "Human Greatness",
-  "category": "atasan",
-  "price": 39000,
+  "category": "bawahan",
+  "price": 235000,
   "sizes": [
    "S",
    "M",
-   "L"
+   "L",
+   "XL",
+   "XXL"
   ],
-  "url": "https://hgbasiclabs.com/products/junior-t-shirt-basic",
-  "id": "https://hgbasiclabs.com/products/junior-t-shirt-basic",
+  "url": "https://hgbasiclabs.com/products/sweatpant",
+  "id": "https://hgbasiclabs.com/products/sweatpant",
   "styles": [
    "casual",
    "street"

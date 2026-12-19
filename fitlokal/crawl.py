@@ -48,7 +48,10 @@ def sitemap_product_urls(session: requests.Session, sitemap: str, pattern: str, 
         seen.add(url)
         if not allowed(url, session):
             continue
-        r = session.get(url, timeout=25, headers={"User-Agent": UA})
+        try:
+            r = session.get(url, timeout=45, headers={"User-Agent": UA})
+        except requests.RequestException:
+            continue
         time.sleep(DELAY)
         if r.status_code != 200:
             continue
@@ -123,6 +126,31 @@ def infer_style_occasion(name: str, category: str, brand: str) -> tuple[list[str
     return ["casual", "street"], ["harian", "hangout"]
 
 
+def _norm_size(v: str) -> str:
+    v = v.strip().upper()
+    return {"2XL": "XXL", "XXXL": "3XL"}.get(v, v)
+
+
+def sizes_from_html(html: str, brand: str) -> list[str]:
+    """Ukuran yang tersedia, dibaca dari data di halaman. Kosong bila brand belum didukung atau tidak terbaca."""
+    out: list[str] = []
+    if brand == "Eiger":  # varian dengan stok > 0
+        pairs = re.findall(r'"size":"([^"]+)","sizeSlug":"[^"]*".{0,500}?"stock":(\d+)', html)
+        out = [sz for sz, stock in pairs if int(stock) > 0]
+    elif brand == "Bodypack":  # varian Shopify yang availableForSale
+        for avail, opts in re.findall(r'"availableForSale":(true|false).{0,1500}?"selectedOptions":\[([^\]]*)\]', html):
+            m = re.search(r'"name":"Size","value":"([^"]+)"', opts)
+            if avail == "true" and m:
+                out.append(m.group(1))
+    elif brand == "KASUAL":  # tombol ukuran; stok per ukuran tidak terbaca di halaman
+        out = re.findall(r'data-tryon-size="([^"]+)"', html)
+    seen: list[str] = []
+    for sz in map(_norm_size, out):
+        if sz and sz not in seen:
+            seen.append(sz)
+    return seen
+
+
 def row_from_product(node: dict, url: str, brand: str, today: str | None = None) -> dict | None:
     price, in_stock = price_idr(node)
     name = re.sub(r"\s+", " ", htmllib.unescape(str(node["name"]))).strip()
@@ -145,7 +173,7 @@ def crawl_brand(session: requests.Session, brand: str, sitemap: str, pattern: st
         if not allowed(u, session):
             continue
         try:
-            r = session.get(u, timeout=25, headers={"User-Agent": UA})
+            r = session.get(u, timeout=45, headers={"User-Agent": UA})
         except requests.RequestException:
             continue
         time.sleep(DELAY)
@@ -154,5 +182,6 @@ def crawl_brand(session: requests.Session, brand: str, sitemap: str, pattern: st
         node = product_from_jsonld(r.text)
         row = node and row_from_product(node, u, brand)
         if row:
+            row["sizes"] = sizes_from_html(r.text, brand)
             rows.append(row)
     return rows

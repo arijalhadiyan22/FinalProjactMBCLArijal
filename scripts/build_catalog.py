@@ -16,7 +16,7 @@ import requests
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from fitlokal.crawl import crawl_brand  # noqa: E402
+from fitlokal.crawl import NOT_MENS, crawl_brand  # noqa: E402
 from fitlokal.webprice import UA, fetch_shopify  # noqa: E402
 
 BRANDS = [
@@ -37,7 +37,10 @@ def main():
     a = ap.parse_args()
     s = requests.Session()
     s.headers["User-Agent"] = UA
+    out_json = ROOT / "data" / "brand_catalog.json"
+    old = json.loads(out_json.read_text(encoding="utf-8")) if out_json.exists() else []
     rows = []
+    ran = set()
     for brand, kind, url, pat in BRANDS:
         if a.only and a.only.lower() != brand.lower():
             continue
@@ -46,16 +49,20 @@ def main():
                 from datetime import date
                 got = [dict(r, id=r["url"], styles=["casual", "street"], occasions=["harian", "hangout"],
                             colors=[], fit="", last_checked=date.today().isoformat())
-                       for r in fetch_shopify(url, brand, pages=1, session=s) if r["price"]][: a.limit]
+                       for r in fetch_shopify(url, brand, pages=1, session=s)
+                       if r["price"] and not NOT_MENS.search(r["name"])][: a.limit]
             else:
                 got = crawl_brand(s, brand, url, pat, a.limit)
         except requests.RequestException as e:
             print(f"{brand}: GAGAL ({type(e).__name__})")
             continue
         print(f"{brand}: {len(got)} produk")
-        rows += got
+        if got:  # brand yang gagal/kosong mempertahankan data lama
+            ran.add(brand)
+            rows += got
+    rows = [r for r in old if r["brand"] not in ran] + rows
     (ROOT / "data").mkdir(exist_ok=True)
-    (ROOT / "data" / "brand_catalog.json").write_text(json.dumps(rows, ensure_ascii=False, indent=1), encoding="utf-8")
+    out_json.write_text(json.dumps(rows, ensure_ascii=False, indent=1), encoding="utf-8")
     with open(ROOT / "templates" / "notion" / "FitLokal-Katalog-brand.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(HEAD)

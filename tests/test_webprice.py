@@ -52,3 +52,15 @@ def test_category_edge_cases_and_filters():
     assert row_from_product({"@type": "Product", "name": "WALK! WOMEN&apos;S JOGGER", "offers": off}, "u", "X") is None
     r = row_from_product({"@type": "Product", "name": "MEN&apos;S TEE", "offers": off}, "u", "X")
     assert r and r["name"] == "MEN'S TEE"
+
+
+def test_sizes_from_html():
+    from fitlokal.crawl import sizes_from_html
+    eiger = ('{"attributes":{"sku":"1","size":"S","sizeSlug":"S","price":{"x":1},"stock":0}},'
+             '{"attributes":{"sku":"2","size":"XL","sizeSlug":"XL","price":{"x":1},"stock":5}}')
+    assert sizes_from_html(eiger, "Eiger") == ["XL"]
+    bp = ('"availableForSale":true,"id":"a","selectedOptions":[{"name":"Color","value":"Black"},{"name":"Size","value":"2XL"}]'
+          '"availableForSale":false,"id":"b","selectedOptions":[{"name":"Color","value":"Black"},{"name":"Size","value":"S"}]')
+    assert sizes_from_html(bp, "Bodypack") == ["XXL"]
+    assert sizes_from_html('<button data-tryon-size="L"></button><button data-tryon-size="XL"></button>', "KASUAL") == ["L", "XL"]
+    assert sizes_from_html("<html>", "Brodo") == []
