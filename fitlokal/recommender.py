@@ -1,6 +1,8 @@
 """Mesin aturan (gratis): pilih item, susun outfit, tulis alasan cocok."""
 from __future__ import annotations
 
+import re
+
 from .body import body_analysis
 from .models import Item, Outfit, Profile
 
@@ -16,6 +18,7 @@ def score(item: Item, occasions: list[str], styles: list[str], votes: dict[str, 
     if votes.get(item.id) == "tidak":
         return -1
     s = 2.0 * any(o in item.occasions for o in occasions) + 2.0 * any(x in item.styles for x in styles)
+    s -= 3.0 * bool(re.search(r"slim|skinny|tapered", item.name, re.I))  # menekan perut
     s += 1.5 * (styles[0] in item.styles)  # gaya utama (mis. koko) menang atas gaya pendamping (batik)
     s += 1.0 * bool(set(item.colors) & DARK)  # warna gelap menyamarkan perut
     s += 1.5 * (votes.get(item.id) == "suka")
@@ -39,6 +42,11 @@ def _explain(items: list[Item], profile: Profile) -> list[str]:
     if a["whtr"] and a["whtr"] > 0.6:
         out.append("Pilih ukuran berdasarkan lingkar perut agar nyaman bergerak seharian.")
     return out
+
+
+def missing_slots(pool: list[Item]) -> list[str]:
+    """Kategori wajib (atasan/bawahan/alas kaki) yang tidak punya satu pun item di pool."""
+    return [s for s in SLOTS if not any(i.category == s for i in pool)]
 
 
 def recommend(pool: list[Item], profile: Profile, occasion: str, style: str,

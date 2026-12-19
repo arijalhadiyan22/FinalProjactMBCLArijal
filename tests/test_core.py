@@ -108,3 +108,11 @@ def test_primary_style_beats_companion_style():
     from fitlokal.recommender import recommend
     out = recommend(catalog.load_seed(), P, "Acara formal", "Koko modern", n=1)[0]
     assert any("koko" in i.styles for i in out.items)
+
+
+def test_brand_catalog_loads_and_missing_slots_reported():
+    from fitlokal.recommender import missing_slots
+    b = catalog.load_brand_catalog()
+    assert b and all(i.price and i.url.startswith("http") and i.last_checked for i in b)
+    assert missing_slots([i for i in b if i.category == "atasan"]) == ["bawahan", "alas kaki"]
+    assert not any("women" in i.name.lower() for i in b)

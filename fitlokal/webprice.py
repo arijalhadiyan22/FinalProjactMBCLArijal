@@ -56,15 +56,16 @@ def parse_jsonld_price(html: str) -> int | None:
 
 def guess_category(title: str, product_type: str = "") -> str | None:
     t = f"{title} {product_type}".lower()
+    t = re.sub(r"(short|long|half)[- ]?sleeves?", " ", t)  # lengan pendek/panjang bukan celana pendek
     rules = [
-        ("alas kaki", ("sepatu", "sneaker", "sandal", "boots", "shoe", "slip on", "loafer")),
-        ("bawahan", ("celana", "pants", "chino", "jogger", "short", "cargo", "denim", "jeans")),
-        ("outer", ("jaket", "jacket", "coach", "hoodie", "cardigan", "blazer", "vest", "sweater")),
-        ("atasan", ("kaos", "t-shirt", "tee", "kemeja", "shirt", "polo", "koko", "henley", "longsleeve")),
-        ("aksesori", ("tas", "bag", "topi", "cap", "belt", "ikat pinggang", "dompet", "backpack", "ransel")),
+        ("alas kaki", r"sepatu|sneakers?|sandal|boots?|shoes?|slip[- ]on|loafers?|pantofel"),
+        ("atasan", r"kaos|t-?shirt|\btee\b|kemeja|shirt|polo|koko|henley|longsleeve"),
+        ("bawahan", r"celana|pants?|chino|jogger|shorts?\b|cargo|denim|jeans|workpant"),
+        ("outer", r"jaket|jacket|coach|hoodie|cardigan|blazer|\bvest\b|sweater|crewneck"),
+        ("aksesori", r"\btas\b|\bbags?\b|\btopi\b|\bcap\b|\bbelt\b|ikat pinggang|dompet|backpack|ransel"),
     ]
-    for cat, words in rules:
-        if any(w in t for w in words):
+    for cat, pat in rules:
+        if re.search(pat, t):
             return cat
     return None
 

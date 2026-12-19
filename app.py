@@ -9,7 +9,7 @@ from fitlokal.claude_rec import recommend_with_claude
 from fitlokal.config import load_config
 from fitlokal.feedback import FeedbackStore
 from fitlokal.models import CATEGORIES, Profile
-from fitlokal.recommender import OCCASIONS, STYLES, recommend, score
+from fitlokal.recommender import OCCASIONS, STYLES, missing_slots, recommend, score
 
 st.set_page_config(page_title="FitLokal", page_icon="👔", layout="wide")
 
@@ -52,7 +52,7 @@ def load_data():
             profile = notion_profile(CFG.notion_token, CFG.profile_db)
         except ns.NotionError as e:
             notes.append(f"Profil Notion gagal dimuat ({e}); memakai profil bawaan.")
-    return items or catalog.load_seed(), profile or Profile(), notes, items is not None
+    return items or catalog.load_brand_catalog() or catalog.load_seed(), profile or Profile(), notes, items is not None
 
 
 ITEMS, PROFILE, NOTES, FROM_NOTION = load_data()
@@ -152,9 +152,15 @@ else:
                 st.warning(f"Claude gagal ({type(e).__name__}); memakai mesin aturan.")
         st.session_state.outfits = outfits
         st.session_state.empty = not outfits
+        st.session_state.missing = missing_slots(pool)
     if st.session_state.get("empty"):
-        st.info("Belum ada kombinasi lengkap untuk pilihan ini. Tambahkan item atasan, bawahan, "
-                "dan alas kaki yang cocok ke katalog Notion, atau longgarkan budget.")
+        miss = st.session_state.get("missing")
+        if miss:
+            st.warning(f"Tidak ada item **{', '.join(miss)}** dalam budget Rp{low:,}–Rp{high:,} dan size Anda. "
+                       "Naikkan batas budget di atas, atau tambahkan item murah ke katalog.")
+        else:
+            st.info("Item ada, tapi tidak ada kombinasi yang cocok dengan occasion dan gaya ini. "
+                    "Coba occasion atau gaya lain.")
     for oi, o in enumerate(st.session_state.get("outfits", [])):
         st.subheader(f"{o.title} ({'Claude' if o.source == 'claude' else 'aturan'})")
         cols = st.columns(len(o.items))

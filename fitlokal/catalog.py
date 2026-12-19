@@ -8,6 +8,7 @@ from pathlib import Path
 from .models import LETTER_SIZES, Item, Profile
 
 SEED_PATH = Path(__file__).resolve().parent.parent / "data" / "catalog.json"
+BRAND_PATH = SEED_PATH.with_name("brand_catalog.json")
 STALE_DAYS = 30
 
 
@@ -75,3 +76,16 @@ def price_label(item: Item, today: date | None = None) -> str:
 
 def filter_items(items: list[Item], profile: Profile, low: int, high: int) -> list[Item]:
     return [i for i in items if size_ok(i, profile) and budget_ok(i, low, high)]
+
+
+def load_brand_catalog(path: Path | None = None) -> list[Item]:
+    """Katalog hasil crawl website brand (harga nyata, tanggal cek tercatat). Kosong bila belum dibuat."""
+    path = path or BRAND_PATH
+    if not path.exists():
+        return []
+    return [
+        Item(id=r["id"], name=r["name"], brand=r["brand"], category=r["category"], styles=r["styles"],
+             occasions=r["occasions"], colors=r["colors"], fit=r.get("fit", ""), price=r["price"],
+             sizes=r.get("sizes", []), url=r["url"], last_checked=r["last_checked"])
+        for r in json.loads(path.read_text(encoding="utf-8"))
+    ]

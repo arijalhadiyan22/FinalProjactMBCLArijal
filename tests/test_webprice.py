@@ -26,3 +26,29 @@ def test_shopify_parse():
 def test_category_guess():
     assert guess_category("Celana Chino Slim") == "bawahan"
     assert guess_category("Gift Card") is None
+
+
+def test_crawl_row_rules():
+    from fitlokal.crawl import row_from_product, price_idr, infer_colors
+    ok = {"@type": "Product", "name": "Kemeja Oxford Black", "offers": {"price": "259000", "priceCurrency": "IDR",
+          "availability": "https://schema.org/InStock"}}
+    r = row_from_product(ok, "https://x.id/p/1", "X", "2026-12-19")
+    assert r["price"] == 259000 and r["category"] == "atasan" and r["colors"] == ["hitam"]
+    usd = {"@type": "Product", "name": "Kaos", "offers": {"price": "10", "priceCurrency": "USD"}}
+    assert row_from_product(usd, "u", "X") is None  # bukan rupiah -> dilewati
+    sold = dict(ok, offers={"price": "100000", "priceCurrency": "IDR", "availability": "https://schema.org/OutOfStock"})
+    assert row_from_product(sold, "u", "X") is None
+    assert price_idr({"offers": {"price": "0", "priceCurrency": "IDR"}})[0] is None
+    assert row_from_product({"@type": "Product", "name": "Gift Card", "offers": {"price": "5000", "priceCurrency": "IDR"}}, "u", "X") is None
+
+
+def test_category_edge_cases_and_filters():
+    from fitlokal.crawl import row_from_product
+    assert guess_category("Bodypack Nowise T-Shirt Short Sleeves") == "atasan"
+    assert guess_category("Option Short Pant") == "bawahan"
+    assert guess_category("Sneakers Ace Loafers") == "alas kaki"
+    assert guess_category("Tas Selempang") == "aksesori"
+    off = {"price": "199000", "priceCurrency": "IDR"}
+    assert row_from_product({"@type": "Product", "name": "WALK! WOMEN&apos;S JOGGER", "offers": off}, "u", "X") is None
+    r = row_from_product({"@type": "Product", "name": "MEN&apos;S TEE", "offers": off}, "u", "X")
+    assert r and r["name"] == "MEN'S TEE"
