@@ -15,6 +15,7 @@ from urllib.parse import urlparse
 
 import requests
 
+from .catalog import norm_size
 from .webprice import UA, allowed, guess_category
 
 DELAY = 1.2
@@ -131,8 +132,7 @@ def infer_style_occasion(name: str, category: str, brand: str) -> tuple[list[str
 
 
 def _norm_size(v: str) -> str:
-    v = v.strip().upper()
-    return {"2XL": "XXL", "XXXL": "3XL"}.get(v, v)
+    return norm_size(v)
 
 
 def sizes_from_html(html: str, brand: str) -> list[str]:

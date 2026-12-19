@@ -177,3 +177,49 @@ def test_public_mode_owner_check_and_session_only_votes(tmp_path):
     st = FeedbackStore(Boom(), "db", path, session_only=True)
     st.vote(Item(id="a", name="n"), "tidak")
     assert st.votes == {"a": "tidak"} and not path.exists()
+
+
+def test_size_precision_for_jumbo_user():
+    big = Profile(ukuran_atasan="XXXL")  # ditulis XXXL = 3XL
+    only_xl = mk("a", "atasan", ["S", "M", "L", "XL"])
+    has_3xl = mk("b", "atasan", ["XL", "XXXL"])
+    to_5xl = mk("c", "atasan", ["4XL", "5XL"])
+    unknown = mk("d", "atasan")
+    st = lambda i, **k: catalog.size_status(i, big, **k)
+    assert st(only_xl) == "no" and st(has_3xl) == "ok" and st(unknown) == "unknown"
+    assert st(to_5xl) == "ok" and st(to_5xl, exact=True) == "no"  # tepat: 3XL harus tercantum
+    assert st(has_3xl, exact=True) == "ok"
+    pool = [only_xl, has_3xl, to_5xl, unknown]
+    ids = lambda **k: [i.id for i in catalog.filter_items(pool, big, 0, 10**9, **k)]
+    assert ids() == ["b", "c", "d"]
+    assert ids(strict=True) == ["b", "c"]  # produk tanpa data ukuran dibuang
+    assert ids(exact=True, strict=True) == ["b"]
+
+
+def test_size_aliases_combined_and_numeric():
+    assert catalog.norm_size(" xxxl ") == "3XL" and catalog.norm_size("2xl") == "XXL" and catalog.norm_size("l/xl") == "L/XL"
+    p = Profile(ukuran_atasan="XL")
+    assert catalog.size_status(mk("e", "atasan", ["M/L", "L/XL"]), p, exact=True) == "ok"  # 'L/XL' memuat XL
+    pants = Profile(ukuran_celana="38")
+    assert catalog.size_status(mk("f", "bawahan", ["30", "32", "34"]), pants) == "no"
+    assert catalog.size_status(mk("g", "bawahan", ["34", "40"]), pants) == "ok"
+    assert catalog.size_status(mk("h", "bawahan", ["34", "40"]), pants, exact=True) == "no"
+    shoes = Profile(ukuran_sepatu="44")
+    assert catalog.size_status(mk("i", "alas kaki", ["42", "44"]), shoes) == "ok"
+    assert catalog.size_status(mk("j", "alas kaki"), shoes) == "unknown"
+    letter_pants = Profile(ukuran_atasan="XXL")
+    assert catalog.size_status(mk("k", "bawahan", ["S", "XXL", "3XL"]), letter_pants) == "ok"
+
+
+def test_plus_size_brand_data_integrity():
+    brands = catalog.load_plus_brands()
+    assert len(brands) >= 5
+    for b in brands:
+        assert b["nama"] and b["kanal"]
+        assert b["url"] == "" or b["url"].startswith("https://")
+        for k in ("ukuran_min", "ukuran_max"):
+            assert b[k] == "" or catalog._letter_rank(b[k]) is not None, (b["nama"], k)
+    by = {b["nama"]: b for b in brands}
+    assert catalog.plus_brand_covers(by["BIG JORDAN"], "XXXL") is True
+    assert catalog.plus_brand_covers(by["Big Apparel House (BAH)"], "6XL") is False
+    assert catalog.plus_brand_covers(by["XLUNO by Laskala"], "3XL") is None

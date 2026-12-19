@@ -14,6 +14,6 @@ def test_app_runs_and_recommends(monkeypatch, tmp_path):
     assert not at.exception
     assert any("Outfit 1" in s.value for s in at.subheader)
     assert at.expander  # penjelasan kenapa cocok
-    for page in ("Profil", "Katalog"):
+    for page in ("Profil", "Katalog", "Brand plus-size"):
         at.sidebar.radio[0].set_value(page).run()
         assert not at.exception

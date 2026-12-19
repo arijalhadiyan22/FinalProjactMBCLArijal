@@ -1,0 +1,21 @@
+{
+ "catatan": "Referensi dari hasil pencarian web (Desember 2026), belum diverifikasi langsung. Ukuran dan harga berasal dari judul/cuplikan listing dan bisa berubah. Sebagian besar adalah toko di marketplace, bukan situs brand.",
+ "brands": [
+  {"nama": "BIG JORDAN", "jenis": "Polo, kaos polos, kemeja oxford lengan pendek", "ukuran_min": "3XL", "ukuran_max": "8XL",
+   "harga": "sekitar Rp189.000 - Rp219.000", "kanal": "Tokopedia", "url": "https://www.tokopedia.com/bigjordan", "keterangan": ""},
+  {"nama": "Big Apparel House (BAH)", "jenis": "Kemeja batik, printing, flanel", "ukuran_min": "2XL", "ukuran_max": "5XL",
+   "harga": "batik sekitar Rp259.000 - Rp289.000", "kanal": "Tokopedia", "url": "https://www.tokopedia.com/bigapparelhouse", "keterangan": "Cocok untuk acara formal atau kondangan."},
+  {"nama": "ICW (Icanwear)", "jenis": "Kemeja pantai, polo, celana pendek", "ukuran_min": "3XL", "ukuran_max": "10XL",
+   "harga": "", "kanal": "Tokopedia", "url": "https://www.tokopedia.com/icanwearid", "keterangan": "Sebagian listing mencantumkan ukuran sampai 12XL."},
+  {"nama": "Dickyt Store", "jenis": "Kemeja basic lengan panjang, kaos jumbo", "ukuran_min": "3XL", "ukuran_max": "5XL",
+   "harga": "contoh kemeja sekitar Rp322.500", "kanal": "Tokopedia", "url": "https://www.tokopedia.com/dickytstore", "keterangan": "Sebagian lini sampai 7XL."},
+  {"nama": "WGB (Wah Gede Banget)", "jenis": "Pakaian khusus pria berukuran besar, sejak 2014", "ukuran_min": "XL", "ukuran_max": "6XL",
+   "harga": "", "kanal": "Situs resmi (alamat belum terverifikasi)", "url": "", "keterangan": "Seluruh katalognya big size. Cari lewat nama brand di Shopee atau Instagram."},
+  {"nama": "XLUNO by Laskala", "jenis": "Polo knit jumbo lengan pendek", "ukuran_min": "", "ukuran_max": "",
+   "harga": "sekitar Rp244.000 - Rp344.000", "kanal": "Tokopedia", "url": "", "keterangan": "Rentang ukuran tidak tercantum di cuplikan; cek size chart."},
+  {"nama": "mymanofficialstore", "jenis": "Kemeja formal polos", "ukuran_min": "", "ukuran_max": "5XL",
+   "harga": "sekitar Rp125.000 - Rp130.000", "kanal": "Tokopedia", "url": "", "keterangan": "Cocok untuk kerja."},
+  {"nama": "Oureino Official", "jenis": "Kemeja polos lengan pendek", "ukuran_min": "2XL", "ukuran_max": "5XL",
+   "harga": "", "kanal": "Tokopedia", "url": "", "keterangan": ""}
+ ]
+}

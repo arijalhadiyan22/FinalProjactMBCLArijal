@@ -99,7 +99,7 @@ def build(owner: bool = False):
     f.append(table([["Isi panduan"],
                     ["1. Apa itu FitLokal dan cara membukanya"], ["2. Membuat rekomendasi outfit"],
                     ["3. Membaca kartu produk"], ["4. Memberi feedback: Suka dan Tidak"],
-                    ["5. Halaman Katalog dan Profil"], ["6. Hal yang perlu diingat soal harga dan ukuran"],
+                    ["5. Ukuran saya, Katalog, Profil, dan Brand plus-size"], ["6. Hal yang perlu diingat soal harga dan ukuran"],
                     ["7. Pertanyaan yang sering muncul"]]
                    + ([["8. Untuk pemilik: mengelola data di Notion"]] if owner else []), [W]))
     f.append(PageBreak())
@@ -142,16 +142,27 @@ def build(owner: bool = False):
           callout("Mode publik", "Kalau Anda membuka aplikasi lewat link umum, pilihan Suka/Tidak hanya berlaku selama Anda membuka aplikasi dan "
                   "tidak tersimpan permanen. Pemilik aplikasi memakai link khusus agar pilihannya tersimpan.")]
 
-    f += [h1("5. Halaman Katalog dan Profil"),
+    f += [h1("5. Ukuran saya, Katalog, Profil, dan Brand plus-size"),
+          h2("Ukuran saya (panel kiri)"),
+          p("Atur ukuran Anda di panel kiri sebelum mencari: <b>Atasan/outer</b> (S sampai 8XL), <b>Celana</b> (angka pinggang atau huruf), dan <b>Sepatu</b>. "
+            "Filter ini berlaku di Rekomendasi dan Katalog."),
+          *bullets(["<b>Cara mencocokkan:</b> <i>Sama atau lebih besar</i> menampilkan produk yang tersedia sampai ukuran Anda atau lebih besar. "
+                    "<i>Ukuran saya tersedia (tepat)</i> hanya menampilkan produk yang mencantumkan ukuran Anda.",
+                    "<b>Hanya produk dengan ukuran terkonfirmasi:</b> menyembunyikan produk yang data ukurannya tidak ada. Untuk ukuran XXL ke atas, "
+                    "pilihan ini otomatis menyala karena banyak produk tidak punya data ukuran. Anda bisa mematikannya sendiri."]),
           h2("Katalog"),
           p("Menampilkan seluruh produk dalam bentuk grid. Atur <b>Budget</b> dan <b>Kategori</b> (atasan, outer, bawahan, alas kaki, aksesori) "
-            "untuk menyaring. Aplikasi otomatis menyembunyikan produk yang ukurannya terdata tetapi tidak sampai ukuran atasan pada profil, "
-            "dan produk yang pernah Anda tandai Tidak. Produk yang harga atau ukurannya belum tercatat tetap ditampilkan."),
+            "untuk menyaring. Aplikasi menyembunyikan produk yang ukurannya tidak cocok dan produk yang pernah Anda tandai Tidak. "
+            "Produk yang data ukurannya belum ada tetap tampil, kecuali pilihan ukuran terkonfirmasi menyala."),
           h2("Profil"),
-          p("Berisi berat badan, tinggi, lingkar perut, ukuran atasan, celana, dan sepatu. Aplikasi menghitung BMI dan rasio perut/tinggi, "
+          p("Berisi berat badan dan tinggi serta lingkar perut. Aplikasi menghitung BMI dan rasio perut/tinggi, "
             "lalu menampilkan <b>aturan potongan</b> untuk bentuk tubuh itu: memilih potongan regular atau relaxed, warna gelap di area tengah, "
             "garis vertikal, celana mid-rise lurus, dan bahan yang jatuh."),
-          p("Mengubah angka di halaman Profil hanya memengaruhi sesi Anda. Profil tetap yang tersimpan ada di Notion milik pemilik aplikasi.")]
+          p("Mengubah angka di halaman Profil hanya memengaruhi sesi Anda. Profil tetap yang tersimpan ada di Notion milik pemilik aplikasi."),
+          h2("Brand plus-size"),
+          p("Daftar brand dan toko yang menyediakan ukuran besar (sampai 8XL atau lebih), lengkap dengan rentang ukuran dan tautan ke toko. "
+            "Sebagian besar adalah penjual di marketplace, dan daftarnya berasal dari hasil pencarian yang <b>belum diverifikasi langsung</b>. "
+            "Cek size chart dan harga sebelum membeli.")]
 
     f += [h1("6. Hal yang perlu diingat soal harga dan ukuran"),
           *bullets(["<b>Harga dibaca dari situs brand pada tanggal tertentu.</b> Harga final, promo, dan ongkos kirim bisa berbeda. Selalu cek di halaman produk.",
@@ -163,7 +174,8 @@ def build(owner: bool = False):
     f += [h1("7. Pertanyaan yang sering muncul"),
           table([["Pertanyaan", "Jawaban"],
                  ["Foto tidak muncul.", "Foto dimuat dari server brand. Muat ulang halaman, atau periksa koneksi internet."],
-                 ["Rekomendasi kosong.", "Budget terlalu rendah atau tidak ada kombinasi yang cocok. Naikkan batas atas budget atau ganti gaya."],
+                 ["Rekomendasi kosong.", "Budget terlalu rendah, ukuran Anda tidak tersedia, atau tidak ada kombinasi yang cocok. Naikkan budget, ganti gaya, atau matikan pilihan ukuran terkonfirmasi."],
+                 ["Produk untuk ukuran besar sedikit.", "Brand lokal yang menyediakan ukuran jumbo memang terbatas. Lihat halaman Brand plus-size."],
                  ["Kenapa produk yang saya tandai Tidak hilang?", "Memang begitu. Di mode publik, produk itu kembali muncul begitu Anda membuka ulang aplikasi."],
                  ["Harga di toko berbeda.", "Harga di aplikasi dibaca pada tanggal tertentu. Pakai harga di toko sebagai acuan."],
                  ["Brand favorit saya tidak ada.", "Katalog hanya berisi brand yang sudah ditambahkan pemilik. Minta pemilik menambahkannya."],

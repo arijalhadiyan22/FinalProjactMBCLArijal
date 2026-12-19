@@ -4,7 +4,8 @@ from dataclasses import dataclass, field
 from urllib.parse import quote_plus
 
 CATEGORIES = ("atasan", "outer", "bawahan", "alas kaki", "aksesori")
-LETTER_SIZES = ["XS", "S", "M", "L", "XL", "XXL", "3XL", "4XL", "5XL"]
+LETTER_SIZES = ["XS", "S", "M", "L", "XL", "XXL", "3XL", "4XL", "5XL", "6XL", "7XL", "8XL", "9XL", "10XL"]
+SIZE_ALIASES = {"2XL": "XXL", "XXXL": "3XL", "XXXXL": "4XL", "XXXXXL": "5XL", "3XXL": "3XL", "XXXXXXL": "6XL"}
 
 
 @dataclass

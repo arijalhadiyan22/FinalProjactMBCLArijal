@@ -1,6 +1,8 @@
 """FitLokal: kurator outfit pria brand lokal Indonesia (Streamlit)."""
 from __future__ import annotations
 
+from urllib.parse import quote_plus
+
 import streamlit as st
 
 from fitlokal import catalog, notion_store as ns, ui
@@ -68,7 +70,25 @@ profile: Profile = st.session_state.profile
 
 st.sidebar.title("👔 FitLokal")
 st.sidebar.caption("Outfit pria dari brand lokal Indonesia, disesuaikan dengan bentuk tubuh Anda.")
-page = st.sidebar.radio("Halaman", ["Rekomendasi", "Profil", "Katalog"])
+page = st.sidebar.radio("Halaman", ["Rekomendasi", "Profil", "Katalog", "Brand plus-size"])
+
+SIZE_CHOICES = ["S", "M", "L", "XL", "XXL", "3XL", "4XL", "5XL", "6XL", "7XL", "8XL"]
+EXACT_LABEL, UP_LABEL = "Ukuran saya tersedia (tepat)", "Sama atau lebih besar"
+with st.sidebar.expander("Ukuran saya", expanded=True):
+    cur = catalog.norm_size(profile.ukuran_atasan)
+    profile.ukuran_atasan = st.selectbox("Atasan / outer", SIZE_CHOICES,
+                                         index=SIZE_CHOICES.index(cur) if cur in SIZE_CHOICES else SIZE_CHOICES.index("XL"))
+    profile.ukuran_celana = st.text_input("Celana: pinggang (angka) atau huruf", profile.ukuran_celana,
+                                          help="Contoh: 38, atau 3XL. Kosong = pakai ukuran atasan.").strip()
+    profile.ukuran_sepatu = st.text_input("Sepatu (angka)", profile.ukuran_sepatu).strip()
+    if not st.session_state.get("strict_touched"):  # ukuran besar: produk tanpa data ukuran tidak berguna
+        st.session_state.strict = (catalog._letter_rank(profile.ukuran_atasan) or 0) >= catalog._letter_rank("XXL")
+    MATCH = st.radio("Cara mencocokkan", [UP_LABEL, EXACT_LABEL],
+                     help="Tepat: ukuran Anda harus tercantum. Lebih besar: produk yang tersedia sampai ukuran lebih besar ikut tampil.")
+    STRICT = st.checkbox("Hanya produk dengan ukuran terkonfirmasi", key="strict",
+                         on_change=lambda: st.session_state.update(strict_touched=True),
+                         help="Menyembunyikan produk yang data ukurannya tidak tersedia, misalnya sepatu Brodo dan Kanky.")
+EXACT = MATCH == EXACT_LABEL
 st.sidebar.caption(
     f"Data: {'Notion' if FROM_NOTION else 'katalog brand (lokal)' if catalog.load_brand_catalog() else 'katalog contoh'} · "
     f"Rekomendasi: {'aturan + Claude opsional' if CFG.claude_enabled else 'aturan (gratis)'}"
@@ -107,10 +127,7 @@ if page == "Profil":
     profile.berat_kg = c[0].number_input("Berat (kg)", 30.0, 250.0, float(profile.berat_kg))
     profile.tinggi_cm = c[1].number_input("Tinggi (cm)", 120.0, 220.0, float(profile.tinggi_cm))
     profile.perut_cm = c[2].number_input("Lingkar perut (cm)", 50.0, 200.0, float(profile.perut_cm))
-    c = st.columns(3)
-    profile.ukuran_atasan = c[0].text_input("Ukuran atasan", profile.ukuran_atasan)
-    profile.ukuran_celana = c[1].text_input("Ukuran celana (angka)", profile.ukuran_celana)
-    profile.ukuran_sepatu = c[2].text_input("Ukuran sepatu", profile.ukuran_sepatu)
+    st.caption("Ukuran (atasan, celana, sepatu) diatur di panel kiri bagian Ukuran saya.")
     a = body_analysis(profile)
     c = st.columns(2)
     c[0].metric("BMI", a["bmi"])
@@ -123,14 +140,38 @@ elif page == "Katalog":
     st.header("Daftar produk")
     low, high = st.slider("Budget per item (Rp)", 0, 900_000, (150_000, 900_000), step=10_000)
     cat = st.multiselect("Kategori", CATEGORIES, default=list(CATEGORIES))
-    shown = [i for i in catalog.filter_items(ITEMS, profile, low, high)
+    shown = [i for i in catalog.filter_items(ITEMS, profile, low, high, exact=EXACT, strict=STRICT)
              if i.category in cat and store.votes.get(i.id) != "tidak"]
-    st.caption(f"{len(shown)} item. Filter size mengikuti ukuran atasan {profile.ukuran_atasan} ke atas; "
-               "item dengan harga/size belum dicatat tetap tampil.")
+    unknown = sum(catalog.size_status(i, profile, EXACT) == "unknown" for i in shown)
+    st.caption(f"{len(shown)} item untuk ukuran {profile.ukuran_atasan}"
+               + (f" · {unknown} di antaranya belum punya data ukuran (cek size chart di link)." if unknown else ".")
+               + ("" if STRICT else " Nyalakan \"Hanya produk dengan ukuran terkonfirmasi\" di panel kiri untuk menyembunyikannya."))
     cols = st.columns(4)
     for k, it in enumerate(shown):
         with cols[k % 4]:
             item_card(it, f"cat{k}")
+
+elif page == "Brand plus-size":
+    st.header("Brand plus-size")
+    st.info("Brand lokal yang menyediakan ukuran besar masih sedikit, dan sebagian besar menjual lewat marketplace, bukan situs sendiri. "
+            "Daftar ini berasal dari hasil pencarian dan **belum diverifikasi langsung**. Cek size chart dan harga di tiap toko sebelum membeli.")
+    only = st.checkbox(f"Hanya yang mencakup ukuran {profile.ukuran_atasan}")
+    for b in catalog.load_plus_brands():
+        covers = catalog.plus_brand_covers(b, profile.ukuran_atasan)
+        if only and covers is not True:
+            continue
+        with st.container(border=True):
+            c = st.columns([3, 2, 2])
+            c[0].markdown(f"**{b['nama']}**  \n{b['jenis']}")
+            rng = f"{b['ukuran_min'] or '?'} - {b['ukuran_max']}" if b["ukuran_max"] else "Ukuran: cek size chart"
+            c[1].markdown(f"{rng}  \n{b['harga'] or 'Harga: cek di toko'}")
+            tag = {True: "Mencakup ukuran Anda", False: "Di luar ukuran Anda", None: "Rentang belum jelas"}[covers]
+            c[1].caption(tag)
+            link = b["url"] or f"https://shopee.co.id/search?keyword={quote_plus(b['nama'])}"
+            c[2].link_button("Buka toko" if b["url"] else "Cari di Shopee", link, use_container_width=True)
+            if b["keterangan"]:
+                st.caption(b["keterangan"])
+    st.caption("Tips: pilih potongan regular atau relaxed, bahan katun tebal, dan warna gelap. Cocokkan dengan lingkar dada dan perut di size chart, bukan hanya label ukuran.")
 
 else:
     st.header("Rekomendasi outfit")
@@ -142,7 +183,7 @@ else:
     if CFG.claude_enabled and IS_OWNER:  # Claude berbayar: tidak ditawarkan ke pengunjung publik
         use_claude = st.checkbox("Sempurnakan dengan Claude (berbayar per token)", value=False)
     if st.button("Buat rekomendasi", type="primary"):
-        pool = catalog.filter_items(ITEMS, profile, low, high)
+        pool = catalog.filter_items(ITEMS, profile, low, high, exact=EXACT, strict=STRICT)
         outfits = recommend(pool, profile, occasion, style, store.votes)
         if use_claude and outfits:
             ranked = sorted(pool, key=lambda i: -score(i, OCCASIONS[occasion], STYLES[style], store.votes))
