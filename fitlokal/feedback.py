@@ -11,8 +11,10 @@ LOCAL_PATH = Path(__file__).resolve().parent.parent / "data" / "feedback.json"
 
 
 class FeedbackStore:
-    def __init__(self, client: ns.NotionClient | None = None, db_id: str = "", path: Path = LOCAL_PATH):
-        self.client, self.db_id, self.path = client, db_id, path
+    def __init__(self, client: ns.NotionClient | None = None, db_id: str = "", path: Path = LOCAL_PATH,
+                 session_only: bool = False):
+        """session_only: suara pengunjung hanya hidup selama sesi (tidak ke Notion/berkas)."""
+        self.client, self.db_id, self.path, self.session_only = client, db_id, path, session_only
         self.votes: dict[str, str] = {}
         self.warning = ""
         self._load()
@@ -29,13 +31,15 @@ class FeedbackStore:
             except ns.NotionError as e:
                 self.warning = f"Feedback Notion gagal dibaca ({e}); memakai penyimpanan lokal."
                 self.client = None
-        if self.path.exists():
+        if self.path.exists() and not self.session_only:
             self.votes = json.loads(self.path.read_text(encoding="utf-8"))
 
     def vote(self, item: Item, nilai: str) -> None:
         if nilai not in ("suka", "tidak"):
             raise ValueError(nilai)
         self.votes[item.id] = nilai
+        if self.session_only:
+            return
         if self.uses_notion:
             try:
                 ns.save_feedback(self.client, self.db_id, item, nilai)

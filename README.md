@@ -42,6 +42,9 @@ Panduan langkah demi langkah: [docs/DEPLOY.md](docs/DEPLOY.md).
 Hubungkan repositori ini, set `app.py` sebagai entrypoint, lalu isi Settings > Secrets sesuai `.streamlit/secrets.toml.example`.
 Penyimpanan berkas di Cloud tidak permanen; karena itu feedback ditulis ke Notion.
 
+## Mode publik
+Untuk link yang dibagikan ke umum, set `PUBLIC_MODE = "true"` di Secrets. Pilihan 👍/👎 pengunjung hanya berlaku di sesi mereka (tidak ditulis ke Notion) dan Claude tidak ditawarkan. Pemilik membuka `https://<app>.streamlit.app/?owner=<OWNER_KEY>` untuk menulis feedback ke Notion seperti biasa.
+
 ## Claude (opsional, berbayar per token)
 Isi `ANTHROPIC_API_KEY` untuk mengaktifkan kotak centang "Sempurnakan dengan Claude". Biaya ditekan dengan model kecil (`claude-haiku-5-5`), maksimal 24 kandidat, keluaran dibatasi, dan hanya berjalan saat tombol ditekan. Pasang batas pengeluaran di console Anthropic.
 

@@ -158,3 +158,22 @@ def test_badges_only_claim_what_data_supports():
 def test_badge_understands_combined_sizes():
     from fitlokal import ui
     assert ui.badges(Item(id="x", name="n", sizes=["M/L", "L/XL"]), "XL") == [("Size XL tersedia", "ok")]
+
+
+def test_public_mode_owner_check_and_session_only_votes(tmp_path):
+    from fitlokal.config import load_config
+    from fitlokal.feedback import FeedbackStore
+    assert load_config({}, {}).is_owner(None)  # bukan mode publik -> pemilik
+    pub = load_config({"PUBLIC_MODE": "true", "OWNER_KEY": "rahasia"}, {})
+    assert pub.public_mode and not pub.is_owner(None) and not pub.is_owner("salah") and pub.is_owner("rahasia")
+    assert not load_config({"PUBLIC_MODE": "true"}, {}).is_owner("")  # tanpa OWNER_KEY tidak ada pemilik
+
+    class Boom:  # klien Notion yang tidak boleh dipanggil untuk menulis
+        def query_all(self, db): return []
+        def get_database(self, db): raise AssertionError("tidak boleh menulis")
+        def create_page(self, *a): raise AssertionError("tidak boleh menulis")
+
+    path = tmp_path / "fb.json"
+    st = FeedbackStore(Boom(), "db", path, session_only=True)
+    st.vote(Item(id="a", name="n"), "tidak")
+    assert st.votes == {"a": "tidak"} and not path.exists()

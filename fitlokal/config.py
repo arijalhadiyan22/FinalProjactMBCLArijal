@@ -1,6 +1,7 @@
 """Konfigurasi dari st.secrets (Streamlit Cloud) atau variabel lingkungan."""
 from __future__ import annotations
 
+import hmac
 import os
 from dataclasses import dataclass
 
@@ -11,6 +12,8 @@ KEYS = (
     "NOTION_FEEDBACK_DB",
     "ANTHROPIC_API_KEY",
     "CLAUDE_MODEL",
+    "PUBLIC_MODE",
+    "OWNER_KEY",
 )
 
 
@@ -22,6 +25,8 @@ class Config:
     feedback_db: str = ""
     anthropic_key: str = ""
     model: str = "claude-haiku-5-5"
+    public_mode: bool = False
+    owner_key: str = ""
 
     @property
     def notion_enabled(self) -> bool:
@@ -30,6 +35,12 @@ class Config:
     @property
     def claude_enabled(self) -> bool:
         return bool(self.anthropic_key)
+
+    def is_owner(self, supplied_key: str | None) -> bool:
+        """Pemilik: bukan mode publik, atau membawa OWNER_KEY yang benar (?owner=...)."""
+        if not self.public_mode:
+            return True
+        return bool(self.owner_key and supplied_key and hmac.compare_digest(self.owner_key, supplied_key))
 
 
 def load_config(secrets=None, env=None) -> Config:
@@ -50,4 +61,6 @@ def load_config(secrets=None, env=None) -> Config:
         feedback_db=get("NOTION_FEEDBACK_DB"),
         anthropic_key=get("ANTHROPIC_API_KEY"),
         model=get("CLAUDE_MODEL", "claude-haiku-5-5"),
+        public_mode=get("PUBLIC_MODE").lower() in ("1", "true", "yes", "ya"),
+        owner_key=get("OWNER_KEY"),
     )

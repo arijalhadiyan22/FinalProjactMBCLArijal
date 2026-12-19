@@ -23,6 +23,7 @@ def _secrets():
 
 
 CFG = load_config(_secrets())
+IS_OWNER = CFG.is_owner(st.query_params.get("owner"))
 
 
 @st.cache_resource
@@ -60,7 +61,8 @@ ITEMS, PROFILE, NOTES, FROM_NOTION = load_data()
 if "profile" not in st.session_state:
     st.session_state.profile = PROFILE
 if "store" not in st.session_state:
-    st.session_state.store = FeedbackStore(notion_client(CFG.notion_token), CFG.feedback_db)
+    st.session_state.store = FeedbackStore(notion_client(CFG.notion_token), CFG.feedback_db,
+                                           session_only=not IS_OWNER)
 store: FeedbackStore = st.session_state.store
 profile: Profile = st.session_state.profile
 
@@ -71,6 +73,8 @@ st.sidebar.caption(
     f"Data: {'Notion' if FROM_NOTION else 'katalog brand (lokal)' if catalog.load_brand_catalog() else 'katalog contoh'} · "
     f"Rekomendasi: {'aturan + Claude opsional' if CFG.claude_enabled else 'aturan (gratis)'}"
 )
+if not IS_OWNER:
+    st.sidebar.info("Mode publik: pilihan 👍/👎 Anda hanya berlaku di sesi ini.")
 for n in NOTES + ([store.warning] if store.warning else []):
     st.sidebar.warning(n)
 
@@ -135,7 +139,7 @@ else:
     style = c[1].selectbox("Gaya", list(STYLES))
     low, high = c[2].slider("Budget per item (Rp)", 0, 900_000, (150_000, 900_000), step=10_000)
     use_claude = False
-    if CFG.claude_enabled:
+    if CFG.claude_enabled and IS_OWNER:  # Claude berbayar: tidak ditawarkan ke pengunjung publik
         use_claude = st.checkbox("Sempurnakan dengan Claude (berbayar per token)", value=False)
     if st.button("Buat rekomendasi", type="primary"):
         pool = catalog.filter_items(ITEMS, profile, low, high)
