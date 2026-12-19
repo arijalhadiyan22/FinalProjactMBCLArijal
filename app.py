@@ -116,7 +116,7 @@ if page == "Profil":
 
 elif page == "Katalog":
     st.header("Daftar produk")
-    low, high = st.slider("Budget per item (Rp)", 0, 1_000_000, (150_000, 350_000), step=10_000)
+    low, high = st.slider("Budget per item (Rp)", 0, 900_000, (150_000, 900_000), step=10_000)
     cat = st.multiselect("Kategori", CATEGORIES, default=list(CATEGORIES))
     shown = [i for i in catalog.filter_items(ITEMS, profile, low, high)
              if i.category in cat and store.votes.get(i.id) != "tidak"]
@@ -132,7 +132,7 @@ else:
     c = st.columns(3)
     occasion = c[0].selectbox("Occasion", list(OCCASIONS))
     style = c[1].selectbox("Gaya", list(STYLES))
-    low, high = c[2].slider("Budget per item (Rp)", 0, 1_000_000, (150_000, 350_000), step=10_000)
+    low, high = c[2].slider("Budget per item (Rp)", 0, 900_000, (150_000, 900_000), step=10_000)
     use_claude = False
     if CFG.claude_enabled:
         use_claude = st.checkbox("Sempurnakan dengan Claude (berbayar per token)", value=False)
