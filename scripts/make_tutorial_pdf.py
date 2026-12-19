@@ -9,7 +9,9 @@ from reportlab.lib.styles import ParagraphStyle
 from reportlab.lib.units import cm
 from reportlab.platypus import (KeepTogether, PageBreak, Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle)
 
-OUT = Path(__file__).resolve().parent.parent / "docs" / "Tutorial-FitLokal.pdf"
+DOCS = Path(__file__).resolve().parent.parent / "docs"
+OUT_PUBLIC = DOCS / "Tutorial-FitLokal.pdf"  # untuk pengguna umum
+OUT_OWNER = DOCS / "Tutorial-FitLokal-Pemilik.pdf"  # + bagian 8 (mengelola Notion)
 NAVY, SAND, INK, MUTED, LINE = colors.HexColor("#1F3A5F"), colors.HexColor("#EFEAE2"), colors.HexColor("#1B1B1B"), colors.HexColor("#6b6458"), colors.HexColor("#D8D1C4")
 GREEN, AMBER = colors.HexColor("#DDE8DD"), colors.HexColor("#F3E3C7")
 
@@ -86,9 +88,10 @@ def footer(canvas, doc):
     canvas.restoreState()
 
 
-def build():
-    doc = SimpleDocTemplate(str(OUT), pagesize=A4, leftMargin=2.3 * cm, rightMargin=2.3 * cm, topMargin=2 * cm,
-                            bottomMargin=2 * cm, title="FitLokal - Panduan penggunaan", author="FitLokal")
+def build(owner: bool = False):
+    out = OUT_OWNER if owner else OUT_PUBLIC
+    doc = SimpleDocTemplate(str(out), pagesize=A4, leftMargin=2.3 * cm, rightMargin=2.3 * cm, topMargin=2 * cm,
+                            bottomMargin=2 * cm, title="FitLokal - Panduan penggunaan" + (" (pemilik)" if owner else ""), author="FitLokal")
     W = 16.4 * cm
     f = [Spacer(1, 3.5 * cm), Paragraph("FitLokal", S["title"]), Spacer(1, 6),
          Paragraph("Panduan penggunaan web app rekomendasi outfit pria dari brand lokal Indonesia", S["sub"]),
@@ -97,7 +100,8 @@ def build():
                     ["1. Apa itu FitLokal dan cara membukanya"], ["2. Membuat rekomendasi outfit"],
                     ["3. Membaca kartu produk"], ["4. Memberi feedback: Suka dan Tidak"],
                     ["5. Halaman Katalog dan Profil"], ["6. Hal yang perlu diingat soal harga dan ukuran"],
-                    ["7. Pertanyaan yang sering muncul"], ["8. Untuk pemilik: mengelola data di Notion"]], [W]))
+                    ["7. Pertanyaan yang sering muncul"]]
+                   + ([["8. Untuk pemilik: mengelola data di Notion"]] if owner else []), [W]))
     f.append(PageBreak())
 
     f += [h1("1. Apa itu FitLokal"),
@@ -166,22 +170,24 @@ def build():
                  ["Aplikasi lambat saat pertama dibuka.", "Aplikasi gratis tidur kalau lama tidak dipakai. Klik Wake up dan tunggu."]],
                 [5.2 * cm, 11.2 * cm])]
 
-    f += [PageBreak(), h1("8. Untuk pemilik: mengelola data di Notion"),
-          p("Data profil, katalog, dan feedback disimpan di tiga database Notion. Aplikasi menyimpan salinannya selama sekitar 5 menit, "
-            "jadi perubahan di Notion muncul di aplikasi setelah beberapa menit atau setelah halaman dimuat ulang."),
-          table([["Tugas", "Cara"],
-                 ["Menambah produk", "Tambah baris di database Katalog. Isi Nama, Brand, Kategori, Gaya, Occasion, Warna, Harga, Size, Link, Terakhir dicek, dan Gambar (URL foto)."],
-                 ["Memperbarui harga", "Ubah kolom Harga dan isi Terakhir dicek dengan tanggal hari ini. Atau jalankan ulang skrip pengambil katalog."],
-                 ["Mengubah profil", "Ubah baris di database Profil (berat, tinggi, lingkar perut, ukuran)."],
-                 ["Menyimpan feedback Anda", "Buka aplikasi lewat link <b>?owner=KUNCI</b> milik Anda. Jangan bagikan link ini."],
-                 ["Mengganti pengaturan", "Streamlit Cloud: Manage app, Settings, Secrets. Ada NOTION_TOKEN, ID tiga database, PUBLIC_MODE, dan OWNER_KEY."]],
-                [4.2 * cm, 12.2 * cm]),
-          Spacer(1, 6),
-          callout("Jaga kerahasiaan", "NOTION_TOKEN, OWNER_KEY, dan kunci API lain adalah rahasia. Simpan hanya di Secrets Streamlit. "
-                  "Jangan tempel di chat, dokumen, atau GitHub.")]
+    if owner:
+        f += [PageBreak(), h1("8. Untuk pemilik: mengelola data di Notion"),
+              p("Data profil, katalog, dan feedback disimpan di tiga database Notion. Aplikasi menyimpan salinannya selama sekitar 5 menit, "
+                "jadi perubahan di Notion muncul di aplikasi setelah beberapa menit atau setelah halaman dimuat ulang."),
+              table([["Tugas", "Cara"],
+                     ["Menambah produk", "Tambah baris di database Katalog. Isi Nama, Brand, Kategori, Gaya, Occasion, Warna, Harga, Size, Link, Terakhir dicek, dan Gambar (URL foto)."],
+                     ["Memperbarui harga", "Ubah kolom Harga dan isi Terakhir dicek dengan tanggal hari ini. Atau jalankan ulang skrip pengambil katalog."],
+                     ["Mengubah profil", "Ubah baris di database Profil (berat, tinggi, lingkar perut, ukuran)."],
+                     ["Menyimpan feedback Anda", "Buka aplikasi lewat link <b>?owner=KUNCI</b> milik Anda. Jangan bagikan link ini."],
+                     ["Mengganti pengaturan", "Streamlit Cloud: Manage app, Settings, Secrets. Ada NOTION_TOKEN, ID tiga database, PUBLIC_MODE, dan OWNER_KEY."]],
+                    [4.2 * cm, 12.2 * cm]),
+              Spacer(1, 6),
+              callout("Jaga kerahasiaan", "NOTION_TOKEN, OWNER_KEY, dan kunci API lain adalah rahasia. Simpan hanya di Secrets Streamlit. "
+                      "Jangan tempel di chat, dokumen, atau GitHub.")]
     doc.build(f, onFirstPage=footer, onLaterPages=footer)
-    print("OK", OUT)
+    print("OK", out)
 
 
 if __name__ == "__main__":
-    build()
+    build(owner=False)
+    build(owner=True)
