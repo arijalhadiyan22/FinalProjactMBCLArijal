@@ -60,8 +60,8 @@ def guess_category(title: str, product_type: str = "") -> str | None:
     rules = [
         ("alas kaki", r"sepatu|sneakers?|sandal|boots?|shoes?|slip[- ]on|loafers?|pantofel"),
         ("atasan", r"kaos|t-?shirt|\btee\b|kemeja|shirt|polo|koko|henley|longsleeve"),
-        ("bawahan", r"celana|pants?|chino|jogger|shorts?\b|cargo|denim|jeans|workpant"),
-        ("outer", r"jaket|jacket|coach|hoodie|cardigan|blazer|\bvest\b|sweater|crewneck"),
+        ("outer", r"jaket|jacket|coach|hoodie|cardigan|blazer|\bvest\b|sweater|crewneck|\bouter\b|overshirt"),
+        ("bawahan", r"celana|pants?|chino|jogger|shorts?\b|cargo|jeans|workpant|trousers?"),
         ("aksesori", r"\btas\b|\bbags?\b|\btopi\b|\bcap\b|\bbelt\b|ikat pinggang|dompet|backpack|ransel"),
     ]
     for cat, pat in rules:
@@ -94,6 +94,7 @@ def parse_shopify_products(payload: dict, base_url: str, brand: str) -> list[dic
         rows.append({
             "name": p["title"].strip(), "brand": brand, "category": cat,
             "price": int(min(prices)) if prices else None, "sizes": sizes,
+            "in_stock": any(v.get("available") for v in variants),
             "url": urljoin(base_url, f"/products/{p['handle']}"),
         })
     return rows

@@ -29,7 +29,11 @@ COLORS = {
 }
 
 
-NOT_MENS = re.compile(r"women|woman|wanita|ladies|lady|girl|kids|anak|junior|\\bwmn\\b", re.I)
+NOT_MENS = re.compile(
+    r"women|woman|wanita|ladies|lady|girl|kids|anak|junior|\bwmn\b|muslimah|gamis|hijab|khimar|abaya|"
+    r"\bdress\b|\brok\b|blouse|blus|tunik|kebaya|mukena|jilbab|pashmina|\bscarf\b|cheongsam|kaftan",
+    re.I,
+)
 
 
 def locs(xml: str) -> list[str]:
@@ -111,7 +115,7 @@ def infer_colors(name: str) -> list[str]:
 
 def infer_style_occasion(name: str, category: str, brand: str) -> tuple[list[str], list[str]]:
     n = name.lower()
-    if re.search(r"koko", n):
+    if re.search(r"koko|syar", n):
         return ["koko"], ["kondangan", "harian"]
     if "batik" in n:
         return ["batik"], ["kondangan", "kerja"]

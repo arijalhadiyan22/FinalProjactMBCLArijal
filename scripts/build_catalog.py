@@ -16,7 +16,7 @@ import requests
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from fitlokal.crawl import NOT_MENS, crawl_brand  # noqa: E402
+from fitlokal.crawl import NOT_MENS, _norm_size, crawl_brand, infer_colors, infer_style_occasion  # noqa: E402
 from fitlokal.webprice import UA, fetch_shopify  # noqa: E402
 
 BRANDS = [
@@ -26,8 +26,28 @@ BRANDS = [
     ("KASUAL", "sitemap", "https://kasual.id/sitemap-index.xml", r"^https://kasual\.id/shop/[^/]+$"),
     ("Bodypack", "sitemap", "https://www.bodypack.com/sitemap-id.xml", r"/(products?|produk)/"),
     ("Human Greatness", "shopify", "https://hgbasiclabs.com", ""),
+    ("Duha Muslim Wear", "shopify", "https://duhamuslimwear.com", ""),
+    ("Serumpun", "shopify", "https://serumpun-indonesia.com", ""),
+    ("Tenue de Attire", "shopify", "https://tenuedeattire.com", ""),
+    ("Fadkhera", "sitemap", "https://www.fadkhera.com/sitemap.xml", r"/products/\d+/"),
+    ("Geoff Max", "sitemap", "https://www.geoff-max.com/sitemap.xml", r"/products/\d+/"),
+    ("BHRE", "sitemap", "https://bhre.co.id/sitemap.xml", r"product-detail\.php\?id="),
 ]
 HEAD = ["Nama", "Brand", "Kategori", "Gaya", "Occasion", "Warna", "Catatan fit", "Harga", "Size", "Link", "Terakhir dicek"]
+
+
+def dedupe_by_name(rows: list[dict]) -> list[dict]:
+    """Varian warna sering berupa produk terpisah dengan nama sama: satukan, gabungkan ukuran."""
+    merged: dict[tuple, dict] = {}
+    for r in rows:
+        key = (r["brand"], r["name"].lower(), r["price"])
+        if key in merged:
+            for sz in r["sizes"]:
+                if sz not in merged[key]["sizes"]:
+                    merged[key]["sizes"].append(sz)
+        else:
+            merged[key] = dict(r, sizes=list(r["sizes"]))
+    return list(merged.values())
 
 
 def main():
@@ -47,15 +67,17 @@ def main():
         try:
             if kind == "shopify":
                 from datetime import date
-                got = [dict(r, id=r["url"], styles=["casual", "street"], occasions=["harian", "hangout"],
-                            colors=[], fit="", last_checked=date.today().isoformat())
-                       for r in fetch_shopify(url, brand, pages=1, session=s)
-                       if r["price"] and not NOT_MENS.search(r["name"])][: a.limit]
+                got = [dict(r, id=r["url"], colors=infer_colors(r["name"]), fit="",
+                            **dict(zip(("styles", "occasions"), infer_style_occasion(r["name"], r["category"], brand))),
+                            last_checked=date.today().isoformat())
+                       for r in fetch_shopify(url, brand, pages=3, session=s)
+                       if r["price"] and r["in_stock"] and not NOT_MENS.search(r["name"])][: a.limit]
             else:
                 got = crawl_brand(s, brand, url, pat, a.limit)
         except requests.RequestException as e:
             print(f"{brand}: GAGAL ({type(e).__name__})")
             continue
+        got = [dict(r, sizes=list(dict.fromkeys(map(_norm_size, r["sizes"])))) for r in dedupe_by_name(got)]
         print(f"{brand}: {len(got)} produk")
         if got:  # brand yang gagal/kosong mempertahankan data lama
             ran.add(brand)

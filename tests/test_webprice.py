@@ -64,3 +64,27 @@ def test_sizes_from_html():
     assert sizes_from_html(bp, "Bodypack") == ["XXL"]
     assert sizes_from_html('<button data-tryon-size="L"></button><button data-tryon-size="XL"></button>', "KASUAL") == ["L", "XL"]
     assert sizes_from_html("<html>", "Brodo") == []
+
+
+def test_category_denim_outer_and_exclusions():
+    from fitlokal.crawl import NOT_MENS
+    assert guess_category("Raven Denim Outer") == "outer"
+    assert guess_category("Aiden Denim Thobe") is None
+    assert guess_category("Slim Jeans Black") == "bawahan"
+    assert NOT_MENS.search("Ayren Denim Cheongsam")
+
+
+def test_dedupe_by_name_merges_sizes():
+    import importlib.util
+    from pathlib import Path
+    spec = importlib.util.spec_from_file_location("bc", Path(__file__).parent.parent / "scripts" / "build_catalog.py")
+    mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
+    a = {"brand": "D", "name": "Kemeja", "price": 100, "sizes": ["M"], "url": "u1"}
+    b = {"brand": "D", "name": "KEMEJA", "price": 100, "sizes": ["M", "XL"], "url": "u2"}
+    out = mod.dedupe_by_name([a, b])
+    assert len(out) == 1 and out[0]["sizes"] == ["M", "XL"]
+
+
+def test_shopify_marks_out_of_stock():
+    payload = {"products": [{"title": "Kaos", "handle": "k", "options": [], "variants": [{"price": "100000", "available": False}]}]}
+    assert parse_shopify_products(payload, "https://x.id", "X")[0]["in_stock"] is False
