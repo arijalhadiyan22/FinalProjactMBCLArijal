@@ -88,3 +88,14 @@ def test_dedupe_by_name_merges_sizes():
 def test_shopify_marks_out_of_stock():
     payload = {"products": [{"title": "Kaos", "handle": "k", "options": [], "variants": [{"price": "100000", "available": False}]}]}
     assert parse_shopify_products(payload, "https://x.id", "X")[0]["in_stock"] is False
+
+
+def test_image_extraction():
+    from fitlokal.crawl import image_url
+    assert image_url({"image": ["https://c.id/a.jpg", "https://c.id/b.jpg"]}) == "https://c.id/a.jpg"
+    assert image_url({"image": {"url": "https://c.id/a.jpg"}}) == "https://c.id/a.jpg"
+    assert image_url({"image": "http://c.id/a.jpg"}) == ""  # bukan https
+    assert image_url({}) == ""
+    payload = {"products": [{"title": "Kaos", "handle": "k", "options": [], "variants": [{"price": "1", "available": True}],
+                             "images": [{"src": "https://cdn.shopify.com/x.jpg"}]}]}
+    assert parse_shopify_products(payload, "https://x.id", "X")[0]["image"] == "https://cdn.shopify.com/x.jpg"

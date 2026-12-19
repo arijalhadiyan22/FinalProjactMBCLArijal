@@ -32,7 +32,7 @@ SCHEMAS = {
         "Nama": {"title": {}}, "Brand": text, "Kategori": {"select": {}}, "Gaya": {"multi_select": {}},
         "Occasion": {"multi_select": {}}, "Warna": {"multi_select": {}}, "Catatan fit": text,
         "Harga": {"number": {"format": "rupiah"}}, "Size": {"multi_select": {}}, "Link": {"url": {}},
-        "Terakhir dicek": {"date": {}},
+        "Terakhir dicek": {"date": {}}, "Gambar": {"url": {}},
     },
     "FitLokal Feedback": {
         "Item ID": {"title": {}}, "Nama item": text, "Nilai": {"select": {}}, "Tanggal": {"date": {}},

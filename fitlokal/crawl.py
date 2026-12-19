@@ -155,6 +155,16 @@ def sizes_from_html(html: str, brand: str) -> list[str]:
     return seen
 
 
+def image_url(node: dict) -> str:
+    """URL foto pertama dari JSON-LD (string, daftar, atau objek ImageObject). Hanya https."""
+    img = node.get("image")
+    if isinstance(img, list):
+        img = img[0] if img else None
+    if isinstance(img, dict):
+        img = img.get("url")
+    return img if isinstance(img, str) and img.startswith("https://") else ""
+
+
 def row_from_product(node: dict, url: str, brand: str, today: str | None = None) -> dict | None:
     price, in_stock = price_idr(node)
     name = re.sub(r"\s+", " ", htmllib.unescape(str(node["name"]))).strip()
@@ -167,7 +177,7 @@ def row_from_product(node: dict, url: str, brand: str, today: str | None = None)
     return {
         "id": url, "name": name, "brand": brand, "category": category, "styles": styles,
         "occasions": occasions, "colors": infer_colors(name), "fit": "", "price": price,
-        "sizes": [], "url": url, "last_checked": today or date.today().isoformat(),
+        "sizes": [], "url": url, "image": image_url(node), "last_checked": today or date.today().isoformat(),
     }
 
 

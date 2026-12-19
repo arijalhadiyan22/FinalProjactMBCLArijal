@@ -33,6 +33,7 @@ class Item:
     url: str = ""
     query: str = ""
     last_checked: str = ""  # ISO date, YYYY-MM-DD
+    image: str = ""  # URL foto produk (ditampilkan dari server brand)
 
     @property
     def link(self) -> str:

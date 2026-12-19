@@ -33,7 +33,7 @@ BRANDS = [
     ("Geoff Max", "sitemap", "https://www.geoff-max.com/sitemap.xml", r"/products/\d+/"),
     ("BHRE", "sitemap", "https://bhre.co.id/sitemap.xml", r"product-detail\.php\?id="),
 ]
-HEAD = ["Nama", "Brand", "Kategori", "Gaya", "Occasion", "Warna", "Catatan fit", "Harga", "Size", "Link", "Terakhir dicek"]
+HEAD = ["Nama", "Brand", "Kategori", "Gaya", "Occasion", "Warna", "Catatan fit", "Harga", "Size", "Link", "Terakhir dicek", "Gambar"]
 
 
 def dedupe_by_name(rows: list[dict]) -> list[dict]:
@@ -90,7 +90,7 @@ def main():
         w.writerow(HEAD)
         for r in rows:
             w.writerow([r["name"], r["brand"], r["category"], ", ".join(r["styles"]), ", ".join(r["occasions"]),
-                        ", ".join(r["colors"]), r["fit"], r["price"], ", ".join(r["sizes"]), r["url"], r["last_checked"]])
+                        ", ".join(r["colors"]), r["fit"], r["price"], ", ".join(r["sizes"]), r["url"], r["last_checked"], r.get("image", "")])
     print(f"Total {len(rows)} produk")
 
 

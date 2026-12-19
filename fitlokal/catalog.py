@@ -74,6 +74,11 @@ def price_label(item: Item, today: date | None = None) -> str:
     return f"{rupiah} (dicek {item.last_checked[:10]})"
 
 
+def price_short(item: Item) -> str:
+    """Harga ringkas untuk kartu; kesegaran data ditampilkan terpisah sebagai lencana."""
+    return "Cek harga di link" if item.price is None else f"Rp{item.price:,}".replace(",", ".")
+
+
 def filter_items(items: list[Item], profile: Profile, low: int, high: int) -> list[Item]:
     return [i for i in items if size_ok(i, profile) and budget_ok(i, low, high)]
 
@@ -86,6 +91,7 @@ def load_brand_catalog(path: Path | None = None) -> list[Item]:
     return [
         Item(id=r["id"], name=r["name"], brand=r["brand"], category=r["category"], styles=r["styles"],
              occasions=r["occasions"], colors=r["colors"], fit=r.get("fit", ""), price=r["price"],
-             sizes=r.get("sizes", []), url=r["url"], last_checked=r["last_checked"])
+             sizes=r.get("sizes", []), url=r["url"], last_checked=r["last_checked"],
+             image=r.get("image", ""))
         for r in json.loads(path.read_text(encoding="utf-8"))
     ]

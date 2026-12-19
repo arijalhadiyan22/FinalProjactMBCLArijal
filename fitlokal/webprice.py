@@ -95,6 +95,7 @@ def parse_shopify_products(payload: dict, base_url: str, brand: str) -> list[dic
             "name": p["title"].strip(), "brand": brand, "category": cat,
             "price": int(min(prices)) if prices else None, "sizes": sizes,
             "in_stock": any(v.get("available") for v in variants),
+            "image": next((i["src"] for i in p.get("images", []) if str(i.get("src", "")).startswith("https://")), ""),
             "url": urljoin(base_url, f"/products/{p['handle']}"),
         })
     return rows

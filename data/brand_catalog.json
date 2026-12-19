@@ -21,6 +21,7 @@
    "L/XL"
   ],
   "url": "https://www.eigeradventure.com/d/hyperion-sun-cap",
+  "image": "https://d1yutv2xslo29o.cloudfront.net/product/variant/media/web/852f4be2af7981907af4ce6c60464464-a77f06c73b78.webp",
   "last_checked": "2026-12-19"
  },
  {
@@ -48,6 +49,7 @@
    "3XL"
   ],
   "url": "https://www.eigeradventure.com/d/safar-ripstop-pants",
+  "image": "https://d1yutv2xslo29o.cloudfront.net/product/variant/media/web/1da0f77f7918f022dd2910ec1d2e8eba-fe3421e27db9.webp",
   "last_checked": "2026-12-19"
  },
  {
@@ -76,6 +78,7 @@
    "XXXXL"
   ],
   "url": "https://www.eigeradventure.com/d/x-tac-ops-ss-shirts",
+  "image": "https://d1yutv2xslo29o.cloudfront.net/product/variant/media/web/ce3cd505f76a41ce4b593981ed25d45d-00814033a717.webp",
   "last_checked": "2026-12-19"
  },
  {
@@ -103,6 +106,7 @@
    "XXL"
   ],
   "url": "https://www.eigeradventure.com/d/runflow-men-s-ss-t-shirt",
+  "image": "https://d1yutv2xslo29o.cloudfront.net/product/variant/media/web/4b1786b634cf1298d06e1fb1f1455b5f-ffa8547722eb.webp",
   "last_checked": "2026-12-19"
  },
  {
@@ -129,6 +133,7 @@
    "XL"
   ],
   "url": "https://www.eigeradventure.com/d/all-over-pocket-men-s-shorts",
+  "image": "https://d1yutv2xslo29o.cloudfront.net/product/variant/media/web/9da556790a280da6e31faee7add62c82-4ca73a1afd6d.webp",
   "last_checked": "2026-12-19"
  },
  {
@@ -156,6 +161,7 @@
    "XXL"
   ],
   "url": "https://www.eigeradventure.com/d/runflow-men-s-ls-t-shirt",
+  "image": "https://d1yutv2xslo29o.cloudfront.net/product/variant/media/web/113d31cb7c503f36c5a474478dda164c-b27e5d5604a0.webp",
   "last_checked": "2026-12-19"
  },
  {
@@ -179,11 +185,33 @@
    "L/XL"
   ],
   "url": "https://www.eigeradventure.com/d/flexion-belt-2-0",
+  "image": "https://d1yutv2xslo29o.cloudfront.net/product/variant/media/web/0e5e591947d9d60f3346db18eb57dedb-1979ae60b342.webp",
   "last_checked": "2026-12-19"
  },
  {
-  "id": "https://www.kanky.com/products/846129/sepatu-kanky--__-kaoru",
-  "name": "Sepatu Kanky - Kaoru",
+  "id": "https://www.kanky.com/products/887694/sepatu-kanky-__-story-kogyuku",
+  "name": "Sepatu Kanky - Story Kogyuku",
+  "brand": "Kanky",
+  "category": "alas kaki",
+  "styles": [
+   "casual",
+   "street"
+  ],
+  "occasions": [
+   "harian",
+   "hangout"
+  ],
+  "colors": [],
+  "fit": "",
+  "price": 218800,
+  "sizes": [],
+  "url": "https://www.kanky.com/products/887694/sepatu-kanky-__-story-kogyuku",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/11367/product/STORY_KOGYUKU_WEB___White_Pink_a_1780546606980.jpg",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://www.kanky.com/products/860329/sepatu-kanky--__-sora",
+  "name": "Sepatu Kanky - Sora",
   "brand": "Kanky",
   "category": "alas kaki",
   "styles": [
@@ -198,12 +226,13 @@
   "fit": "",
   "price": 278800,
   "sizes": [],
-  "url": "https://www.kanky.com/products/846129/sepatu-kanky--__-kaoru",
+  "url": "https://www.kanky.com/products/860329/sepatu-kanky--__-sora",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/11367/product/SORA_WEB___Black_Rose_a_1772269333462.jpg",
   "last_checked": "2026-12-19"
  },
  {
-  "id": "https://www.kanky.com/products/915508/sepatu-kanky-__-kouki",
-  "name": "Sepatu Kanky - Kouki",
+  "id": "https://www.kanky.com/products/750206/sepatu-kanky-__-story-nobeta",
+  "name": "Sepatu Kanky - Story Nobeta",
   "brand": "Kanky",
   "category": "alas kaki",
   "styles": [
@@ -216,9 +245,10 @@
   ],
   "colors": [],
   "fit": "",
-  "price": 338800,
+  "price": 268800,
   "sizes": [],
-  "url": "https://www.kanky.com/products/915508/sepatu-kanky-__-kouki",
+  "url": "https://www.kanky.com/products/750206/sepatu-kanky-__-story-nobeta",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/11367/product/Nobeta___Black_Pink_a_1754906397524.jpg",
   "last_checked": "2026-12-19"
  },
  {
@@ -239,186 +269,7 @@
   "price": 278800,
   "sizes": [],
   "url": "https://www.kanky.com/products/854861/sepatu-kanky-__-story-honjo-v2",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://www.kanky.com/products/894521/sepatu-kanky-__-zen",
-  "name": "Sepatu Kanky - Zen",
-  "brand": "Kanky",
-  "category": "alas kaki",
-  "styles": [
-   "casual",
-   "street"
-  ],
-  "occasions": [
-   "harian",
-   "hangout"
-  ],
-  "colors": [],
-  "fit": "",
-  "price": 258800,
-  "sizes": [],
-  "url": "https://www.kanky.com/products/894521/sepatu-kanky-__-zen",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://www.kanky.com/products/846136/sepatu-kanky--__--orion",
-  "name": "Sepatu Kanky - Orion",
-  "brand": "Kanky",
-  "category": "alas kaki",
-  "styles": [
-   "casual",
-   "street"
-  ],
-  "occasions": [
-   "harian",
-   "hangout"
-  ],
-  "colors": [],
-  "fit": "",
-  "price": 258800,
-  "sizes": [],
-  "url": "https://www.kanky.com/products/846136/sepatu-kanky--__--orion",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://www.kanky.com/products/846133/sepatu-kanky--__-hera",
-  "name": "Sepatu Kanky - Hera",
-  "brand": "Kanky",
-  "category": "alas kaki",
-  "styles": [
-   "casual",
-   "street"
-  ],
-  "occasions": [
-   "harian",
-   "hangout"
-  ],
-  "colors": [],
-  "fit": "",
-  "price": 238800,
-  "sizes": [],
-  "url": "https://www.kanky.com/products/846133/sepatu-kanky--__-hera",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://www.kanky.com/products/780335/sepatu-kanky--__-story-saku",
-  "name": "Sepatu Kanky - Story Saku",
-  "brand": "Kanky",
-  "category": "alas kaki",
-  "styles": [
-   "casual",
-   "street"
-  ],
-  "occasions": [
-   "harian",
-   "hangout"
-  ],
-  "colors": [],
-  "fit": "",
-  "price": 268800,
-  "sizes": [],
-  "url": "https://www.kanky.com/products/780335/sepatu-kanky--__-story-saku",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://www.kanky.com/products/750189/sepatu-kanky-__-story-honjo",
-  "name": "Sepatu Kanky - Story Honjo",
-  "brand": "Kanky",
-  "category": "alas kaki",
-  "styles": [
-   "casual",
-   "street"
-  ],
-  "occasions": [
-   "harian",
-   "hangout"
-  ],
-  "colors": [],
-  "fit": "",
-  "price": 268800,
-  "sizes": [],
-  "url": "https://www.kanky.com/products/750189/sepatu-kanky-__-story-honjo",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://www.kanky.com/products/750172/sepatu-kanky-__-story-gozen",
-  "name": "Sepatu Kanky - Story Gozen",
-  "brand": "Kanky",
-  "category": "alas kaki",
-  "styles": [
-   "casual",
-   "street"
-  ],
-  "occasions": [
-   "harian",
-   "hangout"
-  ],
-  "colors": [],
-  "fit": "",
-  "price": 228800,
-  "sizes": [],
-  "url": "https://www.kanky.com/products/750172/sepatu-kanky-__-story-gozen",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://www.kanky.com/products/874375/sepatu-kanky-__-story-suiko",
-  "name": "Sepatu Kanky - Story Suiko",
-  "brand": "Kanky",
-  "category": "alas kaki",
-  "styles": [
-   "casual",
-   "street"
-  ],
-  "occasions": [
-   "harian",
-   "hangout"
-  ],
-  "colors": [],
-  "fit": "",
-  "price": 238800,
-  "sizes": [],
-  "url": "https://www.kanky.com/products/874375/sepatu-kanky-__-story-suiko",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://www.kanky.com/products/933604/sepatu-kanky--__-hazel",
-  "name": "Sepatu Kanky - Hazel",
-  "brand": "Kanky",
-  "category": "alas kaki",
-  "styles": [
-   "casual",
-   "street"
-  ],
-  "occasions": [
-   "harian",
-   "hangout"
-  ],
-  "colors": [],
-  "fit": "",
-  "price": 288800,
-  "sizes": [],
-  "url": "https://www.kanky.com/products/933604/sepatu-kanky--__-hazel",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://www.kanky.com/products/846235/sepatu-kanky--__-zetta",
-  "name": "Sepatu Kanky - Zetta",
-  "brand": "Kanky",
-  "category": "alas kaki",
-  "styles": [
-   "casual",
-   "street"
-  ],
-  "occasions": [
-   "harian",
-   "hangout"
-  ],
-  "colors": [],
-  "fit": "",
-  "price": 258800,
-  "sizes": [],
-  "url": "https://www.kanky.com/products/846235/sepatu-kanky--__-zetta",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/11367/product/HONJO_V2_WEB___Black_Blue_a_1771478135669.jpg",
   "last_checked": "2026-12-19"
  },
  {
@@ -439,56 +290,201 @@
   "price": 268800,
   "sizes": [],
   "url": "https://www.kanky.com/products/924191/sepatu-kanky-__-mariposa",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/11367/product/MARIPOSA_WEB___White_Pink_a_1792405420491.jpg",
   "last_checked": "2026-12-19"
  },
  {
-  "id": "https://www.bro.do/products/914717/tecnico-tennis-padel-polo-white-__-green",
-  "name": "Tecnico Tennis Padel Polo White - Green",
-  "brand": "Brodo",
-  "category": "atasan",
+  "id": "https://www.kanky.com/products/915507/sepatu-kanky-__-silo",
+  "name": "Sepatu Kanky - Silo",
+  "brand": "Kanky",
+  "category": "alas kaki",
   "styles": [
-   "smart casual"
+   "casual",
+   "street"
   ],
   "occasions": [
-   "kerja",
    "harian",
    "hangout"
   ],
-  "colors": [
-   "putih",
-   "hijau"
-  ],
+  "colors": [],
   "fit": "",
-  "price": 249000,
+  "price": 358800,
   "sizes": [],
-  "url": "https://www.bro.do/products/914717/tecnico-tennis-padel-polo-white-__-green",
+  "url": "https://www.kanky.com/products/915507/sepatu-kanky-__-silo",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/11367/product/SILO_WEB___Black_Plignac_a_1789620189435.jpg",
   "last_checked": "2026-12-19"
  },
  {
-  "id": "https://www.bro.do/products/828406/brodo-__-sneakers-ace-neptune-loafers-full-black",
-  "name": "BRODO - Sneakers Ace Neptune Loafers Full Black",
-  "brand": "Brodo",
+  "id": "https://www.kanky.com/products/903686/sepatu-kanky-__-koyomi",
+  "name": "Sepatu Kanky - Koyomi",
+  "brand": "Kanky",
   "category": "alas kaki",
   "styles": [
-   "formal",
-   "smart casual"
+   "casual",
+   "street"
   ],
   "occasions": [
-   "kerja",
-   "kondangan"
+   "harian",
+   "hangout"
   ],
-  "colors": [
-   "hitam"
-  ],
+  "colors": [],
   "fit": "",
-  "price": 574000,
+  "price": 278800,
   "sizes": [],
-  "url": "https://www.bro.do/products/828406/brodo-__-sneakers-ace-neptune-loafers-full-black",
+  "url": "https://www.kanky.com/products/903686/sepatu-kanky-__-koyomi",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/11367/product/KOYOMI_WEB___Mauve_Snow_White_a_1785731692739.jpg",
   "last_checked": "2026-12-19"
  },
  {
-  "id": "https://www.bro.do/products/820810/brodo-__-sneakers-calcio-all-white",
-  "name": "BRODO - Sneakers Calcio All White",
+  "id": "https://www.kanky.com/products/750174/sepatu-kanky-__-yuga-ikebana",
+  "name": "Sepatu Kanky - Yuga Ikebana",
+  "brand": "Kanky",
+  "category": "alas kaki",
+  "styles": [
+   "casual",
+   "street"
+  ],
+  "occasions": [
+   "harian",
+   "hangout"
+  ],
+  "colors": [],
+  "fit": "",
+  "price": 208800,
+  "sizes": [],
+  "url": "https://www.kanky.com/products/750174/sepatu-kanky-__-yuga-ikebana",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/11367/product/IKEBANA_NEW_COLORWAY_WEB___Orchid_a_1790145948576.jpg",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://www.kanky.com/products/750172/sepatu-kanky-__-story-gozen",
+  "name": "Sepatu Kanky - Story Gozen",
+  "brand": "Kanky",
+  "category": "alas kaki",
+  "styles": [
+   "casual",
+   "street"
+  ],
+  "occasions": [
+   "harian",
+   "hangout"
+  ],
+  "colors": [],
+  "fit": "",
+  "price": 228800,
+  "sizes": [],
+  "url": "https://www.kanky.com/products/750172/sepatu-kanky-__-story-gozen",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/11367/product/Story_Gozen_New_Colorway___White_Cerenaria_a_1771984872583.jpg",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://www.kanky.com/products/750184/sepatu-kanky-__-solace",
+  "name": "Sepatu Kanky - Solace",
+  "brand": "Kanky",
+  "category": "alas kaki",
+  "styles": [
+   "casual",
+   "street"
+  ],
+  "occasions": [
+   "harian",
+   "hangout"
+  ],
+  "colors": [],
+  "fit": "",
+  "price": 268800,
+  "sizes": [],
+  "url": "https://www.kanky.com/products/750184/sepatu-kanky-__-solace",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/11367/product/Solace___Beige_a_1754724401325.jpg",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://www.kanky.com/products/750189/sepatu-kanky-__-story-honjo",
+  "name": "Sepatu Kanky - Story Honjo",
+  "brand": "Kanky",
+  "category": "alas kaki",
+  "styles": [
+   "casual",
+   "street"
+  ],
+  "occasions": [
+   "harian",
+   "hangout"
+  ],
+  "colors": [],
+  "fit": "",
+  "price": 268800,
+  "sizes": [],
+  "url": "https://www.kanky.com/products/750189/sepatu-kanky-__-story-honjo",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/11367/product/Honjo___Khaki_1755246708870.jpg",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://www.kanky.com/products/750190/sepatu-kanky-__-story-kenshin",
+  "name": "Sepatu Kanky - Story Kenshin",
+  "brand": "Kanky",
+  "category": "alas kaki",
+  "styles": [
+   "casual",
+   "street"
+  ],
+  "occasions": [
+   "harian",
+   "hangout"
+  ],
+  "colors": [],
+  "fit": "",
+  "price": 238800,
+  "sizes": [],
+  "url": "https://www.kanky.com/products/750190/sepatu-kanky-__-story-kenshin",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/11367/product/Kenshin___Grey_Navy_a_1755246073104.jpg",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://www.kanky.com/products/780335/sepatu-kanky--__-story-saku",
+  "name": "Sepatu Kanky - Story Saku",
+  "brand": "Kanky",
+  "category": "alas kaki",
+  "styles": [
+   "casual",
+   "street"
+  ],
+  "occasions": [
+   "harian",
+   "hangout"
+  ],
+  "colors": [],
+  "fit": "",
+  "price": 268800,
+  "sizes": [],
+  "url": "https://www.kanky.com/products/780335/sepatu-kanky--__-story-saku",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/11367/product/SAKU_WEB___Beige_Peach_a_1760338428154.jpg",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://www.kanky.com/products/846129/sepatu-kanky--__-kaoru",
+  "name": "Sepatu Kanky - Kaoru",
+  "brand": "Kanky",
+  "category": "alas kaki",
+  "styles": [
+   "casual",
+   "street"
+  ],
+  "occasions": [
+   "harian",
+   "hangout"
+  ],
+  "colors": [],
+  "fit": "",
+  "price": 278800,
+  "sizes": [],
+  "url": "https://www.kanky.com/products/846129/sepatu-kanky--__-kaoru",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/11367/product/KAORU_NEW_COLOR_WEB___Black_Blue_a_1781947808929.jpg",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://www.bro.do/products/820484/brodo-__-sneakers-ace-neptune-asphalt-black",
+  "name": "BRODO - Sneakers Ace Neptune Asphalt Black",
   "brand": "Brodo",
   "category": "alas kaki",
   "styles": [
@@ -500,19 +496,20 @@
    "hangout"
   ],
   "colors": [
-   "putih"
+   "hitam"
   ],
   "fit": "",
-  "price": 346770,
+  "price": 514170,
   "sizes": [],
-  "url": "https://www.bro.do/products/820810/brodo-__-sneakers-calcio-all-white",
+  "url": "https://www.bro.do/products/820484/brodo-__-sneakers-ace-neptune-asphalt-black",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/13281/product/id-11134207-7rbk3-m9txiv7ewpb192_1784002539253.jpeg",
   "last_checked": "2026-12-19"
  },
  {
-  "id": "https://www.bro.do/products/922149/faciamo-harrington-jacket-black",
-  "name": "Faciamo Harrington Jacket Black",
+  "id": "https://www.bro.do/products/820866/brodo-__-sandal-broslides-bro__do-full-black",
+  "name": "BRODO - Sandal Broslides BRO-DO Full Black",
   "brand": "Brodo",
-  "category": "outer",
+  "category": "alas kaki",
   "styles": [
    "casual",
    "street"
@@ -525,16 +522,40 @@
    "hitam"
   ],
   "fit": "",
-  "price": 649000,
+  "price": 130900,
   "sizes": [],
-  "url": "https://www.bro.do/products/922149/faciamo-harrington-jacket-black",
+  "url": "https://www.bro.do/products/820866/brodo-__-sandal-broslides-bro__do-full-black",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/13281/product/sg-11134201-22110-gquod4xpuakv92_52bca220_1784975736765.jpeg",
   "last_checked": "2026-12-19"
  },
  {
-  "id": "https://www.bro.do/products/938581/brodo-__-broshirt-pulito-longsleeve-black",
-  "name": "BRODO - Broshirt Pulito Longsleeve Black",
+  "id": "https://www.bro.do/products/895275/borneo-low-boots-coffee-brown-bs",
+  "name": "Borneo Low Boots Coffee Brown BS",
   "brand": "Brodo",
-  "category": "atasan",
+  "category": "alas kaki",
+  "styles": [
+   "smart casual"
+  ],
+  "occasions": [
+   "kerja",
+   "harian",
+   "hangout"
+  ],
+  "colors": [
+   "coklat"
+  ],
+  "fit": "",
+  "price": 849000,
+  "sizes": [],
+  "url": "https://www.bro.do/products/895275/borneo-low-boots-coffee-brown-bs",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/13281/product/1782443478952-2_1782449680880.jpeg",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://www.bro.do/products/895281/borneo-low-boots-full-black",
+  "name": "Borneo Low Boots Full black",
+  "brand": "Brodo",
+  "category": "alas kaki",
   "styles": [
    "smart casual"
   ],
@@ -547,14 +568,15 @@
    "hitam"
   ],
   "fit": "",
-  "price": 419000,
+  "price": 849000,
   "sizes": [],
-  "url": "https://www.bro.do/products/938581/brodo-__-broshirt-pulito-longsleeve-black",
+  "url": "https://www.bro.do/products/895281/borneo-low-boots-full-black",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/13281/product/1782443113511-2_1782450649416.jpeg",
   "last_checked": "2026-12-19"
  },
  {
-  "id": "https://www.bro.do/products/820793/brodo-__-sepatu-comforto-boots-full-black",
-  "name": "BRODO - Sepatu Comforto Boots Full Black",
+  "id": "https://www.bro.do/products/820716/siak-boots-full-black",
+  "name": "Siak Boots Full Black",
   "brand": "Brodo",
   "category": "alas kaki",
   "styles": [
@@ -571,79 +593,13 @@
   "fit": "",
   "price": 780000,
   "sizes": [],
-  "url": "https://www.bro.do/products/820793/brodo-__-sepatu-comforto-boots-full-black",
+  "url": "https://www.bro.do/products/820716/siak-boots-full-black",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/13281/product/id-11134207-7r98q-lq8p17uyhuyu8e_1765450271211.jpeg",
   "last_checked": "2026-12-19"
  },
  {
-  "id": "https://www.bro.do/products/882289/comforto-boots-mahogani-red-bs",
-  "name": "Comforto Boots Mahogani Red BS",
-  "brand": "Brodo",
-  "category": "alas kaki",
-  "styles": [
-   "smart casual"
-  ],
-  "occasions": [
-   "kerja",
-   "harian",
-   "hangout"
-  ],
-  "colors": [
-   "merah"
-  ],
-  "fit": "",
-  "price": 975000,
-  "sizes": [],
-  "url": "https://www.bro.do/products/882289/comforto-boots-mahogani-red-bs",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://www.bro.do/products/820470/brodo-__-sneakers-tondano-beak-white-blue-ows",
-  "name": "BRODO - Sneakers Tondano Beak White Blue OWS",
-  "brand": "Brodo",
-  "category": "alas kaki",
-  "styles": [
-   "casual",
-   "street"
-  ],
-  "occasions": [
-   "harian",
-   "hangout"
-  ],
-  "colors": [
-   "putih",
-   "biru"
-  ],
-  "fit": "",
-  "price": 361250,
-  "sizes": [],
-  "url": "https://www.bro.do/products/820470/brodo-__-sneakers-tondano-beak-white-blue-ows",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://www.bro.do/products/820783/comforto-boots-vintage-brown-bs",
-  "name": "Comforto Boots Vintage Brown BS",
-  "brand": "Brodo",
-  "category": "alas kaki",
-  "styles": [
-   "smart casual"
-  ],
-  "occasions": [
-   "kerja",
-   "harian",
-   "hangout"
-  ],
-  "colors": [
-   "coklat"
-  ],
-  "fit": "",
-  "price": 975000,
-  "sizes": [],
-  "url": "https://www.bro.do/products/820783/comforto-boots-vintage-brown-bs",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://www.bro.do/products/827669/brodo-__-sneakers-arez-full-black",
-  "name": "BRODO - Sneakers Arez Full Black",
+  "id": "https://www.bro.do/products/820864/brodo-__-sandals-broslides-v.2-full-black",
+  "name": "BRODO - Sandals Broslides V.2 Full Black",
   "brand": "Brodo",
   "category": "alas kaki",
   "styles": [
@@ -658,31 +614,33 @@
    "hitam"
   ],
   "fit": "",
-  "price": 783870,
+  "price": 130900,
   "sizes": [],
-  "url": "https://www.bro.do/products/827669/brodo-__-sneakers-arez-full-black",
+  "url": "https://www.bro.do/products/820864/brodo-__-sandals-broslides-v.2-full-black",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/13281/product/sg-11134201-22110-k6o0qqakuakv8d_42742a27_1785142939169.jpeg",
   "last_checked": "2026-12-19"
  },
  {
-  "id": "https://www.bro.do/products/820666/brodo-__-sneakers-active-inizio-arctic-wolf-white",
-  "name": "BRODO - Sneakers Active Inizio Arctic Wolf White",
+  "id": "https://www.bro.do/products/837421/bianco-boots-heritage-brown",
+  "name": "Bianco Boots Heritage Brown",
   "brand": "Brodo",
   "category": "alas kaki",
   "styles": [
-   "sporty",
-   "casual"
+   "smart casual"
   ],
   "occasions": [
-   "olahraga",
-   "harian"
+   "kerja",
+   "harian",
+   "hangout"
   ],
   "colors": [
-   "putih"
+   "coklat"
   ],
   "fit": "",
-  "price": 501270,
+  "price": 1400000,
   "sizes": [],
-  "url": "https://www.bro.do/products/820666/brodo-__-sneakers-active-inizio-arctic-wolf-white",
+  "url": "https://www.bro.do/products/837421/bianco-boots-heritage-brown",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/13281/product/3267-29_1769155566389.jpeg",
   "last_checked": "2026-12-19"
  },
  {
@@ -705,11 +663,81 @@
   "price": 634000,
   "sizes": [],
   "url": "https://www.bro.do/products/900291/brodo-__-sneakers-ace-nova-anniv-dark-brown",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/13281/product/5471-1_fa572580_1786008617655.jpeg",
   "last_checked": "2026-12-19"
  },
  {
-  "id": "https://www.bro.do/products/820613/montaga-boots-dark-choco",
-  "name": "Montaga Boots Dark Choco",
+  "id": "https://www.bro.do/products/922149/faciamo-harrington-jacket-black",
+  "name": "Faciamo Harrington Jacket Black",
+  "brand": "Brodo",
+  "category": "outer",
+  "styles": [
+   "casual",
+   "street"
+  ],
+  "occasions": [
+   "harian",
+   "hangout"
+  ],
+  "colors": [
+   "hitam"
+  ],
+  "fit": "",
+  "price": 649000,
+  "sizes": [],
+  "url": "https://www.bro.do/products/922149/faciamo-harrington-jacket-black",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/13281/product/6596-sku_square_-_54_7465e09a_1792053313982.png",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://www.bro.do/products/938563/brodo-__-broshirt-pulito-longsleeve-khaki",
+  "name": "BRODO - Broshirt Pulito Longsleeve Khaki",
+  "brand": "Brodo",
+  "category": "atasan",
+  "styles": [
+   "smart casual"
+  ],
+  "occasions": [
+   "kerja",
+   "harian",
+   "hangout"
+  ],
+  "colors": [
+   "coklat"
+  ],
+  "fit": "",
+  "price": 699000,
+  "sizes": [],
+  "url": "https://www.bro.do/products/938563/brodo-__-broshirt-pulito-longsleeve-khaki",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/13281/product/6581-sku_square_-_87_223d39d8_1795404716103.png",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://www.bro.do/products/820810/brodo-__-sneakers-calcio-all-white",
+  "name": "BRODO - Sneakers Calcio All White",
+  "brand": "Brodo",
+  "category": "alas kaki",
+  "styles": [
+   "casual",
+   "street"
+  ],
+  "occasions": [
+   "harian",
+   "hangout"
+  ],
+  "colors": [
+   "putih"
+  ],
+  "fit": "",
+  "price": 346770,
+  "sizes": [],
+  "url": "https://www.bro.do/products/820810/brodo-__-sneakers-calcio-all-white",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/13281/product/1782277683552-1_1782279726358.jpeg",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://www.bro.do/products/882289/comforto-boots-mahogani-red-bs",
+  "name": "Comforto Boots Mahogani Red BS",
   "brand": "Brodo",
   "category": "alas kaki",
   "styles": [
@@ -720,11 +748,60 @@
    "harian",
    "hangout"
   ],
-  "colors": [],
+  "colors": [
+   "merah"
+  ],
   "fit": "",
-  "price": 1199000,
+  "price": 975000,
   "sizes": [],
-  "url": "https://www.bro.do/products/820613/montaga-boots-dark-choco",
+  "url": "https://www.bro.do/products/882289/comforto-boots-mahogani-red-bs",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/13281/product/5339-2_1779440431639.jpeg",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://www.bro.do/products/828406/brodo-__-sneakers-ace-neptune-loafers-full-black",
+  "name": "BRODO - Sneakers Ace Neptune Loafers Full Black",
+  "brand": "Brodo",
+  "category": "alas kaki",
+  "styles": [
+   "formal",
+   "smart casual"
+  ],
+  "occasions": [
+   "kerja",
+   "kondangan"
+  ],
+  "colors": [
+   "hitam"
+  ],
+  "fit": "",
+  "price": 574000,
+  "sizes": [],
+  "url": "https://www.bro.do/products/828406/brodo-__-sneakers-ace-neptune-loafers-full-black",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/13281/product/4941-1_1783919523137.jpeg",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://www.bro.do/products/820489/country-club-duffle-bag-black",
+  "name": "Country Club Duffle Bag Black",
+  "brand": "Brodo",
+  "category": "aksesori",
+  "styles": [
+   "casual",
+   "street"
+  ],
+  "occasions": [
+   "harian",
+   "hangout"
+  ],
+  "colors": [
+   "hitam"
+  ],
+  "fit": "",
+  "price": 379000,
+  "sizes": [],
+  "url": "https://www.bro.do/products/820489/country-club-duffle-bag-black",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/13281/product/sg-11134201-824h2-mdzx3d8go8as12_1765450224541.jpeg",
   "last_checked": "2026-12-19"
  },
  {
@@ -753,6 +830,7 @@
    "XXL"
   ],
   "url": "https://kasual.id/shop/amber-dark-grey-chino-workpant",
+  "image": "https://cdn.kasual.id/assets/products/2040070202/cover-20261117135826-d622ee-1x1.webp",
   "last_checked": "2026-12-19"
  },
  {
@@ -781,6 +859,7 @@
    "XXL"
   ],
   "url": "https://kasual.id/shop/army-refine-double-zipper-jacket",
+  "image": "https://cdn.kasual.id/assets/products/2130020000/cover-20260509113609-2a9e0f-1x1.webp",
   "last_checked": "2026-12-19"
  },
  {
@@ -809,6 +888,7 @@
    "XXL"
   ],
   "url": "https://kasual.id/shop/basic-oxford-black-shirt",
+  "image": "https://cdn.kasual.id/assets/products/190330/cover-20260525115457-9f4921-1x1.webp",
   "last_checked": "2026-12-19"
  },
  {
@@ -837,6 +917,7 @@
    "XXL"
   ],
   "url": "https://kasual.id/shop/basic-oxford-cream-shirt",
+  "image": "https://cdn.kasual.id/assets/products/121270002/gallery-20261015175851-6ed62d-1x1.webp",
   "last_checked": "2026-12-19"
  },
  {
@@ -865,6 +946,7 @@
    "XXL"
   ],
   "url": "https://kasual.id/shop/basic-oxford-maya-blue-shirt",
+  "image": "https://cdn.kasual.id/assets/products/190341/cover-20260525115713-8dfbd2-1x1.webp",
   "last_checked": "2026-12-19"
  },
  {
@@ -893,6 +975,7 @@
    "XXL"
   ],
   "url": "https://kasual.id/shop/basic-oxford-navy-shirt",
+  "image": "https://cdn.kasual.id/assets/products/120670002/cover-20260512102035-cc4085-1x1.webp",
   "last_checked": "2026-12-19"
  },
  {
@@ -921,6 +1004,7 @@
    "XXL"
   ],
   "url": "https://kasual.id/shop/basic-oxford-white-shirt",
+  "image": "https://cdn.kasual.id/assets/products/190324/cover-20260525115802-a45880-1x1.webp",
   "last_checked": "2026-12-19"
  },
  {
@@ -948,13 +1032,14 @@
    "XXL"
   ],
   "url": "https://kasual.id/shop/black-ammar-koko-shirt",
+  "image": "https://cdn.kasual.id/assets/products/1960010002/cover-20261015173724-487152-1x1.webp",
   "last_checked": "2026-12-19"
  },
  {
   "id": "https://kasual.id/shop/black-atelier-denim-jacket",
   "name": "Black Atelier Denim Jacket",
   "brand": "KASUAL",
-  "category": "bawahan",
+  "category": "outer",
   "styles": [
    "casual",
    "street"
@@ -976,6 +1061,7 @@
    "XXL"
   ],
   "url": "https://kasual.id/shop/black-atelier-denim-jacket",
+  "image": "https://cdn.kasual.id/assets/products/2140010000/cover-20260508213935-f750c9-1x1.webp",
   "last_checked": "2026-12-19"
  },
  {
@@ -1004,6 +1090,7 @@
    "XXL"
   ],
   "url": "https://kasual.id/shop/black-chino-workpant",
+  "image": "https://cdn.kasual.id/assets/products/2040010202/cover-20261015172804-710a03-1x1.webp",
   "last_checked": "2026-12-19"
  },
  {
@@ -1031,6 +1118,7 @@
    "XXL"
   ],
   "url": "https://kasual.id/shop/black-koko-basic",
+  "image": "https://cdn.kasual.id/assets/products/2060010002/cover-20261015175144-a56aa4-1x1.webp",
   "last_checked": "2026-12-19"
  },
  {
@@ -1059,6 +1147,7 @@
    "XXL"
   ],
   "url": "https://kasual.id/shop/black-marco-suede-jacket",
+  "image": "https://cdn.kasual.id/assets/products/2150020000/cover-20260509111453-536cd1-1x1.webp",
   "last_checked": "2026-12-19"
  },
  {
@@ -1087,6 +1176,7 @@
    "XXL"
   ],
   "url": "https://kasual.id/shop/black-oasis-oversized-shirt",
+  "image": "https://cdn.kasual.id/assets/products/2080010002/cover-20261022101401-f17aae-1x1.webp",
   "last_checked": "2026-12-19"
  },
  {
@@ -1120,6 +1210,7 @@
    "36"
   ],
   "url": "https://www.bodypack.com/id/products/bodypack-orion-relax-fit-ankle-pants",
+  "image": "https://cdn.shopify.com/s/files/1/0589/6444/3221/files/0c42579a6a8a90034a40cb0b21faec19ae2ec638.jpg?v=1770872764",
   "last_checked": "2026-12-19"
  },
  {
@@ -1153,6 +1244,7 @@
    "XXL"
   ],
   "url": "https://www.bodypack.com/id/products/bodypack-travis-slim-fit-ankle-pants",
+  "image": "https://cdn.shopify.com/s/files/1/0589/6444/3221/files/46d2b2960f4f135ce99ab2a668a68701bf72885f.jpg?v=1770873336",
   "last_checked": "2026-12-19"
  },
  {
@@ -1180,6 +1272,7 @@
    "3XL"
   ],
   "url": "https://www.bodypack.com/id/products/bodypack-jesper-t-shirt-short-sleeves",
+  "image": "https://cdn.shopify.com/s/files/1/0589/6444/3221/files/0d49d77dd73646710de590d2c234cbe09f066d8a.jpg?v=1770873332",
   "last_checked": "2026-12-19"
  },
  {
@@ -1207,6 +1300,7 @@
    "M"
   ],
   "url": "https://www.bodypack.com/id/products/bodypack-raya-t-shirt-short-sleeves",
+  "image": "https://cdn.shopify.com/s/files/1/0589/6444/3221/files/31874ff3c3dfe36146e6b939d152defc7cce7f73_fb105143-680a-418b-90d7-a1f9d4a07ac9.jpg?v=1770873382",
   "last_checked": "2026-12-19"
  },
  {
@@ -1227,6 +1321,7 @@
   "price": 129000,
   "sizes": [],
   "url": "https://www.bodypack.com/id/products/bodypack-regen-2-0-bag-cover",
+  "image": "https://cdn.shopify.com/s/files/1/0589/6444/3221/files/9140f6697d32807eba9c5d7f2120b0879a43d004_ad9eee5e-a673-472d-bdf3-329ae7bbadff.jpg?v=1770873391",
   "last_checked": "2026-12-19"
  },
  {
@@ -1254,6 +1349,7 @@
    "M"
   ],
   "url": "https://www.bodypack.com/id/products/bodypack-nowise-t-shirt-short-sleeves",
+  "image": "https://cdn.shopify.com/s/files/1/0589/6444/3221/files/6b05f85396c696f5f0bcba2c2ea98aa29aa7993f.jpg?v=1770873399",
   "last_checked": "2026-12-19"
  },
  {
@@ -1281,6 +1377,7 @@
    "XXL"
   ],
   "url": "https://www.bodypack.com/id/products/bodypack-dale-short-sleeves-shirt",
+  "image": "https://cdn.shopify.com/s/files/1/0589/6444/3221/files/9f23e5e93b5c06770e922cd8cdc495d5b57838d8.jpg?v=1770873325",
   "last_checked": "2026-12-19"
  },
  {
@@ -1313,514 +1410,27 @@
    "36"
   ],
   "url": "https://www.bodypack.com/id/products/bodypack-pixar-cap-baseball-caps",
+  "image": "https://cdn.shopify.com/s/files/1/0589/6444/3221/files/BodypackPIXARAccessoriesNAV-2_1024.jpg?v=1767683730",
   "last_checked": "2026-12-19"
  },
  {
-  "id": "https://www.fadkhera.com/products/935307/kemeja-pria-oversize-syari-lengan-pendek-mufaric",
-  "name": "Kemeja Pria Oversize Syari Lengan Pendek Mufaric",
-  "brand": "Fadkhera",
-  "category": "atasan",
-  "styles": [
-   "koko"
-  ],
-  "occasions": [
-   "kondangan",
-   "harian"
-  ],
-  "colors": [],
-  "fit": "",
-  "price": 299000,
-  "sizes": [],
-  "url": "https://www.fadkhera.com/products/935307/kemeja-pria-oversize-syari-lengan-pendek-mufaric",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://www.fadkhera.com/products/902287/baju-koko-pria-modern-aqil-dark-olive",
-  "name": "Baju Koko Pria Modern Aqil Dark Olive",
-  "brand": "Fadkhera",
-  "category": "atasan",
-  "styles": [
-   "koko"
-  ],
-  "occasions": [
-   "kondangan",
-   "harian"
-  ],
-  "colors": [
-   "olive"
-  ],
-  "fit": "",
-  "price": 199000,
-  "sizes": [],
-  "url": "https://www.fadkhera.com/products/902287/baju-koko-pria-modern-aqil-dark-olive",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://www.fadkhera.com/products/902983/celana-ankle-pants-pria-stretch-maaz",
-  "name": "Celana Ankle Pants Pria Stretch Maaz",
-  "brand": "Fadkhera",
-  "category": "bawahan",
-  "styles": [
-   "casual",
-   "street"
-  ],
-  "occasions": [
-   "harian",
-   "hangout"
-  ],
-  "colors": [],
-  "fit": "",
-  "price": 249000,
-  "sizes": [],
-  "url": "https://www.fadkhera.com/products/902983/celana-ankle-pants-pria-stretch-maaz",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://www.fadkhera.com/products/903197/kaos-t-shirt-oversized-pria-lightweight-valdan",
-  "name": "Kaos T Shirt Oversized Pria Lightweight Valdan",
-  "brand": "Fadkhera",
-  "category": "atasan",
-  "styles": [
-   "smart casual"
-  ],
-  "occasions": [
-   "kerja",
-   "harian",
-   "hangout"
-  ],
-  "colors": [],
-  "fit": "",
-  "price": 139000,
-  "sizes": [],
-  "url": "https://www.fadkhera.com/products/903197/kaos-t-shirt-oversized-pria-lightweight-valdan",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://www.fadkhera.com/products/941636/celana-panjang-pria-corduroy-relaxed-ankle-fursan",
-  "name": "Celana Panjang Pria Corduroy Relaxed Ankle Fursan",
-  "brand": "Fadkhera",
-  "category": "bawahan",
-  "styles": [
-   "casual",
-   "street"
-  ],
-  "occasions": [
-   "harian",
-   "hangout"
-  ],
-  "colors": [],
-  "fit": "",
-  "price": 329000,
-  "sizes": [],
-  "url": "https://www.fadkhera.com/products/941636/celana-panjang-pria-corduroy-relaxed-ankle-fursan",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://www.fadkhera.com/products/946775/baju-koko-pria-modern-fattah-dark-brown",
-  "name": "Baju Koko Pria Modern Fattah Dark Brown",
-  "brand": "Fadkhera",
-  "category": "atasan",
-  "styles": [
-   "koko"
-  ],
-  "occasions": [
-   "kondangan",
-   "harian"
-  ],
-  "colors": [
-   "coklat"
-  ],
-  "fit": "",
-  "price": 299000,
-  "sizes": [],
-  "url": "https://www.fadkhera.com/products/946775/baju-koko-pria-modern-fattah-dark-brown",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://www.fadkhera.com/products/919006/baju-koko-pria-modern-rafath-olive",
-  "name": "Baju Koko Pria Modern Rafath Olive",
-  "brand": "Fadkhera",
-  "category": "atasan",
-  "styles": [
-   "koko"
-  ],
-  "occasions": [
-   "kondangan",
-   "harian"
-  ],
-  "colors": [
-   "olive"
-  ],
-  "fit": "",
-  "price": 169000,
-  "sizes": [],
-  "url": "https://www.fadkhera.com/products/919006/baju-koko-pria-modern-rafath-olive",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://www.fadkhera.com/products/902325/baju-koko-pria-modern-lengan-panjang-khatlan-white",
-  "name": "Baju Koko Pria Modern Lengan Panjang Khatlan White",
-  "brand": "Fadkhera",
-  "category": "atasan",
-  "styles": [
-   "koko"
-  ],
-  "occasions": [
-   "kondangan",
-   "harian"
-  ],
-  "colors": [
-   "putih"
-  ],
-  "fit": "",
-  "price": 199000,
-  "sizes": [],
-  "url": "https://www.fadkhera.com/products/902325/baju-koko-pria-modern-lengan-panjang-khatlan-white",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://www.fadkhera.com/products/903020/kemeja-pria-lengan-panjang-kamil",
-  "name": "Kemeja Pria Lengan Panjang Kamil",
-  "brand": "Fadkhera",
-  "category": "atasan",
-  "styles": [
-   "smart casual"
-  ],
-  "occasions": [
-   "kerja",
-   "harian",
-   "hangout"
-  ],
-  "colors": [],
-  "fit": "",
-  "price": 169000,
-  "sizes": [],
-  "url": "https://www.fadkhera.com/products/903020/kemeja-pria-lengan-panjang-kamil",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://www.fadkhera.com/products/904458/baju-koko-pria-modern-hamid-black",
-  "name": "Baju Koko Pria Modern Hamid Black",
-  "brand": "Fadkhera",
-  "category": "atasan",
-  "styles": [
-   "koko"
-  ],
-  "occasions": [
-   "kondangan",
-   "harian"
-  ],
-  "colors": [
-   "hitam"
-  ],
-  "fit": "",
-  "price": 299000,
-  "sizes": [],
-  "url": "https://www.fadkhera.com/products/904458/baju-koko-pria-modern-hamid-black",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://www.fadkhera.com/products/918995/baju-koko-pria-modern-harun-olive",
-  "name": "Baju Koko Pria Modern Harun Olive",
-  "brand": "Fadkhera",
-  "category": "atasan",
-  "styles": [
-   "koko"
-  ],
-  "occasions": [
-   "kondangan",
-   "harian"
-  ],
-  "colors": [
-   "olive"
-  ],
-  "fit": "",
-  "price": 169000,
-  "sizes": [],
-  "url": "https://www.fadkhera.com/products/918995/baju-koko-pria-modern-harun-olive",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://www.fadkhera.com/products/918931/baju-koko-pria-modern-raynan-father-son-cream",
-  "name": "Baju Koko Pria Modern Raynan Father Son Cream",
-  "brand": "Fadkhera",
-  "category": "atasan",
-  "styles": [
-   "koko"
-  ],
-  "occasions": [
-   "kondangan",
-   "harian"
-  ],
-  "colors": [
-   "krem"
-  ],
-  "fit": "",
-  "price": 139000,
-  "sizes": [],
-  "url": "https://www.fadkhera.com/products/918931/baju-koko-pria-modern-raynan-father-son-cream",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://www.fadkhera.com/products/902930/baju-koko-pria-modern-erkan-dark-forest-green",
-  "name": "Baju Koko Pria Modern Erkan Dark Forest Green",
-  "brand": "Fadkhera",
-  "category": "atasan",
-  "styles": [
-   "koko"
-  ],
-  "occasions": [
-   "kondangan",
-   "harian"
-  ],
-  "colors": [
-   "hijau"
-  ],
-  "fit": "",
-  "price": 229000,
-  "sizes": [],
-  "url": "https://www.fadkhera.com/products/902930/baju-koko-pria-modern-erkan-dark-forest-green",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://www.fadkhera.com/products/902475/baju-koko-pria-modern-fadkhera-x-anb-6-sand",
-  "name": "Baju Koko Pria Modern Fadkhera x ANB 6 Sand",
-  "brand": "Fadkhera",
-  "category": "atasan",
-  "styles": [
-   "koko"
-  ],
-  "occasions": [
-   "kondangan",
-   "harian"
-  ],
-  "colors": [
-   "krem"
-  ],
-  "fit": "",
-  "price": 249000,
-  "sizes": [],
-  "url": "https://www.fadkhera.com/products/902475/baju-koko-pria-modern-fadkhera-x-anb-6-sand",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://www.geoff-max.com/products/779925/gmx-based-sense-ss-compact%E2%84%A2-white-regular-fit-tee",
-  "name": "GMX Based Sense SS Compact™ White Regular Fit Tee",
-  "brand": "Geoff Max",
-  "category": "atasan",
-  "styles": [
-   "casual",
-   "street"
-  ],
-  "occasions": [
-   "harian",
-   "hangout"
-  ],
-  "colors": [
-   "putih"
-  ],
-  "fit": "",
-  "price": 107100,
-  "sizes": [],
-  "url": "https://www.geoff-max.com/products/779925/gmx-based-sense-ss-compact%E2%84%A2-white-regular-fit-tee",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://www.geoff-max.com/products/834784/gmx-based-fur-wolf-ss-compact%E2%84%A2-black-regular-fit-tee",
-  "name": "GMX Based Fur Wolf SS Compact™ Black Regular Fit Tee",
-  "brand": "Geoff Max",
-  "category": "atasan",
-  "styles": [
-   "casual",
-   "street"
-  ],
-  "occasions": [
-   "harian",
-   "hangout"
-  ],
-  "colors": [
-   "hitam"
-  ],
-  "fit": "",
-  "price": 134100,
-  "sizes": [],
-  "url": "https://www.geoff-max.com/products/834784/gmx-based-fur-wolf-ss-compact%E2%84%A2-black-regular-fit-tee",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://www.geoff-max.com/products/779940/gmx-pure-ls-compact%E2%84%A2-black-regular-fit-tee",
-  "name": "GMX Pure LS Compact™ Black Regular Fit Tee",
-  "brand": "Geoff Max",
-  "category": "atasan",
-  "styles": [
-   "casual",
-   "street"
-  ],
-  "occasions": [
-   "harian",
-   "hangout"
-  ],
-  "colors": [
-   "hitam"
-  ],
-  "fit": "",
-  "price": 152100,
-  "sizes": [],
-  "url": "https://www.geoff-max.com/products/779940/gmx-pure-ls-compact%E2%84%A2-black-regular-fit-tee",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://www.geoff-max.com/products/779917/gmx-based-sense-ss-compact%E2%84%A2-black-regular-fit-tee",
-  "name": "GMX Based Sense SS Compact™ Black Regular Fit Tee",
-  "brand": "Geoff Max",
-  "category": "atasan",
-  "styles": [
-   "casual",
-   "street"
-  ],
-  "occasions": [
-   "harian",
-   "hangout"
-  ],
-  "colors": [
-   "hitam"
-  ],
-  "fit": "",
-  "price": 107100,
-  "sizes": [],
-  "url": "https://www.geoff-max.com/products/779917/gmx-based-sense-ss-compact%E2%84%A2-black-regular-fit-tee",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://www.geoff-max.com/products/779929/gmx-based-sense-ss-compact%E2%84%A2-night-grey-regular-fit-tee",
-  "name": "GMX Based Sense SS Compact™ Night Grey Regular Fit Tee",
-  "brand": "Geoff Max",
-  "category": "atasan",
-  "styles": [
-   "casual",
-   "street"
-  ],
-  "occasions": [
-   "harian",
-   "hangout"
-  ],
-  "colors": [
-   "abu"
-  ],
-  "fit": "",
-  "price": 107100,
-  "sizes": [],
-  "url": "https://www.geoff-max.com/products/779929/gmx-based-sense-ss-compact%E2%84%A2-night-grey-regular-fit-tee",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://www.geoff-max.com/products/779934/gmx-alston-ss-compact%E2%84%A2-black-regular-fit-tee",
-  "name": "GMX Alston SS Compact™ Black Regular Fit Tee",
-  "brand": "Geoff Max",
-  "category": "atasan",
-  "styles": [
-   "casual",
-   "street"
-  ],
-  "occasions": [
-   "harian",
-   "hangout"
-  ],
-  "colors": [
-   "hitam"
-  ],
-  "fit": "",
-  "price": 125100,
-  "sizes": [],
-  "url": "https://www.geoff-max.com/products/779934/gmx-alston-ss-compact%E2%84%A2-black-regular-fit-tee",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://www.geoff-max.com/products/741504/gmx-petra-ss-compact%E2%84%A2-black-regular-fit-tee",
-  "name": "GMX Petra SS Compact™ Black Regular Fit Tee",
-  "brand": "Geoff Max",
-  "category": "atasan",
-  "styles": [
-   "casual",
-   "street"
-  ],
-  "occasions": [
-   "harian",
-   "hangout"
-  ],
-  "colors": [
-   "hitam"
-  ],
-  "fit": "",
-  "price": 107100,
-  "sizes": [],
-  "url": "https://www.geoff-max.com/products/741504/gmx-petra-ss-compact%E2%84%A2-black-regular-fit-tee",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://bhre.co.id/product-detail.php?id=7",
-  "name": "KHALIS SHORT KOKO",
-  "brand": "BHRE",
-  "category": "atasan",
-  "styles": [
-   "koko"
-  ],
-  "occasions": [
-   "kondangan",
-   "harian"
-  ],
-  "colors": [],
-  "fit": "",
-  "price": 900000,
-  "sizes": [],
-  "url": "https://bhre.co.id/product-detail.php?id=7",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://bhre.co.id/product-detail.php?id=12",
-  "name": "DZIMAR ANKLE PANTS",
-  "brand": "BHRE",
-  "category": "bawahan",
-  "styles": [
-   "casual",
-   "street"
-  ],
-  "occasions": [
-   "harian",
-   "hangout"
-  ],
-  "colors": [],
-  "fit": "",
-  "price": 900000,
-  "sizes": [],
-  "url": "https://bhre.co.id/product-detail.php?id=12",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://bhre.co.id/product-detail.php?id=16",
-  "name": "GHAISAN POCKET SHIRT",
-  "brand": "BHRE",
-  "category": "atasan",
-  "styles": [
-   "smart casual"
-  ],
-  "occasions": [
-   "kerja",
-   "harian",
-   "hangout"
-  ],
-  "colors": [],
-  "fit": "",
-  "price": 1299000,
-  "sizes": [],
-  "url": "https://bhre.co.id/product-detail.php?id=16",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://bhre.co.id/product-detail.php?id=19",
-  "name": "DZIMAR LINEN CARDIGAN",
-  "brand": "BHRE",
+  "name": "Stealth Jacket Human Greatness",
+  "brand": "Human Greatness",
   "category": "outer",
+  "price": 299000,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0573/3597/1953/files/hg_stealth_jacket_brown_wood.jpg?v=1797389376",
+  "url": "https://hgbasiclabs.com/products/stealth-jacket-human-greatness",
+  "id": "https://hgbasiclabs.com/products/stealth-jacket-human-greatness",
+  "colors": [],
+  "fit": "",
   "styles": [
    "casual",
    "street"
@@ -1829,38 +1439,24 @@
    "harian",
    "hangout"
   ],
-  "colors": [],
-  "fit": "",
-  "price": 1099000,
-  "sizes": [],
-  "url": "https://bhre.co.id/product-detail.php?id=19",
   "last_checked": "2026-12-19"
  },
  {
-  "id": "https://bhre.co.id/product-detail.php?id=21",
-  "name": "ASKAR COLLARLESS SHIRT",
-  "brand": "BHRE",
-  "category": "atasan",
-  "styles": [
-   "smart casual"
-  ],
-  "occasions": [
-   "kerja",
-   "harian",
-   "hangout"
-  ],
-  "colors": [],
-  "fit": "",
-  "price": 900000,
-  "sizes": [],
-  "url": "https://bhre.co.id/product-detail.php?id=21",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://bhre.co.id/product-detail.php?id=23",
-  "name": "DZIMAR SHORT EMBROIDERY",
-  "brand": "BHRE",
+  "name": "Active Short Pant ACT",
+  "brand": "Human Greatness",
   "category": "bawahan",
+  "price": 99000,
+  "sizes": [
+   "L",
+   "S",
+   "M"
+  ],
+  "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0573/3597/1953/products/1628483657895348770__210803135727_pink_20peacock_201_4008d6ff-e75f-4c8a-a90e-141f8c2eb0f0.jpg?v=1710818899",
+  "url": "https://hgbasiclabs.com/products/active-short-pant-act",
+  "id": "https://hgbasiclabs.com/products/active-short-pant-act",
+  "colors": [],
+  "fit": "",
   "styles": [
    "sporty",
    "casual"
@@ -1869,77 +1465,26 @@
    "olahraga",
    "harian"
   ],
-  "colors": [],
-  "fit": "",
-  "price": 1099000,
-  "sizes": [],
-  "url": "https://bhre.co.id/product-detail.php?id=23",
   "last_checked": "2026-12-19"
  },
  {
-  "id": "https://bhre.co.id/product-detail.php?id=24",
-  "name": "DZIMAR KOKO SHIRT",
-  "brand": "BHRE",
+  "name": "Badger T-Shirt",
+  "brand": "Human Greatness",
   "category": "atasan",
-  "styles": [
-   "koko"
+  "price": 90000,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
   ],
-  "occasions": [
-   "kondangan",
-   "harian"
-  ],
+  "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0573/3597/1953/files/hg_tiktok_complete_20261123_ef8cfe38178fe72ff7.jpg?v=1795419560",
+  "url": "https://hgbasiclabs.com/products/badger-t-shirt",
+  "id": "https://hgbasiclabs.com/products/badger-t-shirt",
   "colors": [],
   "fit": "",
-  "price": 1099000,
-  "sizes": [],
-  "url": "https://bhre.co.id/product-detail.php?id=24",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://bhre.co.id/product-detail.php?id=25",
-  "name": "GHAISAN SHIRT",
-  "brand": "BHRE",
-  "category": "atasan",
-  "styles": [
-   "smart casual"
-  ],
-  "occasions": [
-   "kerja",
-   "harian",
-   "hangout"
-  ],
-  "colors": [],
-  "fit": "",
-  "price": 1299000,
-  "sizes": [],
-  "url": "https://bhre.co.id/product-detail.php?id=25",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://bhre.co.id/product-detail.php?id=31",
-  "name": "AKSA ANKLE JOGGER PANTS",
-  "brand": "BHRE",
-  "category": "bawahan",
-  "styles": [
-   "sporty",
-   "casual"
-  ],
-  "occasions": [
-   "olahraga",
-   "harian"
-  ],
-  "colors": [],
-  "fit": "",
-  "price": 900000,
-  "sizes": [],
-  "url": "https://bhre.co.id/product-detail.php?id=31",
-  "last_checked": "2026-12-19"
- },
- {
-  "id": "https://bhre.co.id/product-detail.php?id=32",
-  "name": "KHALIS ANKLE PANTS",
-  "brand": "BHRE",
-  "category": "bawahan",
   "styles": [
    "casual",
    "street"
@@ -1948,11 +1493,609 @@
    "harian",
    "hangout"
   ],
+  "last_checked": "2026-12-19"
+ },
+ {
+  "name": "Anima Crewneck",
+  "brand": "Human Greatness",
+  "category": "outer",
+  "price": 225000,
+  "sizes": [
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0573/3597/1953/files/hg_tiktok_complete_20261123_e3fbd9a0c1698dc547.jpg?v=1795419616",
+  "url": "https://hgbasiclabs.com/products/anima-crewneck",
+  "id": "https://hgbasiclabs.com/products/anima-crewneck",
   "colors": [],
   "fit": "",
-  "price": 900000,
-  "sizes": [],
-  "url": "https://bhre.co.id/product-detail.php?id=32",
+  "styles": [
+   "casual",
+   "street"
+  ],
+  "occasions": [
+   "harian",
+   "hangout"
+  ],
+  "last_checked": "2026-12-19"
+ },
+ {
+  "name": "Malmo OS T-Shirt",
+  "brand": "Human Greatness",
+  "category": "atasan",
+  "price": 120000,
+  "sizes": [
+   "M",
+   "S",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0573/3597/1953/files/hg_malmo_OS_black.jpg?v=1795424372",
+  "url": "https://hgbasiclabs.com/products/malmo-os-t-shirt",
+  "id": "https://hgbasiclabs.com/products/malmo-os-t-shirt",
+  "colors": [],
+  "fit": "",
+  "styles": [
+   "casual",
+   "street"
+  ],
+  "occasions": [
+   "harian",
+   "hangout"
+  ],
+  "last_checked": "2026-12-19"
+ },
+ {
+  "name": "Option Short Pant",
+  "brand": "Human Greatness",
+  "category": "bawahan",
+  "price": 95000,
+  "sizes": [
+   "XXL",
+   "L",
+   "XL"
+  ],
+  "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0573/3597/1953/files/hg_tiktok_complete_20261123_19d0fda24e96fdc946.jpg?v=1795419545",
+  "url": "https://hgbasiclabs.com/products/option-short-pant",
+  "id": "https://hgbasiclabs.com/products/option-short-pant",
+  "colors": [],
+  "fit": "",
+  "styles": [
+   "sporty",
+   "casual"
+  ],
+  "occasions": [
+   "olahraga",
+   "harian"
+  ],
+  "last_checked": "2026-12-19"
+ },
+ {
+  "name": "Katta Shirt",
+  "brand": "Human Greatness",
+  "category": "atasan",
+  "price": 165000,
+  "sizes": [
+   "S",
+   "L",
+   "XL",
+   "XXL",
+   "M"
+  ],
+  "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0573/3597/1953/files/hg_tiktok_complete_20261123_0ce590dafccb5f64a4.jpg?v=1795419611",
+  "url": "https://hgbasiclabs.com/products/katta-shirt",
+  "id": "https://hgbasiclabs.com/products/katta-shirt",
+  "colors": [],
+  "fit": "",
+  "styles": [
+   "smart casual"
+  ],
+  "occasions": [
+   "kerja",
+   "harian",
+   "hangout"
+  ],
+  "last_checked": "2026-12-19"
+ },
+ {
+  "name": "Olympus Jacket",
+  "brand": "Human Greatness",
+  "category": "outer",
+  "price": 390000,
+  "sizes": [
+   "XXL",
+   "XL"
+  ],
+  "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0573/3597/1953/files/hg_tiktok_complete_20261123_c344d3af83c24c0c6e.jpg?v=1795419557",
+  "url": "https://hgbasiclabs.com/products/olympus-jacket",
+  "id": "https://hgbasiclabs.com/products/olympus-jacket",
+  "colors": [],
+  "fit": "",
+  "styles": [
+   "casual",
+   "street"
+  ],
+  "occasions": [
+   "harian",
+   "hangout"
+  ],
+  "last_checked": "2026-12-19"
+ },
+ {
+  "name": "Tabi Shirt",
+  "brand": "Human Greatness",
+  "category": "atasan",
+  "price": 145000,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0573/3597/1953/files/hg_tiktok_complete_20261123_eb34a48cb6e4830769.jpg?v=1795419606",
+  "url": "https://hgbasiclabs.com/products/tabi-shirt",
+  "id": "https://hgbasiclabs.com/products/tabi-shirt",
+  "colors": [],
+  "fit": "",
+  "styles": [
+   "smart casual"
+  ],
+  "occasions": [
+   "kerja",
+   "harian",
+   "hangout"
+  ],
+  "last_checked": "2026-12-19"
+ },
+ {
+  "name": "Henley Shirt",
+  "brand": "Human Greatness",
+  "category": "atasan",
+  "price": 99000,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0573/3597/1953/products/1d79f77d-fc18-47c0-9fcb-9dac2076449e-MISTY_740168d8-4b73-461e-9350-c8add1820345.jpg?v=1710819383",
+  "url": "https://hgbasiclabs.com/products/henley-shirt",
+  "id": "https://hgbasiclabs.com/products/henley-shirt",
+  "colors": [],
+  "fit": "",
+  "styles": [
+   "smart casual"
+  ],
+  "occasions": [
+   "kerja",
+   "harian",
+   "hangout"
+  ],
+  "last_checked": "2026-12-19"
+ },
+ {
+  "name": "Hoodie",
+  "brand": "Human Greatness",
+  "category": "outer",
+  "price": 175000,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0573/3597/1953/products/1628304580305947352__201027152551_hd_20beige_8fa82280-c6d8-40ed-883a-4c986094e244.jpg?v=1710818974",
+  "url": "https://hgbasiclabs.com/products/hoodie",
+  "id": "https://hgbasiclabs.com/products/hoodie",
+  "colors": [],
+  "fit": "",
+  "styles": [
+   "casual",
+   "street"
+  ],
+  "occasions": [
+   "harian",
+   "hangout"
+  ],
+  "last_checked": "2026-12-19"
+ },
+ {
+  "name": "Crewneck",
+  "brand": "Human Greatness",
+  "category": "outer",
+  "price": 125000,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0573/3597/1953/products/1628306548488979944__201027144738_lilac_f275dd71-cd72-4d97-99ee-beae5f14761e.jpg?v=1710818953",
+  "url": "https://hgbasiclabs.com/products/crewneck",
+  "id": "https://hgbasiclabs.com/products/crewneck",
+  "colors": [],
+  "fit": "",
+  "styles": [
+   "casual",
+   "street"
+  ],
+  "occasions": [
+   "harian",
+   "hangout"
+  ],
+  "last_checked": "2026-12-19"
+ },
+ {
+  "name": "Waffle Crewneck",
+  "brand": "Human Greatness",
+  "category": "outer",
+  "price": 175000,
+  "sizes": [
+   "M",
+   "L"
+  ],
+  "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0573/3597/1953/files/hg_waffle_crewneck_new_misty.jpg?v=1797389376",
+  "url": "https://hgbasiclabs.com/products/waffle-crewneck",
+  "id": "https://hgbasiclabs.com/products/waffle-crewneck",
+  "colors": [],
+  "fit": "",
+  "styles": [
+   "casual",
+   "street"
+  ],
+  "occasions": [
+   "harian",
+   "hangout"
+  ],
+  "last_checked": "2026-12-19"
+ },
+ {
+  "name": "Sweatpant",
+  "brand": "Human Greatness",
+  "category": "bawahan",
+  "price": 235000,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0573/3597/1953/products/7f5b774e-0d85-4b9b-86f9-5a2be332f78d-m68-front_ca581859-b4e7-4ff4-bca2-edc69a43eec6.jpg?v=1710819353",
+  "url": "https://hgbasiclabs.com/products/sweatpant",
+  "id": "https://hgbasiclabs.com/products/sweatpant",
+  "colors": [],
+  "fit": "",
+  "styles": [
+   "casual",
+   "street"
+  ],
+  "occasions": [
+   "harian",
+   "hangout"
+  ],
+  "last_checked": "2026-12-19"
+ },
+ {
+  "name": "Sahb Cloud Weave Long Sleeve Shirt",
+  "brand": "Duha Muslim Wear",
+  "category": "atasan",
+  "price": 119818,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0025/9021/2131/files/DMRKK2025-01-10_1_24b6f640-a5de-4d4e-98c5-1979a8fcc46d.jpg?v=1770524726",
+  "url": "https://duhamuslimwear.com/products/sahb-cloud-weave-long-sleeve-shirt-green",
+  "id": "https://duhamuslimwear.com/products/sahb-cloud-weave-long-sleeve-shirt-green",
+  "colors": [],
+  "fit": "",
+  "styles": [
+   "smart casual"
+  ],
+  "occasions": [
+   "kerja",
+   "harian",
+   "hangout"
+  ],
+  "last_checked": "2026-12-19"
+ },
+ {
+  "name": "Sayf Short Sleeve Linen Shirt - White",
+  "brand": "Duha Muslim Wear",
+  "category": "atasan",
+  "price": 118828,
+  "sizes": [
+   "L"
+  ],
+  "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0025/9021/2131/files/DMORL2025-02-029_1_86bb38e6-9945-49f7-ab57-59e45d4c2cec.jpg?v=1771528776",
+  "url": "https://duhamuslimwear.com/products/sayf-short-sleeve-linen-shirt-white",
+  "id": "https://duhamuslimwear.com/products/sayf-short-sleeve-linen-shirt-white",
+  "colors": [
+   "putih"
+  ],
+  "fit": "",
+  "styles": [
+   "smart casual"
+  ],
+  "occasions": [
+   "kerja",
+   "harian",
+   "hangout"
+  ],
+  "last_checked": "2026-12-19"
+ },
+ {
+  "name": "Sayf Long Sleeve Linen Shirt - Sand",
+  "brand": "Duha Muslim Wear",
+  "category": "atasan",
+  "price": 118828,
+  "sizes": [
+   "L"
+  ],
+  "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0025/9021/2131/files/DMORL2025-02-018_1_d0f38b1b-c962-4afe-8a25-c96f143562ea.jpg?v=1771528764",
+  "url": "https://duhamuslimwear.com/products/sayf-long-sleeve-linen-shirt-sand",
+  "id": "https://duhamuslimwear.com/products/sayf-long-sleeve-linen-shirt-sand",
+  "colors": [
+   "krem"
+  ],
+  "fit": "",
+  "styles": [
+   "smart casual"
+  ],
+  "occasions": [
+   "kerja",
+   "harian",
+   "hangout"
+  ],
+  "last_checked": "2026-12-19"
+ },
+ {
+  "name": "Sayf Long Sleeve Pull Over Linen Shirt - Sand",
+  "brand": "Duha Muslim Wear",
+  "category": "atasan",
+  "price": 118828,
+  "sizes": [
+   "S",
+   "L"
+  ],
+  "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0025/9021/2131/files/DMORL2025-02-020_1_679f418c-e5e4-4c33-a27a-3cbf3a031005.jpg?v=1771528762",
+  "url": "https://duhamuslimwear.com/products/sayf-long-sleeve-pull-over-linen-shirt-sand",
+  "id": "https://duhamuslimwear.com/products/sayf-long-sleeve-pull-over-linen-shirt-sand",
+  "colors": [
+   "krem"
+  ],
+  "fit": "",
+  "styles": [
+   "smart casual"
+  ],
+  "occasions": [
+   "kerja",
+   "harian",
+   "hangout"
+  ],
+  "last_checked": "2026-12-19"
+ },
+ {
+  "name": "Sayf Short Sleeve Linen Shirt - White Sand",
+  "brand": "Duha Muslim Wear",
+  "category": "atasan",
+  "price": 118828,
+  "sizes": [
+   "S",
+   "L"
+  ],
+  "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0025/9021/2131/files/DMORL2025-02-002_1_09427462-d06f-4580-a335-58ae505556a0.jpg?v=1771528754",
+  "url": "https://duhamuslimwear.com/products/sayf-short-sleeve-linen-shirt-white-sand",
+  "id": "https://duhamuslimwear.com/products/sayf-short-sleeve-linen-shirt-white-sand",
+  "colors": [
+   "putih",
+   "krem"
+  ],
+  "fit": "",
+  "styles": [
+   "smart casual"
+  ],
+  "occasions": [
+   "kerja",
+   "harian",
+   "hangout"
+  ],
+  "last_checked": "2026-12-19"
+ },
+ {
+  "name": "Sayf Long Sleeve Pull Over Linen Shirt - Sand White",
+  "brand": "Duha Muslim Wear",
+  "category": "atasan",
+  "price": 118828,
+  "sizes": [
+   "M",
+   "L"
+  ],
+  "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0025/9021/2131/files/DMORL2025-02-032_1_67cd637f-2a64-40fa-9006-6cebfcc36ea0.jpg?v=1771528751",
+  "url": "https://duhamuslimwear.com/products/sayf-long-sleeve-pull-over-linen-shirt-sand-white",
+  "id": "https://duhamuslimwear.com/products/sayf-long-sleeve-pull-over-linen-shirt-sand-white",
+  "colors": [
+   "putih",
+   "krem"
+  ],
+  "fit": "",
+  "styles": [
+   "smart casual"
+  ],
+  "occasions": [
+   "kerja",
+   "harian",
+   "hangout"
+  ],
+  "last_checked": "2026-12-19"
+ },
+ {
+  "name": "Sayf Short Sleeve Linen Shirt - Sand White",
+  "brand": "Duha Muslim Wear",
+  "category": "atasan",
+  "price": 118828,
+  "sizes": [
+   "S",
+   "L"
+  ],
+  "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0025/9021/2131/files/DMORL2025-02-031_1_8f0daff5-95cc-4afd-b5f4-6f4ead2833e2.jpg?v=1771528746",
+  "url": "https://duhamuslimwear.com/products/sayf-short-sleeve-linen-shirt-sand-white",
+  "id": "https://duhamuslimwear.com/products/sayf-short-sleeve-linen-shirt-sand-white",
+  "colors": [
+   "putih",
+   "krem"
+  ],
+  "fit": "",
+  "styles": [
+   "smart casual"
+  ],
+  "occasions": [
+   "kerja",
+   "harian",
+   "hangout"
+  ],
+  "last_checked": "2026-12-19"
+ },
+ {
+  "name": "Sayf Long Sleeve Linen Shirt - Sand White",
+  "brand": "Duha Muslim Wear",
+  "category": "atasan",
+  "price": 118828,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0025/9021/2131/files/DMORL2025-02-030_1_e70fbf6a-f2f9-476e-836c-f3e7e8f53852.jpg?v=1771528737",
+  "url": "https://duhamuslimwear.com/products/sayf-long-sleeve-linen-shirt-sand-white",
+  "id": "https://duhamuslimwear.com/products/sayf-long-sleeve-linen-shirt-sand-white",
+  "colors": [
+   "putih",
+   "krem"
+  ],
+  "fit": "",
+  "styles": [
+   "smart casual"
+  ],
+  "occasions": [
+   "kerja",
+   "harian",
+   "hangout"
+  ],
+  "last_checked": "2026-12-19"
+ },
+ {
+  "name": "Sayf Long Sleeve Linen Shirt - White Sand",
+  "brand": "Duha Muslim Wear",
+  "category": "atasan",
+  "price": 118828,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0025/9021/2131/files/DMORL2025-02-001_1_6fdd8bf1-ebf2-4747-be4b-24d8c1e0fa64.jpg?v=1771528734",
+  "url": "https://duhamuslimwear.com/products/sayf-long-sleeve-linen-shirt-white-sand",
+  "id": "https://duhamuslimwear.com/products/sayf-long-sleeve-linen-shirt-white-sand",
+  "colors": [
+   "putih",
+   "krem"
+  ],
+  "fit": "",
+  "styles": [
+   "smart casual"
+  ],
+  "occasions": [
+   "kerja",
+   "harian",
+   "hangout"
+  ],
+  "last_checked": "2026-12-19"
+ },
+ {
+  "name": "Sayf Long Sleeve Pull Over Linen Stripes Shirt - White Sand",
+  "brand": "Duha Muslim Wear",
+  "category": "atasan",
+  "price": 118828,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0025/9021/2131/files/DMORL2025-02-003_1_4d11f5c7-c6b6-4876-92c3-737e8aec39a2.jpg?v=1771528732",
+  "url": "https://duhamuslimwear.com/products/sayf-long-sleeve-pull-over-linen-stripes-shirt-white-sand",
+  "id": "https://duhamuslimwear.com/products/sayf-long-sleeve-pull-over-linen-stripes-shirt-white-sand",
+  "colors": [
+   "putih",
+   "krem"
+  ],
+  "fit": "",
+  "styles": [
+   "smart casual"
+  ],
+  "occasions": [
+   "kerja",
+   "harian",
+   "hangout"
+  ],
+  "last_checked": "2026-12-19"
+ },
+ {
+  "name": "Zahr Shirt Long Sleeve",
+  "brand": "Duha Muslim Wear",
+  "category": "atasan",
+  "price": 118828,
+  "sizes": [
+   "L"
+  ],
+  "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0025/9021/2131/files/DM2025-106_1_b66047fb-a687-4e6f-ab3f-8edf9130f4d5.jpg?v=1770659095",
+  "url": "https://duhamuslimwear.com/products/zahr-shirt-long-sleeve",
+  "id": "https://duhamuslimwear.com/products/zahr-shirt-long-sleeve",
+  "colors": [],
+  "fit": "",
+  "styles": [
+   "smart casual"
+  ],
+  "occasions": [
+   "kerja",
+   "harian",
+   "hangout"
+  ],
   "last_checked": "2026-12-19"
  },
  {
@@ -1966,6 +2109,7 @@
    "L"
   ],
   "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0987/9548/7537/files/id-11134207-81zto-mtjb5duhpd6yf9.jpg?v=1790396097",
   "url": "https://serumpun-indonesia.com/products/raven-denim-outer",
   "id": "https://serumpun-indonesia.com/products/raven-denim-outer",
   "colors": [],
@@ -1991,6 +2135,7 @@
    "XL"
   ],
   "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0987/9548/7537/files/1a609d6d-2dac-449b-8ed7-3baa642b309f.jpg?v=1778122252",
   "url": "https://serumpun-indonesia.com/products/zeril-angkle-pants-black",
   "id": "https://serumpun-indonesia.com/products/zeril-angkle-pants-black",
   "colors": [
@@ -2020,6 +2165,7 @@
    "XXL"
   ],
   "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0987/9548/7537/files/57ab6c53-9cdb-4a34-985c-e6d01d89b55c.jpg?v=1778122213",
   "url": "https://serumpun-indonesia.com/products/zeril-angkle-pants-putih",
   "id": "https://serumpun-indonesia.com/products/zeril-angkle-pants-putih",
   "colors": [
@@ -2045,6 +2191,7 @@
    "S"
   ],
   "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0987/9548/7537/files/1c641ef7-b89b-4256-9a33-9e2351c8be14.jpg?v=1778122197",
   "url": "https://serumpun-indonesia.com/products/zeril-angkle-pants",
   "id": "https://serumpun-indonesia.com/products/zeril-angkle-pants",
   "colors": [],
@@ -2073,6 +2220,7 @@
    "4XL"
   ],
   "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0987/9548/7537/files/Santara.jpg?v=1781506817",
   "url": "https://serumpun-indonesia.com/products/santara-beskap-shirt",
   "id": "https://serumpun-indonesia.com/products/santara-beskap-shirt",
   "colors": [],
@@ -2094,6 +2242,7 @@
   "price": 475000,
   "sizes": [],
   "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0987/9548/7537/files/revisi-background-sweater-sesuai-patokan-asli.png?v=1792989256",
   "url": "https://serumpun-indonesia.com/products/sabr-sweater-by-serumpun-indonesia",
   "id": "https://serumpun-indonesia.com/products/sabr-sweater-by-serumpun-indonesia",
   "colors": [],
@@ -2115,6 +2264,7 @@
   "price": 550000,
   "sizes": [],
   "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0987/9548/7537/files/New_Sabr_Sweater.jpg?v=1781506577",
   "url": "https://serumpun-indonesia.com/products/new-sabr-sweater-by-serumpun",
   "id": "https://serumpun-indonesia.com/products/new-sabr-sweater-by-serumpun",
   "colors": [],
@@ -2136,6 +2286,7 @@
   "price": 375000,
   "sizes": [],
   "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0987/9548/7537/files/Adam_Stitch.jpg?v=1781504737",
   "url": "https://serumpun-indonesia.com/products/kemeja-stitch-adam",
   "id": "https://serumpun-indonesia.com/products/kemeja-stitch-adam",
   "colors": [],
@@ -2157,6 +2308,7 @@
   "price": 300000,
   "sizes": [],
   "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0987/9548/7537/files/Yusuf_Kimono.jpg?v=1781507192",
   "url": "https://serumpun-indonesia.com/products/kemeja-kimono-yusuf",
   "id": "https://serumpun-indonesia.com/products/kemeja-kimono-yusuf",
   "colors": [],
@@ -2185,6 +2337,7 @@
    "XXL"
   ],
   "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0987/9548/7537/files/Kareem_Series.jpg?v=1781506258",
   "url": "https://serumpun-indonesia.com/products/kareem-shirt-by-serumpun-indonesia",
   "id": "https://serumpun-indonesia.com/products/kareem-shirt-by-serumpun-indonesia",
   "colors": [],
@@ -2209,6 +2362,7 @@
    "L"
   ],
   "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0987/9548/7537/files/Eldar_Series.jpg?v=1781688395",
   "url": "https://serumpun-indonesia.com/products/eldar-jacket-gold-series-edition",
   "id": "https://serumpun-indonesia.com/products/eldar-jacket-gold-series-edition",
   "colors": [],
@@ -2238,6 +2392,7 @@
    "4XL"
   ],
   "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0987/9548/7537/files/Aruna_Kimono.jpg?v=1781505535",
   "url": "https://serumpun-indonesia.com/products/aruna-kimono-shirt",
   "id": "https://serumpun-indonesia.com/products/aruna-kimono-shirt",
   "colors": [],
@@ -2259,6 +2414,7 @@
   "price": 475000,
   "sizes": [],
   "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0987/9548/7537/files/Aloths_Cardigan.jpg?v=1781505188",
   "url": "https://serumpun-indonesia.com/products/aloths-cardigan-by-serumpun-indonesia",
   "id": "https://serumpun-indonesia.com/products/aloths-cardigan-by-serumpun-indonesia",
   "colors": [],
@@ -2282,6 +2438,7 @@
    "XL"
   ],
   "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0987/9548/7537/files/Althair.jpg?v=1781505296",
   "url": "https://serumpun-indonesia.com/products/althair-boxy-jacket-by-serumpun-indonesia",
   "id": "https://serumpun-indonesia.com/products/althair-boxy-jacket-by-serumpun-indonesia",
   "colors": [],
@@ -2306,6 +2463,7 @@
    "L"
   ],
   "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0019/2105/6881/files/TDARMD2027-045_1.jpg?v=1796418632",
   "url": "https://tenuedeattire.com/products/crinkle-cotton-long-sleeve-shirt-plaid-red-mismatch-pattern",
   "id": "https://tenuedeattire.com/products/crinkle-cotton-long-sleeve-shirt-plaid-red-mismatch-pattern",
   "colors": [
@@ -2333,6 +2491,7 @@
    "XL"
   ],
   "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0019/2105/6881/files/TDARMD2027-044_1.jpg?v=1796418632",
   "url": "https://tenuedeattire.com/products/plaid-twill-long-sleeve-shirt-light-blue-mismatch-pattern",
   "id": "https://tenuedeattire.com/products/plaid-twill-long-sleeve-shirt-light-blue-mismatch-pattern",
   "colors": [
@@ -2359,6 +2518,7 @@
    "L"
   ],
   "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0019/2105/6881/files/TDARMD2027-164_1.jpg?v=1796424838",
   "url": "https://tenuedeattire.com/products/cotton-twill-work-jacket-black",
   "id": "https://tenuedeattire.com/products/cotton-twill-work-jacket-black",
   "colors": [
@@ -2388,6 +2548,7 @@
    "XXL"
   ],
   "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0019/2105/6881/files/TDARMD2027-163_1_23fcc5a7-598b-44fb-aed0-2811e9782d27.jpg?v=1796727227",
   "url": "https://tenuedeattire.com/products/cotton-short-sleeve-polo-shirt-navy-grid",
   "id": "https://tenuedeattire.com/products/cotton-short-sleeve-polo-shirt-navy-grid",
   "colors": [
@@ -2417,6 +2578,7 @@
    "XXL"
   ],
   "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0019/2105/6881/files/TDARMD2027-162_1_9a776305-8e9f-49c0-9680-1f5af0231cc7.jpg?v=1796727119",
   "url": "https://tenuedeattire.com/products/corduroy-short-sleeve-polo-shirt-navy",
   "id": "https://tenuedeattire.com/products/corduroy-short-sleeve-polo-shirt-navy",
   "colors": [
@@ -2446,6 +2608,7 @@
    "XXL"
   ],
   "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0019/2105/6881/files/TDARMD2027-149_1_5e987124-9337-4092-aebb-d0626712ac6a.jpg?v=1796727008",
   "url": "https://tenuedeattire.com/products/cotton-camp-collar-short-sleeve-polo-shirt-navy-grid",
   "id": "https://tenuedeattire.com/products/cotton-camp-collar-short-sleeve-polo-shirt-navy-grid",
   "colors": [
@@ -2475,6 +2638,7 @@
    "XXL"
   ],
   "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0019/2105/6881/files/TDARMD2027-148_1_8683219a-cd04-48e7-9561-658e20c101a4.jpg?v=1796726947",
   "url": "https://tenuedeattire.com/products/corduroy-camp-collar-short-sleeve-polo-shirt-navy",
   "id": "https://tenuedeattire.com/products/corduroy-camp-collar-short-sleeve-polo-shirt-navy",
   "colors": [
@@ -2504,6 +2668,7 @@
    "XXL"
   ],
   "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0019/2105/6881/files/TDARMD2027-036_1.jpg?v=1796418633",
   "url": "https://tenuedeattire.com/products/waffle-long-sleeve-navy",
   "id": "https://tenuedeattire.com/products/waffle-long-sleeve-navy",
   "colors": [
@@ -2533,6 +2698,7 @@
    "XXL"
   ],
   "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0019/2105/6881/files/TDARMD2027-154_1_bc2bb57c-7cda-4c1d-ba33-3544d95fd677.jpg?v=1796472899",
   "url": "https://tenuedeattire.com/products/ripstop-chore-jacket-brown-olive",
   "id": "https://tenuedeattire.com/products/ripstop-chore-jacket-brown-olive",
   "colors": [
@@ -2563,6 +2729,7 @@
    "XXL"
   ],
   "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0019/2105/6881/files/TDARMD2027-153_1_126c5a0f-bfe3-4925-a8e6-f839001ea243.jpg?v=1796472874",
   "url": "https://tenuedeattire.com/products/ripstop-chore-jacket-grey-khaki",
   "id": "https://tenuedeattire.com/products/ripstop-chore-jacket-grey-khaki",
   "colors": [
@@ -2593,6 +2760,7 @@
    "XXL"
   ],
   "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0019/2105/6881/files/TDARMD2027-152_1_5963f730-9723-47ac-9349-6fb2922ea482.jpg?v=1796472832",
   "url": "https://tenuedeattire.com/products/ripstop-chore-jacket-olive-grey",
   "id": "https://tenuedeattire.com/products/ripstop-chore-jacket-olive-grey",
   "colors": [
@@ -2623,6 +2791,7 @@
    "XXL"
   ],
   "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0019/2105/6881/files/TDARMD2027-151_1_3b2ec413-6cae-4c19-bb9c-1644ab869563.jpg?v=1796472790",
   "url": "https://tenuedeattire.com/products/ripstop-chore-jacket-khaki-black",
   "id": "https://tenuedeattire.com/products/ripstop-chore-jacket-khaki-black",
   "colors": [
@@ -2653,6 +2822,7 @@
    "XXL"
   ],
   "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0019/2105/6881/files/TDARMD2027-150_1_49de3a4f-fd77-494e-8f9f-5a5b93bdc21b.jpg?v=1796727068",
   "url": "https://tenuedeattire.com/products/ripstop-chore-jacket-black-brown",
   "id": "https://tenuedeattire.com/products/ripstop-chore-jacket-black-brown",
   "colors": [
@@ -2682,6 +2852,7 @@
    "XL"
   ],
   "in_stock": true,
+  "image": "https://cdn.shopify.com/s/files/1/0019/2105/6881/files/TDARMD2027-061_1.jpg?v=1796418632",
   "url": "https://tenuedeattire.com/products/seersucker-long-sleeve-shirt-navy-green",
   "id": "https://tenuedeattire.com/products/seersucker-long-sleeve-shirt-navy-green",
   "colors": [
@@ -2700,413 +2871,181 @@
   "last_checked": "2026-12-19"
  },
  {
-  "name": "Stealth Jacket Human Greatness",
-  "brand": "Human Greatness",
-  "category": "outer",
+  "id": "https://www.fadkhera.com/products/935307/kemeja-pria-oversize-syari-lengan-pendek-mufaric",
+  "name": "Kemeja Pria Oversize Syari Lengan Pendek Mufaric",
+  "brand": "Fadkhera",
+  "category": "atasan",
+  "styles": [
+   "koko"
+  ],
+  "occasions": [
+   "kondangan",
+   "harian"
+  ],
+  "colors": [],
+  "fit": "",
   "price": 299000,
-  "sizes": [
-   "S",
-   "M",
-   "L",
-   "XL",
-   "XXL"
-  ],
-  "in_stock": true,
-  "url": "https://hgbasiclabs.com/products/stealth-jacket-human-greatness",
-  "id": "https://hgbasiclabs.com/products/stealth-jacket-human-greatness",
-  "colors": [],
-  "fit": "",
-  "styles": [
-   "casual",
-   "street"
-  ],
-  "occasions": [
-   "harian",
-   "hangout"
-  ],
+  "sizes": [],
+  "url": "https://www.fadkhera.com/products/935307/kemeja-pria-oversize-syari-lengan-pendek-mufaric",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/14530/product/Koko_New_Generation_Mufaric_Black_1_1794800176011.webp",
   "last_checked": "2026-12-19"
  },
  {
-  "name": "Active Short Pant ACT",
-  "brand": "Human Greatness",
-  "category": "bawahan",
-  "price": 99000,
-  "sizes": [
-   "L",
-   "S",
-   "M"
-  ],
-  "in_stock": true,
-  "url": "https://hgbasiclabs.com/products/active-short-pant-act",
-  "id": "https://hgbasiclabs.com/products/active-short-pant-act",
-  "colors": [],
-  "fit": "",
+  "id": "https://www.fadkhera.com/products/902287/baju-koko-pria-modern-aqil-dark-olive",
+  "name": "Baju Koko Pria Modern Aqil Dark Olive",
+  "brand": "Fadkhera",
+  "category": "atasan",
   "styles": [
-   "sporty",
-   "casual"
+   "koko"
   ],
   "occasions": [
-   "olahraga",
+   "kondangan",
    "harian"
   ],
-  "last_checked": "2026-12-19"
- },
- {
-  "name": "Badger T-Shirt",
-  "brand": "Human Greatness",
-  "category": "atasan",
-  "price": 90000,
-  "sizes": [
-   "S",
-   "M",
-   "L",
-   "XL",
-   "XXL"
+  "colors": [
+   "olive"
   ],
-  "in_stock": true,
-  "url": "https://hgbasiclabs.com/products/badger-t-shirt",
-  "id": "https://hgbasiclabs.com/products/badger-t-shirt",
-  "colors": [],
   "fit": "",
-  "styles": [
-   "casual",
-   "street"
-  ],
-  "occasions": [
-   "harian",
-   "hangout"
-  ],
+  "price": 199000,
+  "sizes": [],
+  "url": "https://www.fadkhera.com/products/902287/baju-koko-pria-modern-aqil-dark-olive",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/14530/product/Koko-Modern-Aqil_1785144949232.webp",
   "last_checked": "2026-12-19"
  },
  {
-  "name": "Anima Crewneck",
-  "brand": "Human Greatness",
-  "category": "outer",
-  "price": 225000,
-  "sizes": [
-   "L",
-   "XL",
-   "XXL"
-  ],
-  "in_stock": true,
-  "url": "https://hgbasiclabs.com/products/anima-crewneck",
-  "id": "https://hgbasiclabs.com/products/anima-crewneck",
-  "colors": [],
-  "fit": "",
-  "styles": [
-   "casual",
-   "street"
-  ],
-  "occasions": [
-   "harian",
-   "hangout"
-  ],
-  "last_checked": "2026-12-19"
- },
- {
-  "name": "Malmo OS T-Shirt",
-  "brand": "Human Greatness",
-  "category": "atasan",
-  "price": 120000,
-  "sizes": [
-   "M",
-   "S",
-   "L",
-   "XL",
-   "XXL"
-  ],
-  "in_stock": true,
-  "url": "https://hgbasiclabs.com/products/malmo-os-t-shirt",
-  "id": "https://hgbasiclabs.com/products/malmo-os-t-shirt",
-  "colors": [],
-  "fit": "",
-  "styles": [
-   "casual",
-   "street"
-  ],
-  "occasions": [
-   "harian",
-   "hangout"
-  ],
-  "last_checked": "2026-12-19"
- },
- {
-  "name": "Option Short Pant",
-  "brand": "Human Greatness",
+  "id": "https://www.fadkhera.com/products/902983/celana-ankle-pants-pria-stretch-maaz",
+  "name": "Celana Ankle Pants Pria Stretch Maaz",
+  "brand": "Fadkhera",
   "category": "bawahan",
-  "price": 95000,
-  "sizes": [
-   "XXL",
-   "L",
-   "XL"
-  ],
-  "in_stock": true,
-  "url": "https://hgbasiclabs.com/products/option-short-pant",
-  "id": "https://hgbasiclabs.com/products/option-short-pant",
-  "colors": [],
-  "fit": "",
   "styles": [
-   "sporty",
-   "casual"
+   "casual",
+   "street"
   ],
   "occasions": [
-   "olahraga",
+   "harian",
+   "hangout"
+  ],
+  "colors": [],
+  "fit": "",
+  "price": 249000,
+  "sizes": [],
+  "url": "https://www.fadkhera.com/products/902983/celana-ankle-pants-pria-stretch-maaz",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/14530/product/Maaz-Dark-Khaki-Essential-Stretch-Pants_1785397338578.webp",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://www.fadkhera.com/products/903197/kaos-t-shirt-oversized-pria-lightweight-valdan",
+  "name": "Kaos T Shirt Oversized Pria Lightweight Valdan",
+  "brand": "Fadkhera",
+  "category": "atasan",
+  "styles": [
+   "smart casual"
+  ],
+  "occasions": [
+   "kerja",
+   "harian",
+   "hangout"
+  ],
+  "colors": [],
+  "fit": "",
+  "price": 139000,
+  "sizes": [],
+  "url": "https://www.fadkhera.com/products/903197/kaos-t-shirt-oversized-pria-lightweight-valdan",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/14530/product/Valdan_Oversized_Black_1785482694077.webp",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://www.fadkhera.com/products/941636/celana-panjang-pria-corduroy-relaxed-ankle-fursan",
+  "name": "Celana Panjang Pria Corduroy Relaxed Ankle Fursan",
+  "brand": "Fadkhera",
+  "category": "bawahan",
+  "styles": [
+   "casual",
+   "street"
+  ],
+  "occasions": [
+   "harian",
+   "hangout"
+  ],
+  "colors": [],
+  "fit": "",
+  "price": 329000,
+  "sizes": [],
+  "url": "https://www.fadkhera.com/products/941636/celana-panjang-pria-corduroy-relaxed-ankle-fursan",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/14530/product/Fursan_Relaxed_Ankle_Pants_-_Black_-_1_1795579070327.webp",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://www.fadkhera.com/products/946775/baju-koko-pria-modern-fattah-dark-brown",
+  "name": "Baju Koko Pria Modern Fattah Dark Brown",
+  "brand": "Fadkhera",
+  "category": "atasan",
+  "styles": [
+   "koko"
+  ],
+  "occasions": [
+   "kondangan",
    "harian"
   ],
+  "colors": [
+   "coklat"
+  ],
+  "fit": "",
+  "price": 299000,
+  "sizes": [],
+  "url": "https://www.fadkhera.com/products/946775/baju-koko-pria-modern-fattah-dark-brown",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/14530/product/Koko_Modern_Fattah_dark_Brown_1_1797308969768.jpg",
   "last_checked": "2026-12-19"
  },
  {
-  "name": "Katta Shirt",
-  "brand": "Human Greatness",
+  "id": "https://www.fadkhera.com/products/919006/baju-koko-pria-modern-rafath-olive",
+  "name": "Baju Koko Pria Modern Rafath Olive",
+  "brand": "Fadkhera",
   "category": "atasan",
-  "price": 165000,
-  "sizes": [
-   "S",
-   "L",
-   "XL",
-   "XXL",
-   "M"
-  ],
-  "in_stock": true,
-  "url": "https://hgbasiclabs.com/products/katta-shirt",
-  "id": "https://hgbasiclabs.com/products/katta-shirt",
-  "colors": [],
-  "fit": "",
   "styles": [
-   "smart casual"
+   "koko"
   ],
   "occasions": [
-   "kerja",
-   "harian",
-   "hangout"
+   "kondangan",
+   "harian"
   ],
+  "colors": [
+   "olive"
+  ],
+  "fit": "",
+  "price": 169000,
+  "sizes": [],
+  "url": "https://www.fadkhera.com/products/919006/baju-koko-pria-modern-rafath-olive",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/14530/product/Koko_Modern_Rafath_2_1790752404210.webp",
   "last_checked": "2026-12-19"
  },
  {
-  "name": "Olympus Jacket",
-  "brand": "Human Greatness",
-  "category": "outer",
-  "price": 390000,
-  "sizes": [
-   "XXL",
-   "XL"
-  ],
-  "in_stock": true,
-  "url": "https://hgbasiclabs.com/products/olympus-jacket",
-  "id": "https://hgbasiclabs.com/products/olympus-jacket",
-  "colors": [],
-  "fit": "",
-  "styles": [
-   "casual",
-   "street"
-  ],
-  "occasions": [
-   "harian",
-   "hangout"
-  ],
-  "last_checked": "2026-12-19"
- },
- {
-  "name": "Tabi Shirt",
-  "brand": "Human Greatness",
+  "id": "https://www.fadkhera.com/products/902325/baju-koko-pria-modern-lengan-panjang-khatlan-white",
+  "name": "Baju Koko Pria Modern Lengan Panjang Khatlan White",
+  "brand": "Fadkhera",
   "category": "atasan",
-  "price": 145000,
-  "sizes": [
-   "S",
-   "M",
-   "L",
-   "XL",
-   "XXL"
-  ],
-  "in_stock": true,
-  "url": "https://hgbasiclabs.com/products/tabi-shirt",
-  "id": "https://hgbasiclabs.com/products/tabi-shirt",
-  "colors": [],
-  "fit": "",
   "styles": [
-   "smart casual"
+   "koko"
   ],
   "occasions": [
-   "kerja",
-   "harian",
-   "hangout"
+   "kondangan",
+   "harian"
   ],
-  "last_checked": "2026-12-19"
- },
- {
-  "name": "Henley Shirt",
-  "brand": "Human Greatness",
-  "category": "atasan",
-  "price": 99000,
-  "sizes": [
-   "S",
-   "M",
-   "L",
-   "XL",
-   "XXL"
-  ],
-  "in_stock": true,
-  "url": "https://hgbasiclabs.com/products/henley-shirt",
-  "id": "https://hgbasiclabs.com/products/henley-shirt",
-  "colors": [],
-  "fit": "",
-  "styles": [
-   "smart casual"
-  ],
-  "occasions": [
-   "kerja",
-   "harian",
-   "hangout"
-  ],
-  "last_checked": "2026-12-19"
- },
- {
-  "name": "Hoodie",
-  "brand": "Human Greatness",
-  "category": "outer",
-  "price": 175000,
-  "sizes": [
-   "S",
-   "M",
-   "L",
-   "XL",
-   "XXL"
-  ],
-  "in_stock": true,
-  "url": "https://hgbasiclabs.com/products/hoodie",
-  "id": "https://hgbasiclabs.com/products/hoodie",
-  "colors": [],
-  "fit": "",
-  "styles": [
-   "casual",
-   "street"
-  ],
-  "occasions": [
-   "harian",
-   "hangout"
-  ],
-  "last_checked": "2026-12-19"
- },
- {
-  "name": "Crewneck",
-  "brand": "Human Greatness",
-  "category": "outer",
-  "price": 125000,
-  "sizes": [
-   "S",
-   "M",
-   "L",
-   "XL",
-   "XXL"
-  ],
-  "in_stock": true,
-  "url": "https://hgbasiclabs.com/products/crewneck",
-  "id": "https://hgbasiclabs.com/products/crewneck",
-  "colors": [],
-  "fit": "",
-  "styles": [
-   "casual",
-   "street"
-  ],
-  "occasions": [
-   "harian",
-   "hangout"
-  ],
-  "last_checked": "2026-12-19"
- },
- {
-  "name": "Waffle Crewneck",
-  "brand": "Human Greatness",
-  "category": "outer",
-  "price": 175000,
-  "sizes": [
-   "M",
-   "L"
-  ],
-  "in_stock": true,
-  "url": "https://hgbasiclabs.com/products/waffle-crewneck",
-  "id": "https://hgbasiclabs.com/products/waffle-crewneck",
-  "colors": [],
-  "fit": "",
-  "styles": [
-   "casual",
-   "street"
-  ],
-  "occasions": [
-   "harian",
-   "hangout"
-  ],
-  "last_checked": "2026-12-19"
- },
- {
-  "name": "Sweatpant",
-  "brand": "Human Greatness",
-  "category": "bawahan",
-  "price": 235000,
-  "sizes": [
-   "S",
-   "M",
-   "L",
-   "XL",
-   "XXL"
-  ],
-  "in_stock": true,
-  "url": "https://hgbasiclabs.com/products/sweatpant",
-  "id": "https://hgbasiclabs.com/products/sweatpant",
-  "colors": [],
-  "fit": "",
-  "styles": [
-   "casual",
-   "street"
-  ],
-  "occasions": [
-   "harian",
-   "hangout"
-  ],
-  "last_checked": "2026-12-19"
- },
- {
-  "name": "Sahb Cloud Weave Long Sleeve Shirt",
-  "brand": "Duha Muslim Wear",
-  "category": "atasan",
-  "price": 119818,
-  "sizes": [
-   "S",
-   "M",
-   "L",
-   "XL",
-   "XXL"
-  ],
-  "in_stock": true,
-  "url": "https://duhamuslimwear.com/products/sahb-cloud-weave-long-sleeve-shirt-green",
-  "id": "https://duhamuslimwear.com/products/sahb-cloud-weave-long-sleeve-shirt-green",
-  "colors": [],
-  "fit": "",
-  "styles": [
-   "smart casual"
-  ],
-  "occasions": [
-   "kerja",
-   "harian",
-   "hangout"
-  ],
-  "last_checked": "2026-12-19"
- },
- {
-  "name": "Sayf Short Sleeve Linen Shirt - White",
-  "brand": "Duha Muslim Wear",
-  "category": "atasan",
-  "price": 118828,
-  "sizes": [
-   "L"
-  ],
-  "in_stock": true,
-  "url": "https://duhamuslimwear.com/products/sayf-short-sleeve-linen-shirt-white",
-  "id": "https://duhamuslimwear.com/products/sayf-short-sleeve-linen-shirt-white",
   "colors": [
    "putih"
   ],
   "fit": "",
+  "price": 199000,
+  "sizes": [],
+  "url": "https://www.fadkhera.com/products/902325/baju-koko-pria-modern-lengan-panjang-khatlan-white",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/14530/product/Koko-Modern-Khatlan_1785165271730.webp",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://www.fadkhera.com/products/903020/kemeja-pria-lengan-panjang-kamil",
+  "name": "Kemeja Pria Lengan Panjang Kamil",
+  "brand": "Fadkhera",
+  "category": "atasan",
   "styles": [
    "smart casual"
   ],
@@ -3115,240 +3054,331 @@
    "harian",
    "hangout"
   ],
-  "last_checked": "2026-12-19"
- },
- {
-  "name": "Sayf Long Sleeve Linen Shirt - Sand",
-  "brand": "Duha Muslim Wear",
-  "category": "atasan",
-  "price": 118828,
-  "sizes": [
-   "L"
-  ],
-  "in_stock": true,
-  "url": "https://duhamuslimwear.com/products/sayf-long-sleeve-linen-shirt-sand",
-  "id": "https://duhamuslimwear.com/products/sayf-long-sleeve-linen-shirt-sand",
-  "colors": [
-   "krem"
-  ],
-  "fit": "",
-  "styles": [
-   "smart casual"
-  ],
-  "occasions": [
-   "kerja",
-   "harian",
-   "hangout"
-  ],
-  "last_checked": "2026-12-19"
- },
- {
-  "name": "Sayf Long Sleeve Pull Over Linen Shirt - Sand",
-  "brand": "Duha Muslim Wear",
-  "category": "atasan",
-  "price": 118828,
-  "sizes": [
-   "S",
-   "L"
-  ],
-  "in_stock": true,
-  "url": "https://duhamuslimwear.com/products/sayf-long-sleeve-pull-over-linen-shirt-sand",
-  "id": "https://duhamuslimwear.com/products/sayf-long-sleeve-pull-over-linen-shirt-sand",
-  "colors": [
-   "krem"
-  ],
-  "fit": "",
-  "styles": [
-   "smart casual"
-  ],
-  "occasions": [
-   "kerja",
-   "harian",
-   "hangout"
-  ],
-  "last_checked": "2026-12-19"
- },
- {
-  "name": "Sayf Short Sleeve Linen Shirt - White Sand",
-  "brand": "Duha Muslim Wear",
-  "category": "atasan",
-  "price": 118828,
-  "sizes": [
-   "S",
-   "L"
-  ],
-  "in_stock": true,
-  "url": "https://duhamuslimwear.com/products/sayf-short-sleeve-linen-shirt-white-sand",
-  "id": "https://duhamuslimwear.com/products/sayf-short-sleeve-linen-shirt-white-sand",
-  "colors": [
-   "putih",
-   "krem"
-  ],
-  "fit": "",
-  "styles": [
-   "smart casual"
-  ],
-  "occasions": [
-   "kerja",
-   "harian",
-   "hangout"
-  ],
-  "last_checked": "2026-12-19"
- },
- {
-  "name": "Sayf Long Sleeve Pull Over Linen Shirt - Sand White",
-  "brand": "Duha Muslim Wear",
-  "category": "atasan",
-  "price": 118828,
-  "sizes": [
-   "M",
-   "L"
-  ],
-  "in_stock": true,
-  "url": "https://duhamuslimwear.com/products/sayf-long-sleeve-pull-over-linen-shirt-sand-white",
-  "id": "https://duhamuslimwear.com/products/sayf-long-sleeve-pull-over-linen-shirt-sand-white",
-  "colors": [
-   "putih",
-   "krem"
-  ],
-  "fit": "",
-  "styles": [
-   "smart casual"
-  ],
-  "occasions": [
-   "kerja",
-   "harian",
-   "hangout"
-  ],
-  "last_checked": "2026-12-19"
- },
- {
-  "name": "Sayf Short Sleeve Linen Shirt - Sand White",
-  "brand": "Duha Muslim Wear",
-  "category": "atasan",
-  "price": 118828,
-  "sizes": [
-   "S",
-   "L"
-  ],
-  "in_stock": true,
-  "url": "https://duhamuslimwear.com/products/sayf-short-sleeve-linen-shirt-sand-white",
-  "id": "https://duhamuslimwear.com/products/sayf-short-sleeve-linen-shirt-sand-white",
-  "colors": [
-   "putih",
-   "krem"
-  ],
-  "fit": "",
-  "styles": [
-   "smart casual"
-  ],
-  "occasions": [
-   "kerja",
-   "harian",
-   "hangout"
-  ],
-  "last_checked": "2026-12-19"
- },
- {
-  "name": "Sayf Long Sleeve Linen Shirt - Sand White",
-  "brand": "Duha Muslim Wear",
-  "category": "atasan",
-  "price": 118828,
-  "sizes": [
-   "S",
-   "M",
-   "L",
-   "XL"
-  ],
-  "in_stock": true,
-  "url": "https://duhamuslimwear.com/products/sayf-long-sleeve-linen-shirt-sand-white",
-  "id": "https://duhamuslimwear.com/products/sayf-long-sleeve-linen-shirt-sand-white",
-  "colors": [
-   "putih",
-   "krem"
-  ],
-  "fit": "",
-  "styles": [
-   "smart casual"
-  ],
-  "occasions": [
-   "kerja",
-   "harian",
-   "hangout"
-  ],
-  "last_checked": "2026-12-19"
- },
- {
-  "name": "Sayf Long Sleeve Linen Shirt - White Sand",
-  "brand": "Duha Muslim Wear",
-  "category": "atasan",
-  "price": 118828,
-  "sizes": [
-   "S",
-   "M",
-   "L",
-   "XL"
-  ],
-  "in_stock": true,
-  "url": "https://duhamuslimwear.com/products/sayf-long-sleeve-linen-shirt-white-sand",
-  "id": "https://duhamuslimwear.com/products/sayf-long-sleeve-linen-shirt-white-sand",
-  "colors": [
-   "putih",
-   "krem"
-  ],
-  "fit": "",
-  "styles": [
-   "smart casual"
-  ],
-  "occasions": [
-   "kerja",
-   "harian",
-   "hangout"
-  ],
-  "last_checked": "2026-12-19"
- },
- {
-  "name": "Sayf Long Sleeve Pull Over Linen Stripes Shirt - White Sand",
-  "brand": "Duha Muslim Wear",
-  "category": "atasan",
-  "price": 118828,
-  "sizes": [
-   "S",
-   "M",
-   "L",
-   "XL"
-  ],
-  "in_stock": true,
-  "url": "https://duhamuslimwear.com/products/sayf-long-sleeve-pull-over-linen-stripes-shirt-white-sand",
-  "id": "https://duhamuslimwear.com/products/sayf-long-sleeve-pull-over-linen-stripes-shirt-white-sand",
-  "colors": [
-   "putih",
-   "krem"
-  ],
-  "fit": "",
-  "styles": [
-   "smart casual"
-  ],
-  "occasions": [
-   "kerja",
-   "harian",
-   "hangout"
-  ],
-  "last_checked": "2026-12-19"
- },
- {
-  "name": "Zahr Shirt Long Sleeve",
-  "brand": "Duha Muslim Wear",
-  "category": "atasan",
-  "price": 118828,
-  "sizes": [
-   "L"
-  ],
-  "in_stock": true,
-  "url": "https://duhamuslimwear.com/products/zahr-shirt-long-sleeve",
-  "id": "https://duhamuslimwear.com/products/zahr-shirt-long-sleeve",
   "colors": [],
   "fit": "",
+  "price": 169000,
+  "sizes": [],
+  "url": "https://www.fadkhera.com/products/903020/kemeja-pria-lengan-panjang-kamil",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/14530/product/Kamil-White_1785404261142.webp",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://www.fadkhera.com/products/904458/baju-koko-pria-modern-hamid-black",
+  "name": "Baju Koko Pria Modern Hamid Black",
+  "brand": "Fadkhera",
+  "category": "atasan",
+  "styles": [
+   "koko"
+  ],
+  "occasions": [
+   "kondangan",
+   "harian"
+  ],
+  "colors": [
+   "hitam"
+  ],
+  "fit": "",
+  "price": 299000,
+  "sizes": [],
+  "url": "https://www.fadkhera.com/products/904458/baju-koko-pria-modern-hamid-black",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/14530/product/Koko_Modern_Hamid_1785990914765.webp",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://www.fadkhera.com/products/918995/baju-koko-pria-modern-harun-olive",
+  "name": "Baju Koko Pria Modern Harun Olive",
+  "brand": "Fadkhera",
+  "category": "atasan",
+  "styles": [
+   "koko"
+  ],
+  "occasions": [
+   "kondangan",
+   "harian"
+  ],
+  "colors": [
+   "olive"
+  ],
+  "fit": "",
+  "price": 169000,
+  "sizes": [],
+  "url": "https://www.fadkhera.com/products/918995/baju-koko-pria-modern-harun-olive",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/14530/product/Koko_Modern_Harun_1790750691801.webp",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://www.fadkhera.com/products/918931/baju-koko-pria-modern-raynan-father-son-cream",
+  "name": "Baju Koko Pria Modern Raynan Father Son Cream",
+  "brand": "Fadkhera",
+  "category": "atasan",
+  "styles": [
+   "koko"
+  ],
+  "occasions": [
+   "kondangan",
+   "harian"
+  ],
+  "colors": [
+   "krem"
+  ],
+  "fit": "",
+  "price": 139000,
+  "sizes": [],
+  "url": "https://www.fadkhera.com/products/918931/baju-koko-pria-modern-raynan-father-son-cream",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/14530/product/Koko_Modern_Raynan_Father_and_Son_1_1790740006048.webp",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://www.fadkhera.com/products/902930/baju-koko-pria-modern-erkan-dark-forest-green",
+  "name": "Baju Koko Pria Modern Erkan Dark Forest Green",
+  "brand": "Fadkhera",
+  "category": "atasan",
+  "styles": [
+   "koko"
+  ],
+  "occasions": [
+   "kondangan",
+   "harian"
+  ],
+  "colors": [
+   "hijau"
+  ],
+  "fit": "",
+  "price": 229000,
+  "sizes": [],
+  "url": "https://www.fadkhera.com/products/902930/baju-koko-pria-modern-erkan-dark-forest-green",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/14530/product/Kemeja_koko_modern_Erkan_1785385992604.webp",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://www.fadkhera.com/products/902475/baju-koko-pria-modern-fadkhera-x-anb-6-sand",
+  "name": "Baju Koko Pria Modern Fadkhera x ANB 6 Sand",
+  "brand": "Fadkhera",
+  "category": "atasan",
+  "styles": [
+   "koko"
+  ],
+  "occasions": [
+   "kondangan",
+   "harian"
+  ],
+  "colors": [
+   "krem"
+  ],
+  "fit": "",
+  "price": 249000,
+  "sizes": [],
+  "url": "https://www.fadkhera.com/products/902475/baju-koko-pria-modern-fadkhera-x-anb-6-sand",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/14530/product/Koko_Modern_Fadkhera_X_ANB_6_1785221767608.webp",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://www.geoff-max.com/products/779925/gmx-based-sense-ss-compact%E2%84%A2-white-regular-fit-tee",
+  "name": "GMX Based Sense SS Compact™ White Regular Fit Tee",
+  "brand": "Geoff Max",
+  "category": "atasan",
+  "styles": [
+   "casual",
+   "street"
+  ],
+  "occasions": [
+   "harian",
+   "hangout"
+  ],
+  "colors": [
+   "putih"
+  ],
+  "fit": "",
+  "price": 107100,
+  "sizes": [],
+  "url": "https://www.geoff-max.com/products/779925/gmx-based-sense-ss-compact%E2%84%A2-white-regular-fit-tee",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/12384/product/GEOOF_TEES_31_1784953558677.jpg",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://www.geoff-max.com/products/834784/gmx-based-fur-wolf-ss-compact%E2%84%A2-black-regular-fit-tee",
+  "name": "GMX Based Fur Wolf SS Compact™ Black Regular Fit Tee",
+  "brand": "Geoff Max",
+  "category": "atasan",
+  "styles": [
+   "casual",
+   "street"
+  ],
+  "occasions": [
+   "harian",
+   "hangout"
+  ],
+  "colors": [
+   "hitam"
+  ],
+  "fit": "",
+  "price": 134100,
+  "sizes": [],
+  "url": "https://www.geoff-max.com/products/834784/gmx-based-fur-wolf-ss-compact%E2%84%A2-black-regular-fit-tee",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/12384/product/1_1768558343171.jpg",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://www.geoff-max.com/products/779940/gmx-pure-ls-compact%E2%84%A2-black-regular-fit-tee",
+  "name": "GMX Pure LS Compact™ Black Regular Fit Tee",
+  "brand": "Geoff Max",
+  "category": "atasan",
+  "styles": [
+   "casual",
+   "street"
+  ],
+  "occasions": [
+   "harian",
+   "hangout"
+  ],
+  "colors": [
+   "hitam"
+  ],
+  "fit": "",
+  "price": 152100,
+  "sizes": [],
+  "url": "https://www.geoff-max.com/products/779940/gmx-pure-ls-compact%E2%84%A2-black-regular-fit-tee",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/12384/product/Pure_LS_20_Black_1760084933343.jpeg",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://www.geoff-max.com/products/779917/gmx-based-sense-ss-compact%E2%84%A2-black-regular-fit-tee",
+  "name": "GMX Based Sense SS Compact™ Black Regular Fit Tee",
+  "brand": "Geoff Max",
+  "category": "atasan",
+  "styles": [
+   "casual",
+   "street"
+  ],
+  "occasions": [
+   "harian",
+   "hangout"
+  ],
+  "colors": [
+   "hitam"
+  ],
+  "fit": "",
+  "price": 107100,
+  "sizes": [],
+  "url": "https://www.geoff-max.com/products/779917/gmx-based-sense-ss-compact%E2%84%A2-black-regular-fit-tee",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/12384/product/GEOOF_TEES_21_1784953538065.jpg",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://www.geoff-max.com/products/779929/gmx-based-sense-ss-compact%E2%84%A2-night-grey-regular-fit-tee",
+  "name": "GMX Based Sense SS Compact™ Night Grey Regular Fit Tee",
+  "brand": "Geoff Max",
+  "category": "atasan",
+  "styles": [
+   "casual",
+   "street"
+  ],
+  "occasions": [
+   "harian",
+   "hangout"
+  ],
+  "colors": [
+   "abu"
+  ],
+  "fit": "",
+  "price": 107100,
+  "sizes": [],
+  "url": "https://www.geoff-max.com/products/779929/gmx-based-sense-ss-compact%E2%84%A2-night-grey-regular-fit-tee",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/12384/product/GEOOF_TEES_11_1784953514641.jpg",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://www.geoff-max.com/products/779934/gmx-alston-ss-compact%E2%84%A2-black-regular-fit-tee",
+  "name": "GMX Alston SS Compact™ Black Regular Fit Tee",
+  "brand": "Geoff Max",
+  "category": "atasan",
+  "styles": [
+   "casual",
+   "street"
+  ],
+  "occasions": [
+   "harian",
+   "hangout"
+  ],
+  "colors": [
+   "hitam"
+  ],
+  "fit": "",
+  "price": 125100,
+  "sizes": [],
+  "url": "https://www.geoff-max.com/products/779934/gmx-alston-ss-compact%E2%84%A2-black-regular-fit-tee",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/12384/product/Alston_SS_20_Black_1760083466924.jpeg",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://www.geoff-max.com/products/741504/gmx-petra-ss-compact%E2%84%A2-black-regular-fit-tee",
+  "name": "GMX Petra SS Compact™ Black Regular Fit Tee",
+  "brand": "Geoff Max",
+  "category": "atasan",
+  "styles": [
+   "casual",
+   "street"
+  ],
+  "occasions": [
+   "harian",
+   "hangout"
+  ],
+  "colors": [
+   "hitam"
+  ],
+  "fit": "",
+  "price": 107100,
+  "sizes": [],
+  "url": "https://www.geoff-max.com/products/741504/gmx-petra-ss-compact%E2%84%A2-black-regular-fit-tee",
+  "image": "https://d2kchovjbwl1tk.cloudfront.net/vendor/12384/product/id-11134207-7ra0h-mca56bjlydl179_1753697133195.jpeg",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://bhre.co.id/product-detail.php?id=7",
+  "name": "KHALIS SHORT KOKO",
+  "brand": "BHRE",
+  "category": "atasan",
+  "styles": [
+   "koko"
+  ],
+  "occasions": [
+   "kondangan",
+   "harian"
+  ],
+  "colors": [],
+  "fit": "",
+  "price": 900000,
+  "sizes": [],
+  "url": "https://bhre.co.id/product-detail.php?id=7",
+  "image": "https://bhre.co.id/assets/uploads/products/khalis-short-koko-7-color-1.jpg",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://bhre.co.id/product-detail.php?id=12",
+  "name": "DZIMAR ANKLE PANTS",
+  "brand": "BHRE",
+  "category": "bawahan",
+  "styles": [
+   "casual",
+   "street"
+  ],
+  "occasions": [
+   "harian",
+   "hangout"
+  ],
+  "colors": [],
+  "fit": "",
+  "price": 900000,
+  "sizes": [],
+  "url": "https://bhre.co.id/product-detail.php?id=12",
+  "image": "https://bhre.co.id/assets/uploads/products/dzimar-ankle-pants-12-color-1.jpg",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://bhre.co.id/product-detail.php?id=16",
+  "name": "GHAISAN POCKET SHIRT",
+  "brand": "BHRE",
+  "category": "atasan",
   "styles": [
    "smart casual"
   ],
@@ -3357,6 +3387,179 @@
    "harian",
    "hangout"
   ],
+  "colors": [],
+  "fit": "",
+  "price": 1299000,
+  "sizes": [],
+  "url": "https://bhre.co.id/product-detail.php?id=16",
+  "image": "https://bhre.co.id/assets/uploads/products/ghaisan-pocket-shirt-16-color-1.jpg",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://bhre.co.id/product-detail.php?id=19",
+  "name": "DZIMAR LINEN CARDIGAN",
+  "brand": "BHRE",
+  "category": "outer",
+  "styles": [
+   "casual",
+   "street"
+  ],
+  "occasions": [
+   "harian",
+   "hangout"
+  ],
+  "colors": [],
+  "fit": "",
+  "price": 1099000,
+  "sizes": [],
+  "url": "https://bhre.co.id/product-detail.php?id=19",
+  "image": "https://bhre.co.id/assets/uploads/products/dzimar-linen-cardigan-19-color-1.jpg",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://bhre.co.id/product-detail.php?id=21",
+  "name": "ASKAR COLLARLESS SHIRT",
+  "brand": "BHRE",
+  "category": "atasan",
+  "styles": [
+   "smart casual"
+  ],
+  "occasions": [
+   "kerja",
+   "harian",
+   "hangout"
+  ],
+  "colors": [],
+  "fit": "",
+  "price": 900000,
+  "sizes": [],
+  "url": "https://bhre.co.id/product-detail.php?id=21",
+  "image": "https://bhre.co.id/assets/uploads/products/askar-collarless-shirt-21-color-black-1.jpg",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://bhre.co.id/product-detail.php?id=23",
+  "name": "DZIMAR SHORT EMBROIDERY",
+  "brand": "BHRE",
+  "category": "bawahan",
+  "styles": [
+   "sporty",
+   "casual"
+  ],
+  "occasions": [
+   "olahraga",
+   "harian"
+  ],
+  "colors": [],
+  "fit": "",
+  "price": 1099000,
+  "sizes": [],
+  "url": "https://bhre.co.id/product-detail.php?id=23",
+  "image": "https://bhre.co.id/assets/uploads/products/dzimar-short-embroidery-23-color-cream-black-embrodiery-1.jpg",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://bhre.co.id/product-detail.php?id=24",
+  "name": "DZIMAR KOKO SHIRT",
+  "brand": "BHRE",
+  "category": "atasan",
+  "styles": [
+   "koko"
+  ],
+  "occasions": [
+   "kondangan",
+   "harian"
+  ],
+  "colors": [],
+  "fit": "",
+  "price": 1099000,
+  "sizes": [],
+  "url": "https://bhre.co.id/product-detail.php?id=24",
+  "image": "https://bhre.co.id/assets/uploads/products/dzimar-koko-shirt-24-color-1.jpg",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://bhre.co.id/product-detail.php?id=25",
+  "name": "GHAISAN SHIRT",
+  "brand": "BHRE",
+  "category": "atasan",
+  "styles": [
+   "smart casual"
+  ],
+  "occasions": [
+   "kerja",
+   "harian",
+   "hangout"
+  ],
+  "colors": [],
+  "fit": "",
+  "price": 1299000,
+  "sizes": [],
+  "url": "https://bhre.co.id/product-detail.php?id=25",
+  "image": "https://bhre.co.id/assets/uploads/products/ghaisan-shirt-25-color-1.jpg",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://bhre.co.id/product-detail.php?id=26",
+  "name": "AKSA OUTER",
+  "brand": "BHRE",
+  "category": "outer",
+  "styles": [
+   "casual",
+   "street"
+  ],
+  "occasions": [
+   "harian",
+   "hangout"
+  ],
+  "colors": [],
+  "fit": "",
+  "price": 1299000,
+  "sizes": [],
+  "url": "https://bhre.co.id/product-detail.php?id=26",
+  "image": "https://bhre.co.id/assets/uploads/products/aksa-outer-26-color-light-grey-1.jpg",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://bhre.co.id/product-detail.php?id=31",
+  "name": "AKSA ANKLE JOGGER PANTS",
+  "brand": "BHRE",
+  "category": "bawahan",
+  "styles": [
+   "sporty",
+   "casual"
+  ],
+  "occasions": [
+   "olahraga",
+   "harian"
+  ],
+  "colors": [],
+  "fit": "",
+  "price": 900000,
+  "sizes": [],
+  "url": "https://bhre.co.id/product-detail.php?id=31",
+  "image": "https://bhre.co.id/assets/uploads/products/aksa-ankle-jogger-pants-31-color-ginger-1.jpg",
+  "last_checked": "2026-12-19"
+ },
+ {
+  "id": "https://bhre.co.id/product-detail.php?id=32",
+  "name": "KHALIS ANKLE PANTS",
+  "brand": "BHRE",
+  "category": "bawahan",
+  "styles": [
+   "casual",
+   "street"
+  ],
+  "occasions": [
+   "harian",
+   "hangout"
+  ],
+  "colors": [],
+  "fit": "",
+  "price": 900000,
+  "sizes": [],
+  "url": "https://bhre.co.id/product-detail.php?id=32",
+  "image": "https://bhre.co.id/assets/uploads/products/khalis-ankle-pants-32-color-1.jpg",
   "last_checked": "2026-12-19"
  }
 ]

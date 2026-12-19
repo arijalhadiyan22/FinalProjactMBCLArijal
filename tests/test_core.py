@@ -142,3 +142,19 @@ def test_load_feedback_uses_any_title_column():
                 "Nilai": {"type": "select", "select": {"name": n}}}}
             return [mk("x", "tidak", "2"), mk("x", "suka", "3"), mk("y", "tidak", "1")]
     assert ns.load_feedback(Fake(), "db") == {"x": "suka", "y": "tidak"}
+
+
+def test_badges_only_claim_what_data_supports():
+    from fitlokal import ui
+    xl = Item(id="a", name="n", sizes=["M", "XL"], last_checked="2026-12-01")
+    assert ui.badges(xl, "XL", date(2026, 12, 10)) == [("Size XL tersedia", "ok")]
+    big = Item(id="b", name="n", sizes=["XXL"])
+    assert ui.badges(big, "XL") == [("Size: XXL", "info")]
+    assert ui.badges(Item(id="c", name="n"), "XL") == [("Size: cek di link", "info")]
+    assert ("Harga dicek 40 hari lalu", "warn") in ui.badges(Item(id="d", name="n", last_checked="2026-11-01"), "XL", date(2026, 12, 11))
+    assert "&lt;b&gt;" in ui.card_html(Item(id="e", name="<b>x", brand="B"), "XL")  # HTML di-escape
+
+
+def test_badge_understands_combined_sizes():
+    from fitlokal import ui
+    assert ui.badges(Item(id="x", name="n", sizes=["M/L", "L/XL"]), "XL") == [("Size XL tersedia", "ok")]

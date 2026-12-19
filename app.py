@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import streamlit as st
 
-from fitlokal import catalog, notion_store as ns
+from fitlokal import catalog, notion_store as ns, ui
 from fitlokal.body import body_analysis
 from fitlokal.claude_rec import recommend_with_claude
 from fitlokal.config import load_config
@@ -12,6 +12,7 @@ from fitlokal.models import CATEGORIES, Profile
 from fitlokal.recommender import OCCASIONS, STYLES, missing_slots, recommend, score
 
 st.set_page_config(page_title="FitLokal", page_icon="👔", layout="wide")
+st.markdown(ui.CSS, unsafe_allow_html=True)
 
 
 def _secrets():
@@ -63,31 +64,31 @@ if "store" not in st.session_state:
 store: FeedbackStore = st.session_state.store
 profile: Profile = st.session_state.profile
 
-st.sidebar.title("FitLokal")
+st.sidebar.title("👔 FitLokal")
+st.sidebar.caption("Outfit pria dari brand lokal Indonesia, disesuaikan dengan bentuk tubuh Anda.")
 page = st.sidebar.radio("Halaman", ["Rekomendasi", "Profil", "Katalog"])
 st.sidebar.caption(
-    f"Data: {'Notion' if FROM_NOTION else 'katalog contoh'} · "
+    f"Data: {'Notion' if FROM_NOTION else 'katalog brand (lokal)' if catalog.load_brand_catalog() else 'katalog contoh'} · "
     f"Rekomendasi: {'aturan + Claude opsional' if CFG.claude_enabled else 'aturan (gratis)'}"
 )
 for n in NOTES + ([store.warning] if store.warning else []):
     st.sidebar.warning(n)
 
 
-def item_card(item, key: str):
+def item_card(item, key: str, slot: str | None = None):
     with st.container(border=True):
-        st.markdown(f"**{item.brand} · {item.name}**  \n{item.category.title()}")
-        st.caption(catalog.price_label(item))
-        if not item.sizes:
-            st.caption("Size belum dicatat, cek size chart di link.")
-        else:
-            st.caption("Size: " + ", ".join(item.sizes))
-        st.link_button("Cek harga terbaru", item.link)
+        if slot:
+            st.markdown(f'<p class="fl-slot">{ui.SLOT_LABEL.get(slot, slot)}</p>', unsafe_allow_html=True)
+        if item.image:
+            st.image(item.image, use_container_width=True)
+        st.markdown(ui.card_html(item, profile.ukuran_atasan), unsafe_allow_html=True)
+        st.link_button("Lihat di toko", item.link, use_container_width=True)
         vote = store.votes.get(item.id)
         c1, c2 = st.columns(2)
-        if c1.button("👍 Suka", key=f"y{key}", type="primary" if vote == "suka" else "secondary"):
+        if c1.button("👍", key=f"y{key}", help="Suka", type="primary" if vote == "suka" else "secondary", use_container_width=True):
             store.vote(item, "suka")
             st.rerun()
-        if c2.button("👎 Tidak", key=f"n{key}", type="primary" if vote == "tidak" else "secondary"):
+        if c2.button("👎", key=f"n{key}", help="Tidak cocok", type="primary" if vote == "tidak" else "secondary", use_container_width=True):
             store.vote(item, "tidak")
             st.rerun()
 
@@ -122,9 +123,9 @@ elif page == "Katalog":
              if i.category in cat and store.votes.get(i.id) != "tidak"]
     st.caption(f"{len(shown)} item. Filter size mengikuti ukuran atasan {profile.ukuran_atasan} ke atas; "
                "item dengan harga/size belum dicatat tetap tampil.")
-    cols = st.columns(3)
+    cols = st.columns(4)
     for k, it in enumerate(shown):
-        with cols[k % 3]:
+        with cols[k % 4]:
             item_card(it, f"cat{k}")
 
 else:
@@ -166,7 +167,10 @@ else:
         cols = st.columns(len(o.items))
         for k, it in enumerate(o.items):
             with cols[k]:
-                item_card(it, f"o{oi}_{k}")
+                item_card(it, f"o{oi}_{k}", slot=it.category)
+        priced = [i.price for i in o.items]
+        if all(p is not None for p in priced):
+            st.markdown(f"**Perkiraan total:** Rp{sum(priced):,}".replace(",", ".") + " &nbsp;·&nbsp; harga bisa berubah, cek di toko")
         with st.expander("Kenapa outfit ini cocok untuk Anda?", expanded=True):
             for r in o.alasan:
                 st.markdown(f"- {r}")

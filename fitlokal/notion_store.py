@@ -94,6 +94,7 @@ def page_to_item(page: dict) -> Item | None:
         sizes=[s.strip() for s in (read_prop(p.get("Size")) or [])],
         url=read_prop(p.get("Link")) or "",
         last_checked=(read_prop(p.get("Terakhir dicek")) or "")[:10],
+        image=read_prop(p.get("Gambar")) or "",
     )
 
 
