@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><title>FitLokal: alur solusi</title>
+<style>
+:root{--navy:#1F3A5F;--sand:#EFEAE2;--bg:#FAF8F5;--ink:#1B1B1B;--mut:#6b6458;--line:#D8D1C4;--ok:#DDE8DD;--warn:#F3E3C7;--accent:#B5532A}
+*{box-sizing:border-box;margin:0}
+body{width:1600px;background:var(--bg);color:var(--ink);font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;padding:44px 52px 40px}
+h1{font-size:34px;letter-spacing:-.01em;color:var(--navy)} .sub{color:var(--mut);font-size:16px;margin:6px 0 26px}
+.grid{display:grid;grid-template-columns:690px 1fr;gap:36px}
+h2{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);margin-bottom:12px;font-weight:600}
+.problem{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:22px}
+.problem li{margin:6px 0 6px 18px;font-size:15px;line-height:1.35}
+.step{display:flex;gap:14px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;position:relative}
+.num{flex:none;width:34px;height:34px;border-radius:50%;background:var(--navy);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:16px}
+.step .h{display:block;font-size:16px;font-weight:700;margin-bottom:2px}.step span{font-size:13.5px;color:#3b362e;line-height:1.35}
+.tag{display:inline-block;font-size:11px;padding:1px 8px;border-radius:999px;background:var(--sand);color:#3b362e;margin:4px 4px 0 0}
+.tag.g{background:var(--ok);color:#254a2a}.tag.w{background:var(--warn);color:#6b4a0b}
+.arrow{height:22px;display:flex;justify-content:center}
+.loop{margin-top:10px;font-size:13px;color:var(--accent);display:flex;align-items:center;gap:8px;padding-left:48px}
+.mock{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;position:relative}
+.app{display:grid;grid-template-columns:200px 1fr;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.side{background:var(--sand);padding:14px 12px;font-size:12px;color:#3b362e}
+.side .logo{font-weight:700;font-size:15px;color:var(--ink);margin-bottom:10px}
+.side .box{background:#fff;border:1px solid var(--line);border-radius:8px;padding:8px;margin-top:10px}
+.field{background:var(--sand);border:1px solid var(--line);border-radius:6px;padding:5px 8px;margin:4px 0 8px;font-size:12px}
+.main{background:var(--bg);padding:14px 16px;font-size:12px}
+.main h3{font-size:20px;margin-bottom:8px}
+.row{display:flex;gap:10px;margin-bottom:8px}.row .field{flex:1;margin:0}
+.btn{display:inline-block;background:#0f1b2d;color:#fff;border-radius:6px;padding:6px 12px;font-size:12px;margin:2px 0 10px}
+.outfit{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.card{background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px}
+.card .slot{font-size:8.5px;letter-spacing:.1em;color:var(--mut);margin-bottom:3px}
+.card .ph{height:92px;border-radius:6px;background:var(--sand);display:flex;align-items:center;justify-content:center;color:var(--mut);font-size:10px}
+.card .br{font-size:8px;letter-spacing:.08em;color:var(--mut);margin-top:5px}.card .nm{font-weight:600;font-size:10.5px;margin:1px 0}
+.card .pr{font-weight:700;color:var(--navy);font-size:12px}
+.badge{display:inline-block;font-size:8.5px;padding:1px 6px;border-radius:999px;background:var(--ok);color:#254a2a;margin:3px 0}
+.mini{border:1px solid var(--line);border-radius:5px;text-align:center;font-size:9px;padding:3px;margin-top:3px}
+.why{background:#fff;border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin-top:8px;font-size:11px;line-height:1.45}
+.rel{position:relative}.pin{position:absolute;z-index:3;width:24px;height:24px;border-radius:50%;background:var(--accent);color:#fff;font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 3px rgba(181,83,42,.22)}
+.legend{margin-top:14px;display:grid;grid-template-columns:1fr 1fr;gap:8px 22px}
+.legend div{font-size:13.5px;line-height:1.35;display:flex;gap:9px}.legend i{flex:none;width:22px;height:22px;border-radius:50%;background:var(--accent);color:#fff;font-style:normal;font-weight:700;font-size:12px;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.map{margin-top:26px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.m{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.m .p{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:700}.m .t{font-weight:700;font-size:16px;margin:3px 0 6px}.m .d{font-size:13.5px;line-height:1.4;color:#3b362e}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:18px}.stat{background:var(--sand);border-radius:10px;padding:10px 12px}.stat b{display:block;font-size:24px;color:var(--navy)}.stat span{font-size:12.5px;color:#3b362e}
+.foot{margin-top:18px;font-size:12px;color:var(--mut)}
+</style></head><body>
+<h1>FitLokal: dari masalah ke solusi</h1>
+<p class="sub">Web app yang membantu pria bertubuh besar menemukan dan memadukan outfit dari brand lokal Indonesia, sesuai profil tubuh dan kebutuhan ukurannya.</p>
+<div class="grid">
+<div>
+  <h2>Masalah utama</h2>
+  <div class="problem"><ul>
+    <li><b>Referensi tersebar</b> di banyak toko dan situs, sulit dikumpulkan.</li>
+    <li><b>Inspirasi outfit terbatas</b> untuk bentuk tubuh seperti 168 cm, 90 kg, lingkar perut 110 cm.</li>
+    <li><b>Ukuran besar sulit ditemukan</b>, apalagi 3XL ke atas, dan banyak produk tanpa data ukuran.</li>
+  </ul></div>
+  <h2>Alur kerja aplikasi</h2>
+  <div class="step"><div class="num">1</div><div><span class="h">Profil pengguna dibaca dari Notion</span><span>Berat, tinggi, lingkar perut, ukuran. Aturan potongan untuk bentuk tubuh itu dihitung otomatis.</span><br><span class="tag">Notion</span><span class="tag">Personal Fashion Profile</span></div></div>
+  <div class="arrow"><svg width="20" height="22"><path d="M10 2v14M4 11l6 7 6-7" fill="none" stroke="#1F3A5F" stroke-width="2"/></svg></div>
+  <div class="step"><div class="num">2</div><div><span class="h">Pengguna memilih kebutuhan</span><span>Occasion, gaya, budget, dan <b>ukuran saya</b> (S sampai 8XL, tepat atau lebih besar, hanya ukuran terkonfirmasi).</span><br><span class="tag">Form Occasion</span><span class="tag g">Filter ukuran presisi</span></div></div>
+  <div class="arrow"><svg width="20" height="22"><path d="M10 2v14M4 11l6 7 6-7" fill="none" stroke="#1F3A5F" stroke-width="2"/></svg></div>
+  <div class="step"><div class="num">3</div><div><span class="h">Katalog brand disaring, lalu outfit disusun</span><span>141 produk dari 12 brand lokal, dibaca dari situs resmi (harga, foto, ukuran, link). Mesin aturan memilih atasan, bawahan, dan alas kaki. Claude bersifat opsional.</span><br><span class="tag">Local Brand Finder</span><span class="tag">AI Outfit Recommendation</span></div></div>
+  <div class="arrow"><svg width="20" height="22"><path d="M10 2v14M4 11l6 7 6-7" fill="none" stroke="#1F3A5F" stroke-width="2"/></svg></div>
+  <div class="step"><div class="num">4</div><div><span class="h">Hasil: outfit + alasan kenapa cocok</span><span>Foto, harga, lencana ukuran, perkiraan total, dan tombol ke toko resmi. Penjelasan menyebut perut, tinggi, dan warna.</span><br><span class="tag w">Harga ada tanggal cek</span><span class="tag">Brand plus-size</span></div></div>
+  <div class="arrow"><svg width="20" height="22"><path d="M10 2v14M4 11l6 7 6-7" fill="none" stroke="#1F3A5F" stroke-width="2"/></svg></div>
+  <div class="step"><div class="num">5</div><div><span class="h">Feedback Suka / Tidak</span><span>Produk yang ditolak tidak muncul lagi, yang disukai diprioritaskan. Disimpan ke Notion (mode pemilik).</span><br><span class="tag">Feedback &amp; Learning</span></div></div>
+  <div class="loop"><svg width="26" height="18"><path d="M2 9h18M15 3l7 6-7 6" fill="none" stroke="#B5532A" stroke-width="2"/></svg>Feedback kembali memengaruhi rekomendasi berikutnya (langkah 3).</div>
+</div>
+<div>
+  <h2>Mockup beranotasi: halaman Rekomendasi</h2>
+  <p style="font-size:12.5px;color:var(--mut);margin:-4px 0 10px">Nama produk, brand, dan harga pada mockup adalah contoh ilustrasi. Aplikasi menampilkan produk nyata dari katalog.</p>
+  <div class="mock"><div class="app">
+    <div class="side"><div class="logo">FitLokal</div>
+      <div>Halaman</div><div style="margin:4px 0 0 4px">&#9679; Rekomendasi<br>&#9675; Profil<br>&#9675; Katalog<br><span class="rel">&#9675; Brand plus-size<span class="pin" style="right:-30px;top:-4px">7</span></span></div>
+      <div class="box rel"><span class="pin" style="right:-10px;top:-10px">1</span><b>Ukuran saya</b><div style="margin-top:6px">Atasan / outer</div><div class="field">3XL</div><div>Celana</div><div class="field">&nbsp;</div><div>Cara mencocokkan</div><div style="margin:3px 0">&#9679; Sama atau lebih besar<br>&#9675; Tepat</div><div>&#9745; Hanya ukuran terkonfirmasi</div></div>
+    </div>
+    <div class="main"><h3>Rekomendasi outfit</h3>
+      <div class="row rel"><span class="pin" style="right:-8px;top:-12px">2</span><div class="field">Harian / kerja</div><div class="field">Smart casual</div><div class="field">Rp150.000 - Rp900.000</div></div>
+      <div class="btn">Buat rekomendasi</div>
+      <div style="font-weight:700;font-size:15px;margin-bottom:6px">Outfit 1</div>
+      <div class="outfit">
+        <div class="card rel"><span class="pin" style="left:-13px;top:40px">3</span><div class="slot">ATASAN</div><div class="ph">foto produk</div><div class="br">BRAND</div><div class="nm">Kemeja oxford</div><div class="pr">Rp229.000</div><div class="rel"><span class="badge">Size 3XL tersedia</span><span class="pin" style="right:-6px;top:-4px">5</span></div><div class="mini">Lihat di toko</div><div class="mini rel">&#128077; &nbsp; &#128078;<span class="pin" style="right:-8px;top:-8px">4</span></div></div>
+        <div class="card"><div class="slot">OUTER</div><div class="ph">foto produk</div><div class="br">BRAND</div><div class="nm">Jaket harrington</div><div class="pr">Rp649.000</div><div class="badge">Size 3XL tersedia</div><div class="mini">Lihat di toko</div><div class="mini">&#128077; &nbsp; &#128078;</div></div>
+        <div class="card"><div class="slot">BAWAHAN</div><div class="ph">foto produk</div><div class="br">BRAND</div><div class="nm">Chino workpant</div><div class="pr">Rp389.000</div><div class="badge">Size 3XL tersedia</div><div class="mini">Lihat di toko</div><div class="mini">&#128077; &nbsp; &#128078;</div></div>
+        <div class="card"><div class="slot">ALAS KAKI</div><div class="ph">foto produk</div><div class="br">BRAND</div><div class="nm">Low boots hitam</div><div class="pr">Rp514.170</div><div class="badge" style="background:var(--sand);color:#3b362e">Size: cek di link</div><div class="mini">Lihat di toko</div><div class="mini">&#128077; &nbsp; &#128078;</div></div>
+      </div>
+      <div style="margin-top:8px"><b>Perkiraan total:</b> Rp1.781.170 &middot; harga bisa berubah, cek di toko</div>
+      <div class="why rel"><span class="pin" style="right:-8px;top:-10px">6</span><b>Kenapa outfit ini cocok untuk Anda?</b><br>&bull; Warna celana dan sepatu senada, kaki tampak lebih panjang untuk tinggi 168 cm.<br>&bull; Dominasi warna gelap membantu menyamarkan area perut (110 cm).<br>&bull; Pilih ukuran berdasarkan lingkar perut agar nyaman bergerak.</div>
+    </div></div>
+  </div>
+  <div class="legend">
+    <div><i>1</i><span><b>Ukuran saya.</b> Filter presisi: tepat atau lebih besar, dan menyembunyikan produk tanpa data ukuran.</span></div>
+    <div><i>2</i><span><b>Occasion, gaya, budget.</b> Kebutuhan dipilih sendiri, hasil hanya muncul saat tombol ditekan.</span></div>
+    <div><i>3</i><span><b>Kartu produk.</b> Foto, harga, dan link dari situs resmi brand, terkumpul di satu tempat.</span></div>
+    <div><i>4</i><span><b>Suka / Tidak.</b> Menjadi data belajar untuk rekomendasi berikutnya.</span></div>
+    <div><i>5</i><span><b>Lencana ukuran.</b> Hanya menyatakan "tersedia" bila ukuran Anda memang ada di data.</span></div>
+    <div><i>6</i><span><b>Kenapa cocok.</b> Alasan berdasarkan perut, tinggi, dan warna, jadi pengguna paham cara memadukan.</span></div>
+    <div><i>7</i><span><b>Brand plus-size.</b> Referensi toko untuk ukuran jumbo yang belum tercakup katalog.</span></div>
+  </div>
+  <div class="stats"><div class="stat"><b>141</b><span>produk dari situs resmi brand</span></div><div class="stat"><b>12</b><span>brand lokal terhubung</span></div><div class="stat"><b>S - 8XL</b><span>filter ukuran presisi</span></div><div class="stat"><b>8</b><span>referensi brand plus-size</span></div></div>
+</div>
+</div>
+<div class="map">
+  <div class="m"><div class="p">Masalah 1</div><div class="t">Referensi tersebar</div><div class="d">12 brand lokal dikumpulkan dalam satu katalog: foto, harga, ukuran, dan link resmi dibaca dari situs brand, lalu bisa dikelola lewat Notion.</div></div>
+  <div class="m"><div class="p">Masalah 2</div><div class="t">Inspirasi outfit terbatas</div><div class="d">Mesin aturan menyusun atasan, bawahan, dan alas kaki berdasarkan profil tubuh, lalu menjelaskan alasannya. Feedback membuat hasilnya makin personal.</div></div>
+  <div class="m"><div class="p">Masalah 3</div><div class="t">Ukuran besar sulit ditemukan</div><div class="d">Filter ukuran presisi sampai 8XL dan halaman brand plus-size. Keterbatasan data ukuran ditampilkan apa adanya, bukan disembunyikan.</div></div>
+</div>
+<div class="foot">Batasan yang diakui: harga dan ukuran dibaca pada tanggal tertentu dan bisa berubah; sebagian brand belum punya data ukuran; Gaya/Occasion/Warna produk adalah perkiraan otomatis; Claude opsional dan berbayar per token.</div>
+</body></html>
